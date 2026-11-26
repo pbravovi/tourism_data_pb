@@ -121,10 +121,16 @@ view(inbound_arrivals_bypurpose)
 
 ```{r}
 ## Section 3
+tourism_tdgdp <- read_xlsx("data/raw/3._ UN_Tourism_8_9_1_TDGDP_04_2025.xlsx")
+names(tourism_tdgdp)
+str(tourism_tdgdp)
 ```
 
 ```{r}
 ## Section 4
+tourism_employ <- read_xlsx("data/raw/4._UN_Tourism_8_9_2_employed_persons_04_2025.xlsx")
+names(tourism_employ)
+
 ```
 
 ```{r}
