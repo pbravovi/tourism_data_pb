@@ -19,7 +19,7 @@ library(here)
 library(readxl)
 
 #Here we will be exploring international tourism data from UN Tourism, here we can see a table with definitions of main variables 
-## first i read the source file
+## First i read the source file
 tourism_data <- read_xlsx("data/raw/1._UN_Tourism_domestic_trips_12_2025.xlsx")
 names(tourism_data)
 
@@ -41,7 +41,10 @@ tourism_domestic <- tourism_domestic |>
       indicator == "DOMC_TRIP_TOTL_TOTL_TOUR" ~ "tourists",
       indicator == "DOMC_TRIP_TOTL_TOTL_EXCR" ~ "excursionists"
     ))
+view(tourism_domestic)
 ## now i am editing names of countries
+tourism_domestic <- tourism_data |>
+  select(indicator_code, reporter_area_label, year, value, flag)
 tourism_domestic <- tourism_domestic |>
   mutate(
     country = case_when(
@@ -53,6 +56,7 @@ tourism_domestic <- tourism_domestic |>
       country == "Republic of Korea"                  ~ "South Korea",
       country == "Republic of Moldova"                ~ "Moldova",
       country == "United Republic of Tanzania"        ~ "Tanzania",
+      country == "State of Palestine"                 ~ "Palestine",
       country == "Lao People's Democratic Republic"   ~ "Laos",
       country == "Democratic Republic of the Congo"   ~ "Congo",
       country == "Viet Nam"                           ~ "Vietnam",
@@ -60,16 +64,59 @@ tourism_domestic <- tourism_domestic |>
       country == "Côte d’Ivoire"                           ~ "Cote d Ivoire",
       TRUE ~ country  
     )                   
-  )                     
+  ) 
+unique(tourism_domestic$country)
 #after cleaning the table i exported as a csv file
 write_csv(tourism_domestic, here("data", "raw", "tourism_domestic.csv"))
 sort(unique(tourism_domestic$country))
-View(tourism_domestic$country)
+view(tourism_domestic$country)
 tourism_domestic %>% distinct(country) %>% View()
 ```
 
 ```{r}
 ## Section 2
+#Here we will be exploring inbound arrivals by purpose, here there we are reading the source in format xlsx. After seeing the format, I realized that the format of the data is the same so we will have to do the same that in the first section (editing the names of the countries) note to myself here i can think to group the data. Acá teniendo en cuenta el nombre de los paises editados y que lo que cambia es el dato propiamente tal quizás sea una buena idea integrar los datos al formato y así no tener que cambiar a cada rato) now i wrote down this just to remember what to do but soon i will edit this notes.
+inbound_arrivals_bypurpose <- read_xlsx("data/raw/2._UN_Tourism_inbound_arrivals_by_purpose_12_2025.xlsx")
+names(inbound_arrivals_bypurpose)
+view(inbound_arrivals_bypurpose)
+unique(inbound_arrivals_bypurpose$flag)
+#here the observarions flags are NA, B, E, W AND E,B
+unique(inbound_arrivals_bypurpose$reporter_area_label)
+inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose|>
+  select(indicator_code, indicator_label, reporter_area_label, year, value, flag, flag_label, unit, notes)
+names(inbound_arrivals_bypurpose)
+
+inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose |>
+  rename(
+    indicator        = indicator_code,
+    purpose          = indicator_label,
+    country          = reporter_area_label,
+    trips_thousands  = value
+  )
+names(inbound_arrivals_bypurpose)
+
+
+inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose |>
+  mutate(
+    country = case_when(
+      country == "United Kingdom of Great Britain and Northern Ireland" ~ "United Kingdom",
+      country == "United States of America"           ~ "United States",
+      country == "Netherlands (Kingdom of the)"       ~ "Netherlands",
+      country == "Iran (Islamic Republic of)"         ~ "Iran",
+      country == "Venezuela (Bolivarian Republic of)" ~ "Venezuela",
+      country == "Republic of Korea"                  ~ "South Korea",
+      country == "Republic of Moldova"                ~ "Moldova",
+      country == "United Republic of Tanzania"        ~ "Tanzania",
+      country == "State of Palestine"                 ~ "Palestine",
+      country == "Lao People's Democratic Republic"   ~ "Laos",
+      country == "Democratic Republic of the Congo"   ~ "Congo",
+      country == "Viet Nam"                           ~ "Vietnam",
+      country == "Taiwan Province of China"                           ~ "Taiwan",
+      country == "Côte d’Ivoire"                           ~ "Cote d Ivoire",
+      TRUE ~ country  
+    )                   
+  ) 
+view(inbound_arrivals_bypurpose)
 ```
 
 ```{r}
