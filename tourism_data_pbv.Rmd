@@ -19,9 +19,14 @@ library(here)
 library(readxl)
 
 #Here we will be exploring international tourism data from UN Tourism, here we can see a table with definitions of main variables 
-## First i read the source file
-tourism_data <- read_xlsx("data/raw/1._UN_Tourism_domestic_trips_12_2025.xlsx")
-names(tourism_data)
+## I work with a data set related to domestic tripsread the source file
+#inbound, outbound, domestic, gpd and employment
+inbound <- read_xlsx("data/raw/1._UN_Tourism_inbound_arrivals_by_purpose_12_2025.xlsx")
+outbound <- read_xlsx("data/raw/2._UN_Tourism_outbound_departures_12_2025.xlsx")
+domestic <- read_xlsx("data/raw/3._UN_Tourism_domestic_trips_12_2025.xlsx")
+tdgdp <- read_xlsx("data/raw/4._ UN_Tourism_8_9_1_TDGDP_04_2025.xlsx")
+employment <- read_xlsx("data/raw/5._UN_Tourism_8_9_2_employed_persons_04_2025.xlsx")
+names(employment)
 
 tourism_domestic <- tourism_data |>
   select(indicator_code, reporter_area_label, year, value, flag)
