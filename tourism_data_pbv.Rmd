@@ -18,39 +18,77 @@ library(tidyverse)
 library(here)
 library(readxl)
 
-#Here we will be exploring international tourism data from UN Tourism, here we can see a table with definitions of main variables 
-## I work with a data set related to domestic tripsread the source file
-#inbound, outbound, domestic, gpd and employment
-inbound <- read_xlsx("data/raw/1._UN_Tourism_inbound_arrivals_by_purpose_12_2025.xlsx")
-outbound <- read_xlsx("data/raw/2._UN_Tourism_outbound_departures_12_2025.xlsx")
-domestic <- read_xlsx("data/raw/3._UN_Tourism_domestic_trips_12_2025.xlsx")
-tdgdp <- read_xlsx("data/raw/4._ UN_Tourism_8_9_1_TDGDP_04_2025.xlsx")
-employment <- read_xlsx("data/raw/5._UN_Tourism_8_9_2_employed_persons_04_2025.xlsx")
-names(employment)
+#Here we will be exploring international tourism data from UN Tourism, we can see a table with definitions of main variables 
 
-tourism_domestic <- tourism_data |>
-  select(indicator_code, reporter_area_label, year, value, flag)
 
-tourism_domestic <- tourism_domestic |>
-  rename(
-    indicator        = indicator_code,
-    country          = reporter_area_label,
-    trips_thousands  = value
-  )
-names(tourism_domestic)
+## We will be working with inbound, outbound, domestic, gdp and employment data.
+inbound_raw     <- read_xlsx(here("data/raw/1._UN_Tourism_inbound_arrivals_by_purpose_12_2025.xlsx"))
+outbound_raw    <- read_xlsx(here("data/raw/2._UN_Tourism_outbound_departures_12_2025.xlsx"))
+domestic_raw    <- read_xlsx(here("data/raw/3._UN_Tourism_domestic_trips_12_2025.xlsx"))
+tdgdp_raw       <- read_xlsx(here("data/raw/4._UN_Tourism_8_9_1_TDGDP_04_2025.xlsx"))
+employment_raw  <- read_xlsx(here("data/raw/5._UN_Tourism_8_9_2_employed_persons_04_2025.xlsx"))
 
-tourism_domestic <- tourism_domestic |>
+#Editing columns I picked relevant columns
+inbound <- inbound_raw %>%
+  select(indicator_label, reporter_area_label, year, value, flag, flag_label, unit)
+
+outbound <- outbound_raw %>%
+  select(indicator_label, reporter_area_label, year, value, flag, flag_label, unit)
+
+domestic <- domestic_raw %>%
+  select(indicator_label, reporter_area_label, year, value, flag, flag_label, unit)
+
+tdgdp <- tdgdp_raw %>%
+  select(GeoAreaName, TimePeriod, Value)
+
+employment <- employment_raw %>%
+  select(GeoAreaName, TimePeriod, Value)
+
+
+# Editing some rows, in this case indicator_label was so large instead I created a new column with business, personal and total.
+inbound <- inbound %>%
   mutate(
-    indicator = case_when(
-      indicator == "DOMC_TRIP_TOTL_TOTL_VSTR" ~ "visitors",
-      indicator == "DOMC_TRIP_TOTL_TOTL_TOUR" ~ "tourists",
-      indicator == "DOMC_TRIP_TOTL_TOTL_EXCR" ~ "excursionists"
+    purpose = case_when(
+      indicator_label == "inbound - trips - by purpose - business - overnight visitors (tourists)" ~ "business",
+      indicator_label == "inbound - trips - by purpose - personal - overnight visitors (tourists)" ~ "personal",
+      indicator_label == "inbound - trips - by purpose - total - overnight visitors (tourists)"  ~ "total"
     ))
-view(tourism_domestic)
-## now i am editing names of countries
-tourism_domestic <- tourism_data |>
-  select(indicator_code, reporter_area_label, year, value, flag)
-tourism_domestic <- tourism_domestic |>
+
+
+outbound <- outbound %>%
+  mutate(
+    visitor_type = case_when(
+      indicator_label == "outbound - trips - total - total - overnight visitors (tourists)" ~ "tourists",
+      indicator_label == "outbound - trips - total - total - same-day visitors (excursionists)" ~ "excursionists",
+      indicator_label == "outbound - trips - total - total - visitors"  ~ "visitors"
+    ))
+
+domestic <- domestic %>%
+  mutate(
+    visitor_type = case_when(
+      indicator_label == "domestic - trips - total - total - overnight visitors (tourists)" ~ "tourists",
+      indicator_label == "domestic - trips - total - total - same-day visitors (excursionists)" ~ "excursionists",
+      indicator_label == "domestic - trips - total - total - visitors"  ~ "visitors"
+    ))
+
+
+
+# Editing the values, here I am editing the values of travels
+
+inbound <- inbound %>%
+  mutate(trips_millions = value / 1000)
+
+outbound <- outbound %>%
+  mutate(trips_millions = value / 1000)
+
+domestic <- domestic %>%
+  mutate(trips_millions = value / 1000)
+
+
+# Editing names
+
+inbound <- inbound %>%
+  rename(country = reporter_area_label) %>%
   mutate(
     country = case_when(
       country == "United Kingdom of Great Britain and Northern Ireland" ~ "United Kingdom",
@@ -63,23 +101,53 @@ tourism_domestic <- tourism_domestic |>
       country == "United Republic of Tanzania"        ~ "Tanzania",
       country == "State of Palestine"                 ~ "Palestine",
       country == "Lao People's Democratic Republic"   ~ "Laos",
-      country == "Democratic Republic of the Congo"   ~ "Congo",
+      country == "Democratic Republic of the Congo"   ~ "DR Congo",
+      country == "Bolivia (Plurinational State of)"   ~ "Bolivia",
       country == "Viet Nam"                           ~ "Vietnam",
-      country == "Taiwan Province of China"                           ~ "Taiwan",
-      country == "Côte d’Ivoire"                           ~ "Cote d Ivoire",
+       country == "China, Hong Kong Special Administrative Region" ~ "Hong Kong",
+      country == "Taiwan Province of China"           ~ "Taiwan",
+      country == "Côte d’Ivoire"                      ~ "Cote d Ivoire",
+      country == "Micronesia (Federated States of)"   ~ "Micronesia",
       TRUE ~ country  
     )                   
   ) 
-unique(tourism_domestic$country)
+
+outbound <- outbound %>%
+  rename(country = reporter_area_label) %>%
+  mutate(
+    country = case_when(
+      country == "United Kingdom of Great Britain and Northern Ireland" ~ "United Kingdom",
+      country == "United States of America"           ~ "United States",
+      country == "Netherlands (Kingdom of the)"       ~ "Netherlands",
+      country == "Iran (Islamic Republic of)"         ~ "Iran",
+      country == "Venezuela (Bolivarian Republic of)" ~ "Venezuela",
+      country == "Republic of Korea"                  ~ "South Korea",
+      country == "Republic of Moldova"                ~ "Moldova",
+      country == "United Republic of Tanzania"        ~ "Tanzania",
+      country == "State of Palestine"                 ~ "Palestine",
+      country == "Lao People's Democratic Republic"   ~ "Laos",
+      country == "Democratic Republic of the Congo"   ~ "DR Congo",
+      country == "Bolivia (Plurinational State of)"   ~ "Bolivia",
+      country == "Viet Nam"                           ~ "Vietnam",
+       country == "China, Hong Kong Special Administrative Region"                                              ~ "Hong Kong",
+      country == "Taiwan Province of China"           ~ "Taiwan",
+      country == "Côte d’Ivoire"                      ~ "Cote d Ivoire",
+      country == "Micronesia (Federated States of)"                      ~ "Micronesia",
+      TRUE ~ country  
+    )                   
+  ) 
+
+
+###chech the names of each country in inbound, outbound and domestic some names are different
+
+
+
 #after cleaning the table i exported as a csv file
-write_csv(tourism_domestic, here("data", "raw", "tourism_domestic.csv"))
-sort(unique(tourism_domestic$country))
-view(tourism_domestic$country)
-tourism_domestic %>% distinct(country) %>% View()
+
 ```
 
 ```{r}
-## Section 2
+## Section xx
 #Here we will be exploring inbound arrivals by purpose, here there we are reading the source in format xlsx. After seeing the format, I realized that the format of the data is the same so we will have to do the same that in the first section (editing the names of the countries) note to myself here i can think to group the data. Acá teniendo en cuenta el nombre de los paises editados y que lo que cambia es el dato propiamente tal quizás sea una buena idea integrar los datos al formato y así no tener que cambiar a cada rato) now i wrote down this just to remember what to do but soon i will edit this notes.
 inbound_arrivals_bypurpose <- read_xlsx("data/raw/2._UN_Tourism_inbound_arrivals_by_purpose_12_2025.xlsx")
 names(inbound_arrivals_bypurpose)
@@ -87,11 +155,11 @@ view(inbound_arrivals_bypurpose)
 unique(inbound_arrivals_bypurpose$flag)
 #here the observarions flags are NA, B, E, W AND E,B
 unique(inbound_arrivals_bypurpose$reporter_area_label)
-inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose|>
+inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose %>%
   select(indicator_code, indicator_label, reporter_area_label, year, value, flag, flag_label, unit, notes)
 names(inbound_arrivals_bypurpose)
 
-inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose |>
+inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose %>%
   rename(
     indicator        = indicator_code,
     purpose          = indicator_label,
@@ -101,7 +169,7 @@ inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose |>
 names(inbound_arrivals_bypurpose)
 
 
-inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose |>
+inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose %>%
   mutate(
     country = case_when(
       country == "United Kingdom of Great Britain and Northern Ireland" ~ "United Kingdom",
@@ -114,7 +182,7 @@ inbound_arrivals_bypurpose <- inbound_arrivals_bypurpose |>
       country == "United Republic of Tanzania"        ~ "Tanzania",
       country == "State of Palestine"                 ~ "Palestine",
       country == "Lao People's Democratic Republic"   ~ "Laos",
-      country == "Democratic Republic of the Congo"   ~ "Congo",
+      country == "Democratic Republic of the Congo"   ~ "DR Congo",
       country == "Viet Nam"                           ~ "Vietnam",
       country == "Taiwan Province of China"                           ~ "Taiwan",
       country == "Côte d’Ivoire"                           ~ "Cote d Ivoire",
