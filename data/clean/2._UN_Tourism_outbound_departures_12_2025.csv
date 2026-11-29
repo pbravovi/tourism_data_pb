@@ -1,0 +1,4252 @@
+country,year,trips_millions,visitor_type
+Albania,2020,0.291788,tourists
+Albania,2021,0.337043022804243,tourists
+Albania,2022,0.722421916480126,tourists
+Albania,2023,0.951766987761838,tourists
+Albania,2024,1.36518623875165,tourists
+Algeria,1995,1.09,tourists
+Algeria,1996,0.874,tourists
+Algeria,1997,0.827,tourists
+Algeria,1998,0.879,tourists
+Algeria,1999,0.903,tourists
+Algeria,2000,1.006,tourists
+Algeria,2001,1.19,tourists
+Algeria,2002,1.257,tourists
+Algeria,2003,1.254,tourists
+Algeria,2004,1.417,tourists
+Algeria,2005,1.513,tourists
+Algeria,2006,1.349,tourists
+Algeria,2007,1.499,tourists
+Algeria,2008,1.539,tourists
+Algeria,2009,1.677,tourists
+Algeria,2010,1.757,tourists
+Algeria,2011,1.715,tourists
+Algeria,2012,1.911,tourists
+Algeria,2013,2.136,tourists
+Algeria,2014,2.839,tourists
+Algeria,2015,3.638,tourists
+Algeria,2016,4.53,tourists
+Algeria,2017,5.058,tourists
+Algeria,2018,5.61,tourists
+Algeria,2019,5.732,tourists
+Algeria,2020,1.386,tourists
+Algeria,2021,0.344,tourists
+Algeria,2022,2.865,tourists
+Andorra,2020,0.037399999999999996,tourists
+Andorra,2021,0.0359,tourists
+Andorra,2022,0.0727,tourists
+Andorra,2023,0.054700000000000006,tourists
+Andorra,2024,0.0843,tourists
+Angola,1995,0.003,tourists
+Angola,1996,0.003,tourists
+Azerbaijan,2005,0.887,tourists
+Azerbaijan,2006,0.89,tourists
+Azerbaijan,2007,0.791,tourists
+Azerbaijan,2008,1.048,tourists
+Azerbaijan,2009,1.145,tourists
+Azerbaijan,2010,1.82,tourists
+Azerbaijan,2011,2.308,tourists
+Azerbaijan,2012,2.829,tourists
+Azerbaijan,2013,3.307,tourists
+Azerbaijan,2014,3.319,tourists
+Azerbaijan,2015,3.256,tourists
+Azerbaijan,2016,3.592,tourists
+Azerbaijan,2017,3.447,tourists
+Azerbaijan,2018,3.919,tourists
+Azerbaijan,2019,4.579,tourists
+Azerbaijan,2022,1.345,tourists
+Argentina,1995,3.815,tourists
+Argentina,1996,4.296,tourists
+Argentina,1997,4.517,tourists
+Argentina,1998,4.592,tourists
+Argentina,1999,4.786,tourists
+Argentina,2000,4.953,tourists
+Argentina,2001,4.762,tourists
+Argentina,2002,3.008,tourists
+Argentina,2003,3.088,tourists
+Argentina,2004,3.904,tourists
+Argentina,2005,3.894,tourists
+Argentina,2006,3.892,tourists
+Argentina,2007,4.167,tourists
+Argentina,2008,4.614,tourists
+Argentina,2009,4.981,tourists
+Argentina,2010,5.307,tourists
+Argentina,2011,6.686,tourists
+Argentina,2012,7.266,tourists
+Argentina,2013,6.746,tourists
+Argentina,2014,6.517,tourists
+Argentina,2015,7.807,tourists
+Argentina,2016,10.417,tourists
+Argentina,2017,12.213,tourists
+Argentina,2018,11.13,tourists
+Argentina,2019,9.114,tourists
+Argentina,2020,2.841,tourists
+Argentina,2021,0.833,tourists
+Argentina,2022,5.142,tourists
+Argentina,2023,7.43723,tourists
+Argentina,2024,8.313816000000001,tourists
+Austria,2000,7.528,tourists
+Austria,2001,8.35,tourists
+Austria,2002,8.266,tourists
+Austria,2003,8.384,tourists
+Austria,2004,8.371,tourists
+Austria,2005,8.206,tourists
+Austria,2006,10.042,tourists
+Austria,2007,9.876,tourists
+Austria,2008,9.677,tourists
+Austria,2009,10.121,tourists
+Austria,2010,9.882,tourists
+Austria,2011,9.874,tourists
+Austria,2012,10.96,tourists
+Austria,2013,10.671,tourists
+Austria,2014,10.994,tourists
+Austria,2015,10.628,tourists
+Austria,2016,11.534,tourists
+Austria,2017,11.491,tourists
+Austria,2018,11.043,tourists
+Austria,2019,11.902,tourists
+Austria,2020,3.964,tourists
+Austria,2021,7.522,tourists
+Austria,2022,14.041,tourists
+Austria,2023,16.081,tourists
+Austria,2024,16.423,tourists
+Bahrain,2015,3.676,tourists
+Bahrain,2016,1.842,tourists
+Bahrain,2017,1.744,tourists
+Bahrain,2018,1.52,tourists
+Bahrain,2019,1.55,tourists
+Bahrain,2020,0.464351306721094,tourists
+Bahrain,2021,0.483852781942972,tourists
+Bahrain,2022,0.683885414266981,tourists
+Bahrain,2023,0.835788308971953,tourists
+Bahrain,2024,0.866777380066629,tourists
+Bangladesh,1995,0.83,tourists
+Bangladesh,1996,0.911,tourists
+Bangladesh,1997,0.866,tourists
+Bangladesh,1998,0.992,tourists
+Bangladesh,1999,1.103,tourists
+Bangladesh,2000,1.128,tourists
+Bangladesh,2001,1.075,tourists
+Bangladesh,2002,1.158,tourists
+Bangladesh,2003,1.414,tourists
+Bangladesh,2004,1.565,tourists
+Bangladesh,2005,1.767,tourists
+Bangladesh,2006,1.819,tourists
+Bangladesh,2007,2.327,tourists
+Bangladesh,2008,0.875,tourists
+Bangladesh,2009,2.254,tourists
+Bangladesh,2010,1.913,tourists
+Bangladesh,2011,2.127,tourists
+Bangladesh,2012,2.273,tourists
+Bangladesh,2013,1.46,tourists
+Bangladesh,2019,1.564,tourists
+Armenia,2000,0.111,tourists
+Armenia,2001,0.11,tourists
+Armenia,2002,0.131,tourists
+Armenia,2003,0.169,tourists
+Armenia,2004,0.221,tourists
+Armenia,2005,0.269,tourists
+Armenia,2006,0.329,tourists
+Armenia,2007,0.468,tourists
+Armenia,2008,0.516,tourists
+Armenia,2009,0.526,tourists
+Armenia,2010,0.563,tourists
+Armenia,2011,0.715,tourists
+Armenia,2012,0.965,tourists
+Armenia,2013,1.083,tourists
+Armenia,2014,1.198,tourists
+Armenia,2015,1.187,tourists
+Armenia,2016,1.263,tourists
+Armenia,2017,1.482,tourists
+Armenia,2018,1.623,tourists
+Armenia,2019,1.868,tourists
+Armenia,2020,0.301,tourists
+Armenia,2021,0.431,tourists
+Armenia,2022,1.139,tourists
+Armenia,2023,1.55,tourists
+Armenia,2024,1.679,tourists
+Belgium,1996,5.645,tourists
+Belgium,1997,7.548,tourists
+Belgium,1998,7.776,tourists
+Belgium,1999,6.41,tourists
+Belgium,2000,7.932,tourists
+Belgium,2001,6.57,tourists
+Belgium,2002,6.773,tourists
+Belgium,2003,7.268,tourists
+Belgium,2004,8.783,tourists
+Belgium,2005,9.327,tourists
+Belgium,2006,7.852,tourists
+Belgium,2007,8.371,tourists
+Belgium,2008,8.887,tourists
+Belgium,2009,8.775,tourists
+Belgium,2010,8.801,tourists
+Belgium,2011,9.727,tourists
+Belgium,2012,9.576,tourists
+Belgium,2013,10.803,tourists
+Belgium,2014,10.991,tourists
+Belgium,2015,10.835,tourists
+Belgium,2016,13.372,tourists
+Belgium,2017,14.628,tourists
+Belgium,2018,15.627,tourists
+Belgium,2019,17.321,tourists
+Belgium,2020,7.108,tourists
+Belgium,2021,8.593,tourists
+Belgium,2022,16.005,tourists
+Belgium,2023,17.297,tourists
+Belgium,2024,17.914,tourists
+Bermuda,2001,0.14,tourists
+Bermuda,2002,0.145,tourists
+Bermuda,2003,0.141,tourists
+Bermuda,2004,0.156,tourists
+Bermuda,2005,0.161,tourists
+Bermuda,2006,0.17,tourists
+Bermuda,2007,0.181,tourists
+Bermuda,2008,0.192,tourists
+Bhutan,2019,0.041,tourists
+Bolivia,1995,0.249,tourists
+Bolivia,1996,0.269,tourists
+Bolivia,1997,0.285,tourists
+Bolivia,1998,0.299,tourists
+Bolivia,1999,0.253,tourists
+Bolivia,2000,0.201,tourists
+Bolivia,2001,0.222,tourists
+Bolivia,2002,0.217,tourists
+Bolivia,2003,0.304,tourists
+Bolivia,2004,0.346,tourists
+Bolivia,2005,0.386,tourists
+Bolivia,2006,0.472,tourists
+Bolivia,2007,0.526,tourists
+Bolivia,2008,0.544,tourists
+Bolivia,2009,0.518,tourists
+Bolivia,2010,0.604,tourists
+Bolivia,2011,0.775,tourists
+Bolivia,2012,0.788,tourists
+Bolivia,2013,0.837,tourists
+Bolivia,2014,0.932,tourists
+Bolivia,2015,0.965,tourists
+Bolivia,2016,0.94,tourists
+Bolivia,2017,0.997,tourists
+Bolivia,2018,1.06,tourists
+Bolivia,2019,1.16,tourists
+Bolivia,2020,0.432,tourists
+Bolivia,2021,0.376,tourists
+Bolivia,2022,0.821,tourists
+Brazil,1995,2.6,tourists
+Brazil,1996,3.797,tourists
+Brazil,1997,4.014,tourists
+Brazil,1998,4.171,tourists
+Brazil,1999,2.863,tourists
+Brazil,2000,3.228,tourists
+Brazil,2001,2.674,tourists
+Brazil,2002,2.338,tourists
+Brazil,2003,3.229,tourists
+Brazil,2004,2.968,tourists
+Brazil,2005,3.364,tourists
+Brazil,2006,3.886,tourists
+Brazil,2007,4.662,tourists
+Brazil,2008,5.238,tourists
+Brazil,2009,4.92,tourists
+Brazil,2010,6.457,tourists
+Brazil,2011,7.807,tourists
+Brazil,2012,8.497,tourists
+Brazil,2013,8.866,tourists
+Brazil,2014,9.617,tourists
+Brazil,2015,9.478,tourists
+Brazil,2016,8.872,tourists
+Brazil,2017,10.61,tourists
+Brazil,2018,10.628,tourists
+British Virgin Islands,1995,0.079,tourists
+Bulgaria,1995,3.524,tourists
+Bulgaria,1996,3.006,tourists
+Bulgaria,1997,3.059,tourists
+Bulgaria,1998,2.592,tourists
+Bulgaria,1999,2.376,tourists
+Bulgaria,2000,2.337,tourists
+Bulgaria,2001,2.73,tourists
+Bulgaria,2002,3.188,tourists
+Bulgaria,2003,3.403,tourists
+Bulgaria,2004,3.882,tourists
+Bulgaria,2005,4.235,tourists
+Bulgaria,2006,4.18,tourists
+Bulgaria,2007,4.515,tourists
+Bulgaria,2008,5.727,tourists
+Bulgaria,2009,4.993,tourists
+Bulgaria,2010,3.676,tourists
+Bulgaria,2011,3.803,tourists
+Bulgaria,2012,3.758,tourists
+Bulgaria,2013,3.054,tourists
+Bulgaria,2014,3.221,tourists
+Bulgaria,2015,3.434,tourists
+Bulgaria,2016,4.712,tourists
+Bulgaria,2017,4.883,tourists
+Bulgaria,2018,5.768,tourists
+Bulgaria,2019,5.823,tourists
+Bulgaria,2020,3.325,tourists
+Bulgaria,2021,4.094,tourists
+Bulgaria,2022,5.664,tourists
+Burundi,1995,0.036,tourists
+Burundi,1996,0.035,tourists
+Burundi,1997,0.01,tourists
+Burundi,1998,0.016,tourists
+Burundi,1999,0.027,tourists
+Burundi,2000,0.028,tourists
+Burundi,2001,0.035,tourists
+Belarus,1997,0.969,tourists
+Belarus,1998,0.901,tourists
+Belarus,1999,0.934,tourists
+Belarus,2000,1.289,tourists
+Belarus,2001,1.387,tourists
+Belarus,2002,1.436,tourists
+Belarus,2003,1.108,tourists
+Belarus,2004,0.515,tourists
+Belarus,2005,0.572,tourists
+Belarus,2006,0.525,tourists
+Belarus,2007,0.517,tourists
+Belarus,2008,0.38,tourists
+Belarus,2009,0.316,tourists
+Belarus,2010,0.415,tourists
+Belarus,2011,0.32,tourists
+Belarus,2012,0.493,tourists
+Belarus,2013,0.708,tourists
+Belarus,2014,0.741,tourists
+Belarus,2015,0.671,tourists
+Belarus,2016,0.468,tourists
+Belarus,2017,0.706,tourists
+Belarus,2018,0.836,tourists
+Belarus,2019,0.963,tourists
+Belarus,2020,0.254,tourists
+Belarus,2021,0.477,tourists
+Belarus,2022,0.344,tourists
+Cambodia,1995,0.031,tourists
+Cambodia,1996,0.038,tourists
+Cambodia,1997,0.045,tourists
+Cambodia,1998,0.041,tourists
+Cambodia,1999,0.049,tourists
+Cambodia,2000,0.041,tourists
+Cambodia,2001,0.037,tourists
+Cambodia,2002,0.045,tourists
+Cambodia,2003,0.06,tourists
+Cambodia,2004,0.239,tourists
+Cambodia,2005,0.568,tourists
+Cambodia,2006,0.787,tourists
+Cambodia,2007,0.996,tourists
+Cambodia,2008,0.786,tourists
+Cambodia,2009,0.34,tourists
+Cambodia,2010,0.505,tourists
+Cambodia,2011,0.71,tourists
+Cambodia,2012,0.792,tourists
+Cambodia,2013,0.872,tourists
+Cambodia,2014,0.956,tourists
+Cambodia,2015,1.194,tourists
+Cambodia,2016,1.434,tourists
+Cambodia,2017,1.752,tourists
+Cambodia,2018,1.995,tourists
+Cambodia,2019,2.038,tourists
+Cambodia,2020,0.326,tourists
+Cambodia,2021,0.0305,tourists
+Cambodia,2022,0.97,tourists
+Canada,1995,18.206,tourists
+Canada,1996,18.973,tourists
+Canada,1997,19.111,tourists
+Canada,1998,17.648,tourists
+Canada,1999,18.366,tourists
+Canada,2000,19.183,tourists
+Canada,2001,18.359,tourists
+Canada,2002,17.705,tourists
+Canada,2003,17.739,tourists
+Canada,2004,19.596,tourists
+Canada,2005,21.099,tourists
+Canada,2006,22.731,tourists
+Canada,2007,25.163,tourists
+Canada,2008,27.034,tourists
+Canada,2009,26.203,tourists
+Canada,2010,28.893,tourists
+Canada,2011,30.445,tourists
+Canada,2012,32.267,tourists
+Canada,2013,32.996,tourists
+Canada,2014,33.526,tourists
+Canada,2015,32.265,tourists
+Canada,2016,31.278,tourists
+Canada,2017,32.73,tourists
+Canada,2018,33.44,tourists
+Canada,2019,33.064,tourists
+Canada,2020,8.971,tourists
+Canada,2021,4.954,tourists
+Canada,2022,21.4,tourists
+Canada,2023,30.346,tourists
+Canada,2024,33.091,tourists
+Central African Republic,2002,0.005,tourists
+Central African Republic,2003,0.006,tourists
+Central African Republic,2004,0.007,tourists
+Central African Republic,2005,0.008,tourists
+Central African Republic,2006,0.011,tourists
+Central African Republic,2010,0.038,tourists
+Sri Lanka,1995,0.504,tourists
+Sri Lanka,1996,0.494,tourists
+Sri Lanka,1997,0.531,tourists
+Sri Lanka,1998,0.518,tourists
+Sri Lanka,1999,0.497,tourists
+Sri Lanka,2000,0.524,tourists
+Sri Lanka,2001,0.505,tourists
+Sri Lanka,2002,0.533,tourists
+Sri Lanka,2003,0.561,tourists
+Sri Lanka,2004,0.68,tourists
+Sri Lanka,2005,0.727,tourists
+Sri Lanka,2006,0.757,tourists
+Sri Lanka,2007,0.862,tourists
+Sri Lanka,2008,0.966,tourists
+Sri Lanka,2009,0.963,tourists
+Sri Lanka,2010,1.122,tourists
+Sri Lanka,2011,1.239,tourists
+Sri Lanka,2012,1.269,tourists
+Sri Lanka,2013,1.262,tourists
+Sri Lanka,2014,1.311,tourists
+Sri Lanka,2015,1.356,tourists
+Sri Lanka,2016,1.448,tourists
+Sri Lanka,2017,1.439,tourists
+Sri Lanka,2018,1.476,tourists
+Sri Lanka,2019,1.441,tourists
+Sri Lanka,2020,0.305,tourists
+Sri Lanka,2021,0.309,tourists
+Sri Lanka,2022,1.1275,tourists
+Chad,2000,0.027,tourists
+Chad,2001,0.04,tourists
+Chad,2002,0.023,tourists
+Chile,2000,1.319,tourists
+Chile,2001,1.18,tourists
+Chile,2002,1.293,tourists
+Chile,2003,1.341,tourists
+Chile,2004,1.504,tourists
+Chile,2005,1.725,tourists
+Chile,2006,1.887,tourists
+Chile,2007,2.047,tourists
+Chile,2008,1.8995,tourists
+Chile,2009,1.9093,tourists
+Chile,2010,2.2186999999999997,tourists
+Chile,2011,2.6376,tourists
+Chile,2012,2.8371,tourists
+Chile,2013,2.999,tourists
+Chile,2014,3.169,tourists
+Chile,2015,3.359,tourists
+Chile,2016,3.553,tourists
+Chile,2017,3.62,tourists
+Chile,2018,3.825,tourists
+Chile,2019,3.346,tourists
+Chile,2020,0.963424622707412,tourists
+Chile,2021,0.5138777424712311,tourists
+Chile,2022,2.1546781988840698,tourists
+Chile,2023,3.75768427640641,tourists
+Chile,2024,3.68073833807045,tourists
+China,1995,4.52,tourists
+China,1996,5.061,tourists
+China,1997,5.324,tourists
+China,1998,8.426,tourists
+China,1999,9.232,tourists
+China,2000,10.473,tourists
+China,2001,12.133,tourists
+China,2002,16.602,tourists
+China,2003,20.222,tourists
+China,2004,28.853,tourists
+China,2005,31.026,tourists
+China,2006,34.524,tourists
+China,2007,40.954,tourists
+China,2008,45.844,tourists
+China,2009,47.656,tourists
+China,2010,57.386,tourists
+China,2011,70.25,tourists
+China,2012,83.182,tourists
+China,2013,98.185,tourists
+China,2014,116.593,tourists
+China,2015,127.86,tourists
+China,2016,135.13,tourists
+China,2017,143.035,tourists
+China,2018,149.72,tourists
+China,2019,154.632,tourists
+China,2020,20.334,tourists
+Taiwan,2020,2.336,tourists
+Taiwan,2021,0.36,tourists
+Taiwan,2022,1.483,tourists
+Taiwan,2023,11.796,tourists
+Taiwan,2024,16.85,tourists
+Colombia,1995,1.057,tourists
+Colombia,1996,0.929,tourists
+Colombia,1997,1.071,tourists
+Colombia,1998,1.093,tourists
+Colombia,1999,1.098,tourists
+Colombia,2000,1.235,tourists
+Colombia,2001,1.381,tourists
+Colombia,2002,1.277,tourists
+Colombia,2003,1.177,tourists
+Colombia,2004,1.405,tourists
+Colombia,2005,1.553,tourists
+Colombia,2007,2.028,tourists
+Colombia,2008,2.042,tourists
+Colombia,2009,2.122,tourists
+Colombia,2010,2.342,tourists
+Colombia,2011,2.522,tourists
+Colombia,2012,3.169,tourists
+Colombia,2013,3.605,tourists
+Colombia,2014,3.911,tourists
+Colombia,2015,3.862,tourists
+Colombia,2016,3.795,tourists
+Colombia,2017,4.017,tourists
+Colombia,2018,4.368,tourists
+Colombia,2019,4.479,tourists
+Colombia,2020,1.275,tourists
+Colombia,2021,3.004,tourists
+Colombia,2022,4.931,tourists
+DR Congo,1998,0.05,tourists
+DR Congo,1999,0.05,tourists
+DR Congo,2015,0.356,tourists
+DR Congo,2016,0.424,tourists
+Cook Islands,1995,0.006,tourists
+Cook Islands,1996,0.007,tourists
+Cook Islands,1997,0.008,tourists
+Cook Islands,1998,0.008,tourists
+Cook Islands,1999,0.008,tourists
+Cook Islands,2000,0.009,tourists
+Cook Islands,2001,0.009,tourists
+Cook Islands,2002,0.009,tourists
+Cook Islands,2003,0.01,tourists
+Cook Islands,2004,0.012,tourists
+Cook Islands,2005,0.013,tourists
+Cook Islands,2006,0.013,tourists
+Cook Islands,2007,0.013,tourists
+Cook Islands,2008,0.013,tourists
+Cook Islands,2009,0.012,tourists
+Cook Islands,2010,0.012,tourists
+Cook Islands,2011,0.013,tourists
+Cook Islands,2012,0.012,tourists
+Cook Islands,2013,0.012,tourists
+Cook Islands,2014,0.012,tourists
+Cook Islands,2015,0.013,tourists
+Cook Islands,2016,0.014,tourists
+Cook Islands,2017,0.013300000000000001,tourists
+Cook Islands,2018,0.014,tourists
+Cook Islands,2019,0.014,tourists
+Cook Islands,2020,0.0037,tourists
+Cook Islands,2021,0.0047,tourists
+Cook Islands,2022,0.009,tourists
+Costa Rica,1995,0.273,tourists
+Costa Rica,1996,0.283,tourists
+Costa Rica,1997,0.288,tourists
+Costa Rica,1998,0.33,tourists
+Costa Rica,1999,0.353,tourists
+Costa Rica,2000,0.381,tourists
+Costa Rica,2001,0.361,tourists
+Costa Rica,2002,0.364,tourists
+Costa Rica,2003,0.373,tourists
+Costa Rica,2004,0.425,tourists
+Costa Rica,2005,0.487,tourists
+Costa Rica,2006,0.485,tourists
+Costa Rica,2007,0.577,tourists
+Costa Rica,2008,0.528,tourists
+Costa Rica,2009,0.579,tourists
+Costa Rica,2010,0.662,tourists
+Costa Rica,2011,0.717,tourists
+Costa Rica,2012,0.773,tourists
+Costa Rica,2013,0.79,tourists
+Costa Rica,2014,0.798,tourists
+Costa Rica,2015,0.919,tourists
+Costa Rica,2016,1.036,tourists
+Costa Rica,2017,1.15,tourists
+Costa Rica,2018,1.079,tourists
+Costa Rica,2019,1.153,tourists
+Costa Rica,2020,0.287966,tourists
+Costa Rica,2021,0.53976,tourists
+Costa Rica,2022,0.876484,tourists
+Costa Rica,2023,1.191627,tourists
+Costa Rica,2024,1.3841690000000002,tourists
+Croatia,2008,2.357,tourists
+Croatia,2009,2.497,tourists
+Croatia,2010,1.873,tourists
+Croatia,2011,2.88,tourists
+Croatia,2012,2.68,tourists
+Croatia,2013,2.927,tourists
+Croatia,2014,2.763,tourists
+Croatia,2015,2.578,tourists
+Croatia,2016,1.615,tourists
+Croatia,2017,1.923,tourists
+Croatia,2018,2.058,tourists
+Croatia,2019,2.255,tourists
+Croatia,2020,0.493,tourists
+Croatia,2021,0.639,tourists
+Croatia,2022,1.351,tourists
+Croatia,2023,2.061,tourists
+Croatia,2024,2.124,tourists
+Cuba,1995,0.072,tourists
+Cuba,1996,0.072,tourists
+Cuba,1997,0.083,tourists
+Cuba,1998,0.094,tourists
+Cuba,1999,0.097,tourists
+Cuba,2000,0.139,tourists
+Cuba,2001,0.121,tourists
+Cuba,2002,0.111,tourists
+Cuba,2003,0.113,tourists
+Cuba,2004,0.124,tourists
+Cuba,2005,0.162,tourists
+Cuba,2006,0.199,tourists
+Cuba,2007,0.194,tourists
+Cuba,2008,0.202,tourists
+Cuba,2009,0.206,tourists
+Cuba,2010,0.251,tourists
+Cuba,2011,0.253,tourists
+Cuba,2012,0.213,tourists
+Cuba,2013,0.286,tourists
+Cuba,2014,0.355,tourists
+Cuba,2015,0.58,tourists
+Cuba,2016,0.385,tourists
+Cuba,2017,0.459,tourists
+Cuba,2018,0.552,tourists
+Cuba,2019,0.65,tourists
+Cuba,2020,0.271,tourists
+Cuba,2021,0.244,tourists
+Cuba,2022,0.732,tourists
+Cyprus,2020,0.48580599999999996,tourists
+Cyprus,2021,0.51366,tourists
+Cyprus,2022,1.259643,tourists
+Cyprus,2023,1.680345,tourists
+Cyprus,2024,1.754937,tourists
+Czechia,2003,7.213,tourists
+Czechia,2004,6.643,tourists
+Czechia,2005,6.963,tourists
+Czechia,2006,6.393,tourists
+Czechia,2007,9.048,tourists
+Czechia,2008,9.665,tourists
+Czechia,2009,8.904,tourists
+Czechia,2010,8.673,tourists
+Czechia,2011,5.279,tourists
+Czechia,2012,5.419,tourists
+Czechia,2013,5.781,tourists
+Czechia,2014,5.651,tourists
+Czechia,2015,5.856,tourists
+Czechia,2016,6.027,tourists
+Czechia,2017,6.775,tourists
+Czechia,2018,7.39,tourists
+Czechia,2019,7.346,tourists
+Czechia,2020,2.399,tourists
+Czechia,2021,3.264,tourists
+Czechia,2022,6.827,tourists
+Czechia,2023,7.832,tourists
+Czechia,2024,7.523,tourists
+Denmark,1996,5.035,tourists
+Denmark,1997,4.693,tourists
+Denmark,1998,4.788,tourists
+Denmark,1999,4.744,tourists
+Denmark,2000,5.011,tourists
+Denmark,2001,4.946,tourists
+Denmark,2002,4.935,tourists
+Denmark,2003,5.564,tourists
+Denmark,2004,4.63,tourists
+Denmark,2005,5.469,tourists
+Denmark,2006,6.129,tourists
+Denmark,2007,6.564,tourists
+Denmark,2008,6.347,tourists
+Denmark,2009,7.037,tourists
+Denmark,2010,7.726,tourists
+Denmark,2011,7.846,tourists
+Denmark,2012,7.843,tourists
+Denmark,2013,6.977,tourists
+Denmark,2014,8.528,tourists
+Denmark,2015,8.991,tourists
+Denmark,2016,9.651,tourists
+Denmark,2017,8.087,tourists
+Denmark,2018,7.475,tourists
+Denmark,2019,9.088,tourists
+Denmark,2020,4.23,tourists
+Denmark,2021,3.182,tourists
+Denmark,2022,6.043,tourists
+Dominican Republic,1995,0.168,tourists
+Dominican Republic,1996,0.358,tourists
+Dominican Republic,1997,0.355,tourists
+Dominican Republic,1998,0.354,tourists
+Dominican Republic,1999,0.363,tourists
+Dominican Republic,2000,0.36,tourists
+Dominican Republic,2001,0.331,tourists
+Dominican Republic,2002,0.332,tourists
+Dominican Republic,2003,0.321,tourists
+Dominican Republic,2004,0.368,tourists
+Dominican Republic,2005,0.419,tourists
+Dominican Republic,2006,0.42,tourists
+Dominican Republic,2007,0.443,tourists
+Dominican Republic,2008,0.413,tourists
+Dominican Republic,2009,0.415,tourists
+Dominican Republic,2010,0.401,tourists
+Dominican Republic,2011,0.408,tourists
+Dominican Republic,2012,0.418,tourists
+Dominican Republic,2013,0.392,tourists
+Dominican Republic,2014,0.427,tourists
+Dominican Republic,2015,0.478,tourists
+Dominican Republic,2016,0.5,tourists
+Dominican Republic,2017,0.522,tourists
+Dominican Republic,2018,0.514,tourists
+Dominican Republic,2019,0.532,tourists
+Dominican Republic,2020,0.20990199999999998,tourists
+Dominican Republic,2021,0.555736,tourists
+Dominican Republic,2022,0.77971,tourists
+Dominican Republic,2023,0.939723204043987,tourists
+Dominican Republic,2024,0.928767158156173,tourists
+Ecuador,1995,0.271,tourists
+Ecuador,1996,0.275,tourists
+Ecuador,1997,0.321,tourists
+Ecuador,1998,0.33,tourists
+Ecuador,1999,0.386,tourists
+Ecuador,2000,0.52,tourists
+Ecuador,2001,0.562,tourists
+Ecuador,2002,0.627,tourists
+Ecuador,2003,0.613,tourists
+Ecuador,2004,0.603,tourists
+Ecuador,2005,0.664,tourists
+Ecuador,2006,0.733,tourists
+Ecuador,2007,0.801,tourists
+Ecuador,2008,0.815,tourists
+Ecuador,2009,0.814,tourists
+Ecuador,2010,0.899,tourists
+Ecuador,2011,1.022,tourists
+Ecuador,2012,1.022,tourists
+Ecuador,2013,1.138,tourists
+Ecuador,2014,1.096,tourists
+Ecuador,2015,1.221,tourists
+Ecuador,2016,1.366,tourists
+Ecuador,2017,1.347,tourists
+Ecuador,2018,1.402,tourists
+Ecuador,2019,1.515,tourists
+Ecuador,2020,0.508,tourists
+Ecuador,2021,0.868,tourists
+Ecuador,2022,1.338,tourists
+El Salvador,2010,0.999,tourists
+El Salvador,2011,1.16,tourists
+El Salvador,2012,1.163,tourists
+El Salvador,2013,1.166,tourists
+El Salvador,2014,1.163,tourists
+El Salvador,2015,1.25,tourists
+El Salvador,2016,1.411,tourists
+El Salvador,2017,1.394,tourists
+El Salvador,2018,1.26,tourists
+El Salvador,2019,1.331,tourists
+El Salvador,2020,0.385,tourists
+El Salvador,2021,0.801,tourists
+El Salvador,2022,1.27,tourists
+El Salvador,2023,1.51965035793,tourists
+El Salvador,2024,1.88177230479227,tourists
+Ethiopia,1995,0.12,tourists
+Ethiopia,1996,0.133,tourists
+Ethiopia,2024,0.896,tourists
+Estonia,1995,1.764,tourists
+Estonia,1996,1.547,tourists
+Estonia,1997,1.616,tourists
+Estonia,1998,1.659,tourists
+Estonia,1999,1.78,tourists
+Estonia,2000,1.8,tourists
+Estonia,2001,1.658,tourists
+Estonia,2002,1.849,tourists
+Estonia,2003,2.075,tourists
+Estonia,2006,0.438,tourists
+Estonia,2007,0.677,tourists
+Estonia,2008,0.692,tourists
+Estonia,2009,0.752,tourists
+Estonia,2010,0.955,tourists
+Estonia,2011,1.054,tourists
+Estonia,2012,1.147,tourists
+Estonia,2013,1.166,tourists
+Estonia,2014,1.426,tourists
+Estonia,2015,1.25,tourists
+Estonia,2016,1.339,tourists
+Estonia,2017,1.279,tourists
+Estonia,2018,2.069,tourists
+Estonia,2019,1.702,tourists
+Estonia,2020,0.558,tourists
+Estonia,2021,0.575,tourists
+Estonia,2022,1.09,tourists
+Fiji,1999,0.40451,tourists
+Fiji,2000,0.294286,tourists
+Fiji,2001,0.342067,tourists
+Fiji,2002,0.39511799999999997,tourists
+Fiji,2003,0.424058,tourists
+Fiji,2004,0.46190699999999996,tourists
+Fiji,2005,0.535063,tourists
+Fiji,2006,0.5462469999999999,tourists
+Fiji,2007,0.53519,tourists
+Fiji,2008,0.578962,tourists
+Fiji,2009,0.5368890000000001,tourists
+Fiji,2010,0.625779,tourists
+Fiji,2011,0.667729,tourists
+Fiji,2012,0.6525019999999999,tourists
+Fiji,2016,0.756288,tourists
+Fiji,2017,0.8004410000000001,tourists
+Fiji,2018,0.831639,tourists
+Fiji,2019,0.863518,tourists
+Fiji,2020,0.16315100000000002,tourists
+Fiji,2021,0.018314,tourists
+Fiji,2022,0.571874,tourists
+Fiji,2023,0.862116,tourists
+Fiji,2024,0.836183,tourists
+Finland,1995,5.147,tourists
+Finland,1996,4.918,tourists
+Finland,1997,5.233,tourists
+Finland,1998,4.743,tourists
+Finland,1999,5.314,tourists
+Finland,2000,5.914,tourists
+Finland,2001,5.824,tourists
+Finland,2002,5.857,tourists
+Finland,2003,5.585,tourists
+Finland,2004,5.798,tourists
+Finland,2005,5.902,tourists
+Finland,2006,5.756,tourists
+Finland,2007,5.749,tourists
+Finland,2008,5.854,tourists
+Finland,2009,5.832,tourists
+Finland,2010,6.633,tourists
+Finland,2011,7.274,tourists
+Finland,2012,9.055,tourists
+Finland,2013,8.562,tourists
+Finland,2014,8.731,tourists
+Finland,2015,8.904,tourists
+Finland,2016,9.125,tourists
+Finland,2017,9.33,tourists
+Finland,2018,9.45,tourists
+Finland,2019,9.41,tourists
+Finland,2020,2.33,tourists
+Finland,2021,1.8,tourists
+Finland,2022,6.18,tourists
+Finland,2023,7.28,tourists
+Finland,2024,7.2,tourists
+France,1995,18.686,tourists
+France,1996,18.151,tourists
+France,1997,17.115,tourists
+France,1998,18.077,tourists
+France,1999,16.709,tourists
+France,2000,19.886,tourists
+France,2001,19.265,tourists
+France,2002,18.315,tourists
+France,2003,18.576,tourists
+France,2004,21.131,tourists
+France,2005,22.48,tourists
+France,2006,22.24,tourists
+France,2007,28.103,tourists
+France,2008,25.506,tourists
+France,2009,25.14,tourists
+France,2010,25.041,tourists
+France,2011,26.155,tourists
+France,2012,25.317,tourists
+France,2013,26.062,tourists
+France,2014,27.919,tourists
+France,2015,26.648,tourists
+France,2016,26.483,tourists
+France,2017,29.055,tourists
+France,2018,30.509,tourists
+France,2019,30.407,tourists
+France,2020,11.937,tourists
+France,2021,13.681,tourists
+France,2022,28.085,tourists
+France,2023,33.018,tourists
+France,2024,36.522,tourists
+French Guiana,2020,0.073457,tourists
+French Guiana,2021,0.105297,tourists
+French Guiana,2022,0.1541,tourists
+French Guiana,2023,0.154626,tourists
+French Guiana,2024,0.146901,tourists
+French Polynesia,1995,0.063,tourists
+French Polynesia,1996,0.065,tourists
+French Polynesia,2009,0.088,tourists
+French Polynesia,2010,0.089,tourists
+French Polynesia,2011,0.084,tourists
+French Polynesia,2012,0.083,tourists
+French Polynesia,2014,0.048,tourists
+French Polynesia,2015,0.055,tourists
+French Polynesia,2016,0.048,tourists
+French Polynesia,2017,0.055,tourists
+French Polynesia,2018,0.047,tourists
+French Polynesia,2019,0.063,tourists
+French Polynesia,2020,0.012,tourists
+Gabon,1998,0.203,tourists
+Gabon,1999,0.187,tourists
+Gabon,2000,0.168,tourists
+Gabon,2001,0.189,tourists
+Gabon,2002,0.219,tourists
+Gabon,2003,0.236,tourists
+Georgia,1995,0.228,tourists
+Georgia,1996,0.219,tourists
+Georgia,1997,0.355,tourists
+Georgia,1998,0.433,tourists
+Georgia,1999,0.373,tourists
+Georgia,2000,0.315,tourists
+Georgia,2001,0.306,tourists
+Georgia,2002,0.317,tourists
+Georgia,2004,0.466,tourists
+Georgia,2005,0.857,tourists
+Georgia,2006,1.346,tourists
+Georgia,2007,1.473,tourists
+Georgia,2008,1.872,tourists
+Georgia,2009,1.98,tourists
+Georgia,2010,2.086,tourists
+Georgia,2011,2.237,tourists
+Georgia,2012,2.734,tourists
+Georgia,2013,3.22,tourists
+Georgia,2014,3.106,tourists
+Georgia,2015,3.136,tourists
+Georgia,2016,3.4,tourists
+Georgia,2017,3.851,tourists
+Georgia,2018,3.698,tourists
+Georgia,2019,3.78,tourists
+Georgia,2020,0.398,tourists
+Georgia,2021,0.473,tourists
+Georgia,2022,0.944,tourists
+Georgia,2023,1.359,tourists
+Georgia,2024,1.464,tourists
+Gambia,2005,0.387,tourists
+Gambia,2006,0.307,tourists
+Germany,1997,55.8,tourists
+Germany,1998,69.2,tourists
+Germany,1999,78.1,tourists
+Germany,2000,80.507,tourists
+Germany,2001,81.551,tourists
+Germany,2002,80.393,tourists
+Germany,2003,85.345,tourists
+Germany,2004,84.859,tourists
+Germany,2005,86.622,tourists
+Germany,2006,81.801,tourists
+Germany,2007,82.099,tourists
+Germany,2008,86.201,tourists
+Germany,2009,85.547,tourists
+Germany,2010,85.872,tourists
+Germany,2011,84.692,tourists
+Germany,2012,82.729,tourists
+Germany,2013,87.459,tourists
+Germany,2014,83.008,tourists
+Germany,2015,83.737,tourists
+Germany,2016,90.966,tourists
+Germany,2017,92.402,tourists
+Germany,2018,108.542,tourists
+Germany,2019,99.533,tourists
+Germany,2020,36.867,tourists
+Germany,2021,48.667,tourists
+Germany,2022,86.623,tourists
+Germany,2023,102.058,tourists
+Germany,2024,114.397,tourists
+Ghana,2015,0.1576,tourists
+Ghana,2016,0.1683,tourists
+Ghana,2017,0.19240000000000002,tourists
+Ghana,2018,0.19240000000000002,tourists
+Ghana,2019,0.2221,tourists
+Ghana,2020,0.1598,tourists
+Greece,2008,3.765,tourists
+Greece,2009,3.835,tourists
+Greece,2010,3.799,tourists
+Greece,2011,4.941,tourists
+Greece,2012,4.681,tourists
+Greece,2013,4.594,tourists
+Greece,2014,5.802,tourists
+Greece,2015,6.291,tourists
+Greece,2016,7.235,tourists
+Greece,2017,7.685,tourists
+Greece,2018,7.961,tourists
+Greece,2019,7.848,tourists
+Greece,2020,2.324,tourists
+Greece,2021,2.026,tourists
+Greece,2022,5.094,tourists
+Guatemala,2009,0.562,tourists
+Guatemala,2010,0.585,tourists
+Guatemala,2011,0.596,tourists
+Guatemala,2012,0.58,tourists
+Guatemala,2013,0.686,tourists
+Guatemala,2014,0.84,tourists
+Guatemala,2015,0.939,tourists
+Guatemala,2016,1.053,tourists
+Guatemala,2017,1.06525,tourists
+Guatemala,2018,1.229,tourists
+Guatemala,2019,1.2986,tourists
+Guatemala,2020,0.4015,tourists
+Guatemala,2021,0.4144,tourists
+Guatemala,2022,1.1849,tourists
+Honduras,1995,0.149,tourists
+Honduras,1996,0.162,tourists
+Honduras,1997,0.183,tourists
+Honduras,1998,0.202,tourists
+Honduras,1999,0.235,tourists
+Honduras,2000,0.274,tourists
+Honduras,2001,0.279,tourists
+Honduras,2002,0.279,tourists
+Honduras,2003,0.277,tourists
+Honduras,2004,0.295,tourists
+Honduras,2005,0.284,tourists
+Honduras,2006,0.295,tourists
+Honduras,2007,0.315,tourists
+Honduras,2008,0.387,tourists
+Honduras,2009,0.395,tourists
+Honduras,2010,0.408,tourists
+Honduras,2011,0.449,tourists
+Honduras,2012,0.464,tourists
+Honduras,2013,0.471,tourists
+Honduras,2014,0.557,tourists
+Honduras,2015,0.692,tourists
+Honduras,2016,0.664,tourists
+Honduras,2017,0.485,tourists
+Honduras,2018,0.501,tourists
+Hungary,2005,6.994,tourists
+Hungary,2006,6.007,tourists
+Hungary,2007,5.734,tourists
+Hungary,2008,6.155,tourists
+Hungary,2009,5.672,tourists
+Hungary,2010,5.297,tourists
+Hungary,2011,5.335,tourists
+Hungary,2012,4.881,tourists
+Hungary,2013,4.912,tourists
+Hungary,2014,5.587,tourists
+Hungary,2015,6.382,tourists
+Hungary,2016,7.091,tourists
+Hungary,2017,7.539,tourists
+Hungary,2018,8.649,tourists
+Hungary,2019,9.373,tourists
+Hungary,2020,3.908,tourists
+Hungary,2021,4.358,tourists
+Hungary,2022,7.167,tourists
+Hungary,2023,8.14,tourists
+Hungary,2024,8.912,tourists
+Iceland,1995,0.166,tourists
+Iceland,1996,0.19,tourists
+Iceland,1997,0.203,tourists
+Iceland,1998,0.227,tourists
+Iceland,1999,0.257,tourists
+Iceland,2000,0.283,tourists
+Iceland,2005,0.364,tourists
+Iceland,2006,0.44,tourists
+Iceland,2007,0.46,tourists
+Iceland,2008,0.414,tourists
+Iceland,2009,0.259,tourists
+Iceland,2010,0.299,tourists
+Iceland,2011,0.341,tourists
+Iceland,2012,0.358,tourists
+Iceland,2013,0.365,tourists
+Iceland,2014,0.4,tourists
+Iceland,2015,0.45,tourists
+Iceland,2016,0.536,tourists
+Iceland,2017,0.619,tourists
+Iceland,2018,0.668,tourists
+Iceland,2019,0.611,tourists
+Iceland,2020,0.13,tourists
+Iceland,2021,0.219,tourists
+India,1995,3.056,tourists
+India,1996,3.464,tourists
+India,1997,3.726,tourists
+India,1998,3.811,tourists
+India,1999,4.115,tourists
+India,2000,4.416,tourists
+India,2001,4.564,tourists
+India,2002,4.94,tourists
+India,2003,5.351,tourists
+India,2004,6.213,tourists
+India,2005,7.185,tourists
+India,2006,8.34,tourists
+India,2007,9.783,tourists
+India,2008,10.868,tourists
+India,2009,11.067,tourists
+India,2010,12.988,tourists
+India,2011,13.994,tourists
+India,2012,14.92,tourists
+India,2013,16.626,tourists
+India,2014,18.33,tourists
+India,2015,20.376,tourists
+India,2016,21.872,tourists
+India,2019,26.689,tourists
+India,2020,7.117,tourists
+India,2021,8.397,tourists
+India,2022,21.305,tourists
+India,2023,27.513,tourists
+India,2024,30.446,tourists
+Indonesia,2022,3.379,tourists
+Indonesia,2023,7.311,tourists
+Indonesia,2024,8.484,tourists
+Iran,1995,1,tourists
+Iran,1996,1.218,tourists
+Iran,1997,1.433,tourists
+Iran,1998,1.69,tourists
+Iran,1999,1.856,tourists
+Iran,2000,2.286,tourists
+Iran,2001,2.4,tourists
+Iran,2002,2.921,tourists
+Iran,2021,2.402,tourists
+Israel,1995,2.259,tourists
+Israel,1996,2.505,tourists
+Israel,1997,2.707,tourists
+Israel,1998,2.983,tourists
+Israel,1999,3.203,tourists
+Israel,2000,3.53,tourists
+Israel,2001,3.561,tourists
+Israel,2002,3.273,tourists
+Israel,2003,3.299,tourists
+Israel,2004,3.614,tourists
+Israel,2005,3.687,tourists
+Israel,2006,3.713,tourists
+Israel,2007,4.147,tourists
+Israel,2008,4.207,tourists
+Israel,2009,4.007,tourists
+Israel,2010,4.269,tourists
+Israel,2011,4.387,tourists
+Israel,2012,4.349,tourists
+Israel,2013,4.757,tourists
+Israel,2014,5.181,tourists
+Israel,2015,5.891,tourists
+Israel,2016,6.781,tourists
+Israel,2017,7.597,tourists
+Israel,2018,8.473,tourists
+Israel,2019,9.179,tourists
+Israel,2020,1.544,tourists
+Israel,2021,3.022,tourists
+Israel,2022,8.432,tourists
+Israel,2023,9.048,tourists
+Israel,2024,7.084,tourists
+Italy,1996,18.173,tourists
+Italy,1997,17.254,tourists
+Italy,1998,17.698,tourists
+Italy,1999,17.361,tourists
+Italy,2000,20.08,tourists
+Italy,2001,20.567,tourists
+Italy,2002,22.978,tourists
+Italy,2003,24.572,tourists
+Italy,2004,21.557,tourists
+Italy,2005,23.147,tourists
+Italy,2006,24.022,tourists
+Italy,2007,25.789,tourists
+Italy,2008,26.464,tourists
+Italy,2009,27.49,tourists
+Italy,2010,28.188,tourists
+Italy,2011,27.831,tourists
+Italy,2012,27.376,tourists
+Italy,2013,26.305,tourists
+Italy,2014,26.862,tourists
+Italy,2015,27.494,tourists
+Italy,2016,29.067,tourists
+Italy,2017,31.805,tourists
+Italy,2018,33.3471,tourists
+Italy,2019,34.703,tourists
+Italy,2020,11.9595,tourists
+Italy,2021,12.354,tourists
+Italy,2022,24.97,tourists
+Italy,2023,30.99,tourists
+Italy,2024,34.585,tourists
+Kazakhstan,1996,0.523,tourists
+Kazakhstan,1997,0.419,tourists
+Kazakhstan,1998,0.502,tourists
+Kazakhstan,1999,0.398,tourists
+Kazakhstan,2000,1.247,tourists
+Kazakhstan,2001,2.294,tourists
+Kazakhstan,2002,2.274,tourists
+Kazakhstan,2003,2.374,tourists
+Kazakhstan,2004,3.915,tourists
+Kazakhstan,2005,2.975,tourists
+Kazakhstan,2006,3.615,tourists
+Kazakhstan,2007,4.449,tourists
+Kazakhstan,2008,4.239,tourists
+Kazakhstan,2009,5.309,tourists
+Kazakhstan,2010,5.893,tourists
+Kazakhstan,2011,7.852,tourists
+Kazakhstan,2012,8.875,tourists
+Kazakhstan,2013,9.931,tourists
+Kazakhstan,2014,10.23,tourists
+Jordan,1995,1.128,tourists
+Jordan,1996,1.141,tourists
+Jordan,1997,1.233,tourists
+Jordan,1998,1.347,tourists
+Jordan,1999,1.561,tourists
+Jordan,2000,1.625,tourists
+Jordan,2001,1.755,tourists
+Jordan,2002,1.276,tourists
+Jordan,2003,1.229,tourists
+Jordan,2004,1.42,tourists
+Jordan,2005,1.523,tourists
+Jordan,2006,2.139,tourists
+Jordan,2007,2.094,tourists
+Jordan,2008,1.972,tourists
+Jordan,2009,2.054,tourists
+Jordan,2010,2.708,tourists
+Jordan,2011,1.931,tourists
+Jordan,2012,1.567,tourists
+Jordan,2013,1.498,tourists
+Jordan,2014,1.23,tourists
+Jordan,2016,1.511,tourists
+Jordan,2017,1.592,tourists
+Jordan,2018,1.501,tourists
+Jordan,2019,1.537,tourists
+Jordan,2020,0.406,tourists
+Jordan,2021,0.846,tourists
+Jordan,2022,1.399,tourists
+Kuwait,1995,0.878,tourists
+Kuwait,1996,1.051,tourists
+Kuwait,1997,1.097,tourists
+Kuwait,1998,1.264,tourists
+Kuwait,1999,1.209,tourists
+Kuwait,2000,1.236,tourists
+Kuwait,2001,1.666,tourists
+Kuwait,2002,1.725,tourists
+Kuwait,2003,1.774,tourists
+Kuwait,2004,1.928,tourists
+Kuwait,2005,2.173,tourists
+Kuwait,2006,2.529,tourists
+Kuwait,2007,2.649,tourists
+Kyrgyzstan,1995,0.042,tourists
+Kyrgyzstan,1998,0.033,tourists
+Kyrgyzstan,1999,0.045,tourists
+Kyrgyzstan,2000,0.047,tourists
+Kyrgyzstan,2001,0.046,tourists
+Kyrgyzstan,2002,0.059,tourists
+Kyrgyzstan,2003,0.116,tourists
+Kyrgyzstan,2004,0.239,tourists
+Kyrgyzstan,2005,0.201,tourists
+Kyrgyzstan,2006,0.454,tourists
+Kyrgyzstan,2007,0.559,tourists
+Latvia,2009,1.573,tourists
+Latvia,2010,1.65,tourists
+Latvia,2011,1.53,tourists
+Latvia,2012,1.398,tourists
+Latvia,2013,1.246,tourists
+Latvia,2014,1.362,tourists
+Latvia,2015,1.242,tourists
+Latvia,2016,1.25,tourists
+Latvia,2017,1.265,tourists
+Latvia,2018,1.368,tourists
+Latvia,2019,1.48,tourists
+Latvia,2020,0.432,tourists
+Latvia,2021,0.512,tourists
+Latvia,2022,1.303,tourists
+Latvia,2023,1.705,tourists
+Latvia,2024,1.799,tourists
+Libya,1995,0.484,tourists
+Libya,1996,0.493,tourists
+Libya,1997,0.65,tourists
+Lithuania,1995,1.925,tourists
+Lithuania,1996,2.864,tourists
+Lithuania,1997,2.981,tourists
+Lithuania,1998,3.241,tourists
+Lithuania,1999,3.487,tourists
+Lithuania,2000,3.632,tourists
+Lithuania,2001,3.39,tourists
+Lithuania,2002,3.584,tourists
+Lithuania,2003,3.502,tourists
+Lithuania,2005,1.633,tourists
+Lithuania,2006,1.789,tourists
+Lithuania,2007,1.661,tourists
+Lithuania,2008,1.757,tourists
+Lithuania,2009,1.288,tourists
+Lithuania,2010,1.411,tourists
+Lithuania,2011,1.526,tourists
+Lithuania,2012,1.708,tourists
+Lithuania,2013,1.764,tourists
+Lithuania,2014,1.789,tourists
+Lithuania,2015,1.86,tourists
+Lithuania,2016,1.953,tourists
+Lithuania,2017,2.032,tourists
+Lithuania,2018,2.244,tourists
+Lithuania,2019,2.347,tourists
+Lithuania,2020,0.682,tourists
+Lithuania,2021,0.8302,tourists
+Lithuania,2022,1.919,tourists
+Lithuania,2023,2.153,tourists
+Lithuania,2024,2.276,tourists
+Luxembourg,1997,0.694,tourists
+Luxembourg,1998,0.757,tourists
+Luxembourg,1999,0.809,tourists
+Luxembourg,2000,0.95,tourists
+Luxembourg,2001,0.923,tourists
+Luxembourg,2002,1.049,tourists
+Luxembourg,2003,1.021,tourists
+Luxembourg,2004,1.1,tourists
+Luxembourg,2005,1.185,tourists
+Luxembourg,2006,1.084,tourists
+Luxembourg,2007,1.132,tourists
+Luxembourg,2008,1.19,tourists
+Luxembourg,2009,1.362,tourists
+Luxembourg,2010,1.237,tourists
+Luxembourg,2011,1.643,tourists
+Luxembourg,2012,1.58,tourists
+Luxembourg,2013,1.624,tourists
+Luxembourg,2014,1.815,tourists
+Luxembourg,2015,1.702,tourists
+Luxembourg,2016,1.588,tourists
+Luxembourg,2017,2.346,tourists
+Luxembourg,2018,2.51,tourists
+Luxembourg,2019,2.548,tourists
+Luxembourg,2020,1.46,tourists
+Luxembourg,2021,1.814,tourists
+Luxembourg,2022,2.819,tourists
+Madagascar,1995,0.039,tourists
+Malawi,2019,0.12,tourists
+Maldives,1995,0.032,tourists
+Maldives,1996,0.032,tourists
+Maldives,1997,0.033,tourists
+Maldives,1998,0.037,tourists
+Maldives,1999,0.042,tourists
+Maldives,2000,0.042,tourists
+Maldives,2001,0.041,tourists
+Maldives,2002,0.043,tourists
+Maldives,2003,0.044,tourists
+Maldives,2004,0.061,tourists
+Maldives,2005,0.077,tourists
+Maldives,2006,0.074,tourists
+Maldives,2007,0.102,tourists
+Maldives,2008,0.123,tourists
+Malta,1995,0.163,tourists
+Malta,1996,0.168,tourists
+Malta,1997,0.172,tourists
+Malta,1998,0.167,tourists
+Malta,1999,0.179,tourists
+Malta,2000,0.2,tourists
+Malta,2001,0.179,tourists
+Malta,2002,0.157,tourists
+Malta,2003,0.174,tourists
+Malta,2004,0.203,tourists
+Malta,2005,0.225,tourists
+Malta,2006,0.257,tourists
+Malta,2007,0.28,tourists
+Malta,2008,0.261,tourists
+Malta,2009,0.264,tourists
+Malta,2010,0.294,tourists
+Malta,2011,0.309,tourists
+Malta,2012,0.331,tourists
+Malta,2013,0.363,tourists
+Malta,2014,0.391,tourists
+Malta,2015,0.428,tourists
+Malta,2016,0.497,tourists
+Malta,2017,0.573,tourists
+Malta,2018,0.667,tourists
+Malta,2019,0.707,tourists
+Malta,2020,0.197,tourists
+Malta,2021,0.303,tourists
+Malta,2022,0.6017,tourists
+Malta,2023,0.823,tourists
+Malta,2024,0.844,tourists
+Mauritius,1995,0.107,tourists
+Mauritius,1996,0.12,tourists
+Mauritius,1997,0.132,tourists
+Mauritius,1998,0.143,tourists
+Mauritius,1999,0.154,tourists
+Mauritius,2000,0.163,tourists
+Mauritius,2001,0.161,tourists
+Mauritius,2002,0.162,tourists
+Mauritius,2003,0.161,tourists
+Mauritius,2004,0.18,tourists
+Mauritius,2005,0.183,tourists
+Mauritius,2006,0.186,tourists
+Mauritius,2007,0.213,tourists
+Mauritius,2008,0.226,tourists
+Mauritius,2009,0.196,tourists
+Mauritius,2010,0.212,tourists
+Mauritius,2011,0.219,tourists
+Mauritius,2012,0.237,tourists
+Mauritius,2013,0.228,tourists
+Mauritius,2014,0.223,tourists
+Mauritius,2015,0.242,tourists
+Mauritius,2016,0.26,tourists
+Mauritius,2017,0.283,tourists
+Mauritius,2018,0.296,tourists
+Mauritius,2019,0.32,tourists
+Mauritius,2020,0.065,tourists
+Mauritius,2021,0.042,tourists
+Mauritius,2022,0.2293,tourists
+Mexico,1995,8.45,tourists
+Mexico,1996,9.001,tourists
+Mexico,1997,8.91,tourists
+Mexico,1998,9.637,tourists
+Mexico,1999,10.352,tourists
+Mexico,2000,11.079,tourists
+Mexico,2001,12.075,tourists
+Mexico,2002,11.948,tourists
+Mexico,2003,11.044,tourists
+Mexico,2004,12.494,tourists
+Mexico,2005,13.305,tourists
+Mexico,2006,14.002,tourists
+Mexico,2007,15.257,tourists
+Mexico,2008,14.527,tourists
+Mexico,2009,14.104,tourists
+Mexico,2010,14.334,tourists
+Mexico,2011,14.799,tourists
+Mexico,2012,15.581,tourists
+Mexico,2013,15.911,tourists
+Mexico,2014,18.261,tourists
+Mexico,2015,19.603,tourists
+Mexico,2016,20.223,tourists
+Mexico,2017,19.067,tourists
+Mexico,2018,19.748,tourists
+Mexico,2019,19.81,tourists
+Mexico,2020,7.345346999999999,tourists
+Mexico,2021,11.685057,tourists
+Mexico,2022,13.750191000000001,tourists
+Mexico,2023,15.999591,tourists
+Mexico,2024,18.81743,tourists
+Moldova,1995,0.071,tourists
+Moldova,1996,0.054,tourists
+Moldova,1997,0.035,tourists
+Moldova,1998,0.028,tourists
+Moldova,1999,0.037,tourists
+Moldova,2000,0.032,tourists
+Moldova,2001,0.03,tourists
+Moldova,2002,0.052,tourists
+Moldova,2003,0.067,tourists
+Moldova,2004,0.068,tourists
+Moldova,2005,0.057,tourists
+Moldova,2006,0.068,tourists
+Moldova,2007,0.082,tourists
+Moldova,2008,0.085,tourists
+Moldova,2009,0.093,tourists
+Moldova,2010,0.1169,tourists
+Moldova,2011,0.1359,tourists
+Moldova,2012,0.1464,tourists
+Moldova,2013,0.15730000000000002,tourists
+Moldova,2014,0.1795,tourists
+Moldova,2015,0.18569999999999998,tourists
+Moldova,2016,0.17,tourists
+Moldova,2017,0.216,tourists
+Moldova,2018,0.251,tourists
+Moldova,2019,0.289,tourists
+Moldova,2020,0.073099,tourists
+Moldova,2021,0.216634,tourists
+Moldova,2022,0.31720499999999996,tourists
+Moldova,2023,0.354149,tourists
+Moldova,2024,0.391228,tourists
+Morocco,1995,1.317,tourists
+Morocco,1996,1.212,tourists
+Morocco,1997,1.203,tourists
+Morocco,1998,1.275,tourists
+Morocco,1999,1.545,tourists
+Morocco,2000,1.508,tourists
+Morocco,2001,1.701,tourists
+Morocco,2002,1.533,tourists
+Morocco,2003,1.612,tourists
+Morocco,2004,1.603,tourists
+Morocco,2005,2.247,tourists
+Morocco,2006,2.135,tourists
+Morocco,2007,2.669,tourists
+Morocco,2008,3.421,tourists
+Morocco,2009,2.293,tourists
+Morocco,2010,2.175,tourists
+Morocco,2011,2.378,tourists
+Morocco,2012,2.323,tourists
+Morocco,2013,2.195,tourists
+Morocco,2014,1.85,tourists
+Morocco,2015,1.91,tourists
+Morocco,2016,1.864,tourists
+Morocco,2017,1.849,tourists
+Morocco,2018,1.923,tourists
+Morocco,2019,2.009,tourists
+Morocco,2020,0.646,tourists
+Morocco,2021,0.869,tourists
+Morocco,2022,2.02,tourists
+Oman,2005,2.018,tourists
+Oman,2006,2.248,tourists
+Oman,2007,2.263,tourists
+Oman,2008,2.062,tourists
+Oman,2009,1.645,tourists
+Oman,2010,1.873,tourists
+Oman,2011,2.446,tourists
+Oman,2012,2.888,tourists
+Oman,2013,3.103,tourists
+Oman,2014,3.358,tourists
+Oman,2015,3.838,tourists
+Oman,2016,4.167,tourists
+Oman,2017,4.473,tourists
+Oman,2018,3.35,tourists
+Oman,2019,4.224,tourists
+Oman,2020,1.098,tourists
+Oman,2021,1.311,tourists
+Oman,2022,3.3182,tourists
+Oman,2023,4.96131629567659,tourists
+Oman,2024,5.60098846225574,tourists
+Nepal,1995,0.1,tourists
+Nepal,1996,0.119,tourists
+Nepal,1997,0.132,tourists
+Nepal,1998,0.122,tourists
+Nepal,1999,0.125,tourists
+Nepal,2000,0.155,tourists
+Nepal,2001,0.2,tourists
+Nepal,2002,0.238,tourists
+Nepal,2003,0.258,tourists
+Nepal,2004,0.286,tourists
+Nepal,2005,0.373,tourists
+Nepal,2006,0.415,tourists
+Nepal,2007,0.469,tourists
+Nepal,2008,0.561,tourists
+Nepal,2009,0.589,tourists
+Nepal,2010,0.765,tourists
+Nepal,2011,0.774,tourists
+Nepal,2012,0.862,tourists
+Nepal,2013,0.983,tourists
+Nepal,2017,1.197,tourists
+Netherlands,1995,12.313,tourists
+Netherlands,1996,12.807,tourists
+Netherlands,1997,12.858,tourists
+Netherlands,1998,13.553,tourists
+Netherlands,1999,14.184,tourists
+Netherlands,2000,13.896,tourists
+Netherlands,2001,14.214,tourists
+Netherlands,2002,16.719,tourists
+Netherlands,2003,16.425,tourists
+Netherlands,2004,17.13,tourists
+Netherlands,2005,17.039,tourists
+Netherlands,2006,16.695,tourists
+Netherlands,2007,17.523,tourists
+Netherlands,2008,18.399,tourists
+Netherlands,2009,18.34,tourists
+Netherlands,2010,18.368,tourists
+Netherlands,2011,18.56,tourists
+Netherlands,2012,18.628,tourists
+Netherlands,2013,18.094,tourists
+Netherlands,2014,17.928,tourists
+Netherlands,2015,17.535,tourists
+Netherlands,2016,18.152,tourists
+Netherlands,2017,20.763,tourists
+Netherlands,2018,20.981,tourists
+Netherlands,2019,22.045,tourists
+Netherlands,2020,7.667,tourists
+Netherlands,2021,11.601,tourists
+Netherlands,2022,23.146,tourists
+New Caledonia,1995,0.059,tourists
+New Caledonia,1996,0.064,tourists
+New Caledonia,1997,0.063,tourists
+New Caledonia,1998,0.068,tourists
+New Caledonia,1999,0.069,tourists
+New Caledonia,2000,0.069,tourists
+New Caledonia,2001,0.068,tourists
+New Caledonia,2002,0.072,tourists
+New Caledonia,2003,0.078,tourists
+New Caledonia,2004,0.089,tourists
+New Caledonia,2005,0.096,tourists
+New Caledonia,2006,0.1,tourists
+New Caledonia,2007,0.106,tourists
+New Caledonia,2008,0.112,tourists
+New Caledonia,2009,0.119,tourists
+New Caledonia,2010,0.132,tourists
+New Caledonia,2011,0.124,tourists
+New Caledonia,2012,0.121,tourists
+New Caledonia,2013,0.121,tourists
+New Caledonia,2014,0.124,tourists
+New Caledonia,2015,0.127,tourists
+New Caledonia,2016,0.134,tourists
+New Caledonia,2017,0.135,tourists
+New Caledonia,2018,0.139,tourists
+New Caledonia,2019,0.31,tourists
+New Caledonia,2020,0.048487999999999996,tourists
+New Caledonia,2021,0.009191000000000001,tourists
+New Caledonia,2022,0.073946,tourists
+New Caledonia,2023,0.114422,tourists
+New Caledonia,2024,0.09697,tourists
+Vanuatu,1995,0.011,tourists
+Vanuatu,1996,0.011,tourists
+Vanuatu,1997,0.011,tourists
+Vanuatu,1998,0.012,tourists
+Vanuatu,1999,0.012,tourists
+Vanuatu,2000,0.012,tourists
+Vanuatu,2001,0.011,tourists
+Vanuatu,2002,0.011,tourists
+Vanuatu,2003,0.012,tourists
+Vanuatu,2004,0.013,tourists
+Vanuatu,2005,0.014,tourists
+Vanuatu,2006,0.015,tourists
+Vanuatu,2007,0.016,tourists
+Vanuatu,2008,0.019,tourists
+Vanuatu,2009,0.02,tourists
+Vanuatu,2010,0.021,tourists
+Vanuatu,2011,0.022,tourists
+Vanuatu,2012,0.023,tourists
+Vanuatu,2013,0.026,tourists
+Vanuatu,2014,0.026,tourists
+Vanuatu,2015,0.027,tourists
+Vanuatu,2016,0.020300000000000002,tourists
+Vanuatu,2017,0.0263,tourists
+Vanuatu,2018,0.028399999999999998,tourists
+Vanuatu,2019,0.0364,tourists
+Vanuatu,2020,0.0094,tourists
+Vanuatu,2021,0.009,tourists
+Vanuatu,2022,0.0182,tourists
+New Zealand,1995,0.92,tourists
+New Zealand,1996,1.093,tourists
+New Zealand,1997,1.132,tourists
+New Zealand,1998,1.166,tourists
+New Zealand,1999,1.185,tourists
+New Zealand,2000,1.283,tourists
+New Zealand,2001,1.287,tourists
+New Zealand,2002,1.293,tourists
+New Zealand,2003,1.374,tourists
+New Zealand,2004,1.733,tourists
+New Zealand,2005,1.872,tourists
+New Zealand,2006,1.861,tourists
+New Zealand,2007,1.978,tourists
+New Zealand,2008,1.967,tourists
+New Zealand,2009,1.918,tourists
+New Zealand,2010,2.026,tourists
+New Zealand,2011,2.096,tourists
+New Zealand,2012,2.172,tourists
+New Zealand,2013,2.197,tourists
+New Zealand,2014,2.276,tourists
+New Zealand,2015,2.412,tourists
+New Zealand,2016,2.611,tourists
+New Zealand,2017,2.853,tourists
+New Zealand,2018,3.038,tourists
+New Zealand,2019,3.225,tourists
+New Zealand,2020,0.511,tourists
+New Zealand,2021,0.234,tourists
+New Zealand,2022,1.629,tourists
+Nicaragua,1995,0.255,tourists
+Nicaragua,1996,0.282,tourists
+Nicaragua,1997,0.33,tourists
+Nicaragua,1998,0.422,tourists
+Nicaragua,1999,0.452,tourists
+Nicaragua,2000,0.486,tourists
+Nicaragua,2001,0.499,tourists
+Nicaragua,2002,0.532,tourists
+Nicaragua,2003,0.562,tourists
+Nicaragua,2004,0.701,tourists
+Nicaragua,2005,0.74,tourists
+Nicaragua,2006,0.773,tourists
+Nicaragua,2007,0.949,tourists
+Nicaragua,2008,0.942,tourists
+Nicaragua,2009,0.858,tourists
+Nicaragua,2010,0.908,tourists
+Nicaragua,2011,0.912,tourists
+Nicaragua,2012,0.979,tourists
+Nicaragua,2013,0.994,tourists
+Nicaragua,2014,0.959,tourists
+Nicaragua,2015,0.925,tourists
+Nicaragua,2016,0.981,tourists
+Nicaragua,2017,0.982,tourists
+Nicaragua,2018,0.974,tourists
+Nicaragua,2019,0.949,tourists
+Nicaragua,2020,0.325,tourists
+Nicaragua,2021,0.372,tourists
+Nicaragua,2022,0.699,tourists
+Niger,1995,0.01,tourists
+Niger,1996,0.01,tourists
+Niger,1997,0.01,tourists
+Niger,1998,0.01,tourists
+Niue,1999,5e-4,tourists
+Niue,2000,0.001,tourists
+Niue,2001,0.0012,tourists
+Niue,2002,0.0011,tourists
+Niue,2003,0.0014,tourists
+Niue,2004,0.0015,tourists
+Niue,2005,0.0016,tourists
+Niue,2006,0.0016,tourists
+Niue,2007,0.0018,tourists
+Niue,2008,0.0018,tourists
+Niue,2009,0.0017,tourists
+Niue,2010,0.0016,tourists
+Niue,2020,5e-4,tourists
+Niue,2021,5e-4,tourists
+Norway,1995,0.59,tourists
+Norway,1996,0.692,tourists
+Norway,1997,0.753,tourists
+Norway,1999,2.271,tourists
+Norway,2000,2.394,tourists
+Norway,2001,2.348,tourists
+Norway,2002,2.629,tourists
+Norway,2003,2.588,tourists
+Norway,2004,2.96,tourists
+Norway,2005,3.166,tourists
+Norway,2006,3.236,tourists
+Norway,2007,3.395,tourists
+Norway,2009,6.64,tourists
+Norway,2010,7.59,tourists
+Norway,2011,8.13,tourists
+Norway,2012,9.25,tourists
+Norway,2013,9.28,tourists
+Norway,2014,9.19,tourists
+Norway,2015,8.75,tourists
+Norway,2016,8.03,tourists
+Norway,2017,8.17,tourists
+Norway,2018,8.11,tourists
+Norway,2019,8.89,tourists
+Norway,2020,1.69,tourists
+Norway,2021,1.86,tourists
+Norway,2022,7.04,tourists
+Norway,2023,7.63,tourists
+Norway,2024,8.41,tourists
+Palau,1998,0.009,tourists
+Panama,1995,0.185,tourists
+Panama,1996,0.188,tourists
+Panama,1997,0.194,tourists
+Panama,1998,0.211,tourists
+Panama,1999,0.221,tourists
+Panama,2000,0.216,tourists
+Panama,2001,0.2,tourists
+Panama,2002,0.2,tourists
+Panama,2003,0.227,tourists
+Panama,2004,0.256,tourists
+Panama,2005,0.285,tourists
+Panama,2006,0.284,tourists
+Panama,2007,0.314,tourists
+Panama,2008,0.369,tourists
+Panama,2009,0.336,tourists
+Panama,2010,0.392,tourists
+Panama,2011,0.414,tourists
+Panama,2012,0.447,tourists
+Panama,2013,0.619,tourists
+Panama,2014,0.853,tourists
+Panama,2015,0.965,tourists
+Panama,2016,1.051,tourists
+Panama,2017,0.869,tourists
+Panama,2018,1.02,tourists
+Panama,2019,1.226,tourists
+Panama,2020,0.401,tourists
+Panama,2021,0.583,tourists
+Panama,2022,0.851,tourists
+Papua New Guinea,1995,0.051,tourists
+Papua New Guinea,1997,0.064,tourists
+Papua New Guinea,1998,0.065,tourists
+Papua New Guinea,1999,0.058,tourists
+Papua New Guinea,2000,0.052,tourists
+Papua New Guinea,2001,0.038,tourists
+Papua New Guinea,2002,0.092,tourists
+Paraguay,1995,0.427,tourists
+Paraguay,1996,0.418,tourists
+Paraguay,1997,0.369,tourists
+Paraguay,1998,0.318,tourists
+Paraguay,1999,0.281,tourists
+Paraguay,2000,0.175,tourists
+Paraguay,2001,0.157,tourists
+Paraguay,2002,0.141,tourists
+Paraguay,2003,0.153,tourists
+Paraguay,2004,0.17,tourists
+Paraguay,2005,0.188,tourists
+Paraguay,2006,0.21,tourists
+Paraguay,2007,0.242,tourists
+Paraguay,2008,0.278,tourists
+Paraguay,2009,0.288,tourists
+Paraguay,2010,0.302,tourists
+Paraguay,2011,0.347,tourists
+Paraguay,2012,0.4,tourists
+Paraguay,2013,0.44,tourists
+Paraguay,2014,0.426,tourists
+Paraguay,2015,1.008,tourists
+Paraguay,2016,1.503,tourists
+Paraguay,2017,1.471,tourists
+Paraguay,2018,1.447,tourists
+Paraguay,2019,1.449,tourists
+Paraguay,2020,0.378,tourists
+Paraguay,2021,0.366,tourists
+Paraguay,2022,0.988,tourists
+Peru,1995,0.508,tourists
+Peru,1996,0.51,tourists
+Peru,1997,0.577,tourists
+Peru,1998,0.538,tourists
+Peru,1999,0.513,tourists
+Peru,2000,0.73,tourists
+Peru,2001,1.06,tourists
+Peru,2002,1.232,tourists
+Peru,2003,1.392,tourists
+Peru,2004,1.635,tourists
+Peru,2005,1.841,tourists
+Peru,2006,1.857,tourists
+Peru,2007,1.915,tourists
+Peru,2008,1.913,tourists
+Peru,2009,1.891,tourists
+Peru,2010,2.058,tourists
+Peru,2011,2.132,tourists
+Peru,2012,2.296,tourists
+Peru,2013,2.364,tourists
+Peru,2014,2.442,tourists
+Peru,2015,2.595,tourists
+Peru,2016,2.751,tourists
+Peru,2017,2.875,tourists
+Peru,2018,3.078,tourists
+Peru,2019,3.275,tourists
+Peru,2020,0.791,tourists
+Peru,2021,0.617,tourists
+Peru,2022,2.1185,tourists
+Philippines,1995,1.615,tourists
+Philippines,1996,2.121,tourists
+Philippines,1997,1.93,tourists
+Philippines,1998,1.817,tourists
+Philippines,1999,1.755,tourists
+Philippines,2000,1.67,tourists
+Philippines,2001,1.787,tourists
+Philippines,2002,1.969,tourists
+Philippines,2003,1.803,tourists
+Philippines,2004,1.92,tourists
+Philippines,2005,2.144,tourists
+Philippines,2006,2.745,tourists
+Philippines,2007,3.066,tourists
+Philippines,2008,3.355,tourists
+Philippines,2009,3.188,tourists
+Philippines,2014,3.488,tourists
+Philippines,2015,5.115,tourists
+Philippines,2016,5.703,tourists
+Poland,2005,6.2,tourists
+Poland,2006,7.3,tourists
+Poland,2007,6.9,tourists
+Poland,2008,7.6,tourists
+Poland,2009,6.3,tourists
+Poland,2010,7.1,tourists
+Poland,2011,6.3,tourists
+Poland,2012,9.3,tourists
+Poland,2013,10.05,tourists
+Poland,2014,10.3,tourists
+Poland,2015,10.9,tourists
+Poland,2016,11.3,tourists
+Poland,2017,12,tourists
+Poland,2018,12.8,tourists
+Poland,2019,13.5,tourists
+Poland,2020,6.187,tourists
+Poland,2021,6.813,tourists
+Poland,2022,11.742,tourists
+Poland,2023,13.637,tourists
+Poland,2024,14.688,tourists
+Portugal,2012,1.361,tourists
+Portugal,2013,1.49,tourists
+Portugal,2014,1.502,tourists
+Portugal,2015,1.893,tourists
+Portugal,2016,1.941,tourists
+Portugal,2017,2.195,tourists
+Portugal,2018,2.486,tourists
+Portugal,2019,3.1,tourists
+Portugal,2020,0.68,tourists
+Portugal,2021,1.012,tourists
+Portugal,2022,2.657,tourists
+Portugal,2023,3.228,tourists
+Portugal,2024,3.43,tourists
+Puerto Rico,1995,1.237,tourists
+Puerto Rico,1996,1.184,tourists
+Puerto Rico,1997,1.251,tourists
+Puerto Rico,1998,1.25,tourists
+Puerto Rico,1999,1.134,tourists
+Puerto Rico,2000,1.259,tourists
+Puerto Rico,2001,1.331,tourists
+Puerto Rico,2002,1.227,tourists
+Puerto Rico,2003,1.272,tourists
+Puerto Rico,2004,1.361,tourists
+Puerto Rico,2005,1.41,tourists
+Puerto Rico,2006,1.468,tourists
+Puerto Rico,2007,1.441,tourists
+Puerto Rico,2008,1.438,tourists
+Puerto Rico,2009,1.116,tourists
+Puerto Rico,2010,0.98,tourists
+Puerto Rico,2011,0.924,tourists
+Puerto Rico,2012,0.876,tourists
+Puerto Rico,2013,0.839,tourists
+Puerto Rico,2014,0.793,tourists
+Puerto Rico,2015,0.746,tourists
+Puerto Rico,2016,0.789,tourists
+Puerto Rico,2017,0.784,tourists
+Puerto Rico,2018,0.731,tourists
+Puerto Rico,2019,0.766,tourists
+Puerto Rico,2020,0.688,tourists
+Puerto Rico,2021,0.659,tourists
+Puerto Rico,2022,0.9191,tourists
+Puerto Rico,2023,0.9595,tourists
+Puerto Rico,2024,0.9801,tourists
+Romania,2020,0.466,tourists
+Romania,2021,0.965,tourists
+Romania,2022,1.509,tourists
+Romania,2023,1.9,tourists
+Romania,2024,2.233,tourists
+Sao Tome and Principe,2007,0.0086,tourists
+Sao Tome and Principe,2008,0.0103,tourists
+Saudi Arabia,2002,7.896,tourists
+Saudi Arabia,2003,4.104,tourists
+Saudi Arabia,2004,3.811,tourists
+Saudi Arabia,2005,4.403,tourists
+Saudi Arabia,2006,2,tourists
+Saudi Arabia,2007,4.126,tourists
+Saudi Arabia,2008,4.087,tourists
+Saudi Arabia,2009,6.032,tourists
+Saudi Arabia,2010,17.827,tourists
+Saudi Arabia,2011,15.281320349678301,tourists
+Saudi Arabia,2012,18.671,tourists
+Saudi Arabia,2013,19.153959348742998,tourists
+Saudi Arabia,2014,19.8244911796831,tourists
+Saudi Arabia,2015,20.819,tourists
+Saudi Arabia,2016,21.207,tourists
+Saudi Arabia,2017,21.146,tourists
+Saudi Arabia,2018,19.751,tourists
+Saudi Arabia,2019,19.01,tourists
+Saudi Arabia,2020,4.8387226,tourists
+Saudi Arabia,2021,8.415340980000002,tourists
+Saudi Arabia,2022,16.88241669,tourists
+Saudi Arabia,2023,20.535755,tourists
+Saudi Arabia,2024,23.963197,tourists
+Seychelles,1995,0.031,tourists
+Seychelles,1996,0.029,tourists
+Seychelles,1997,0.03,tourists
+Seychelles,1998,0.031,tourists
+Seychelles,1999,0.032,tourists
+Seychelles,2000,0.036,tourists
+Seychelles,2001,0.041,tourists
+Seychelles,2002,0.053,tourists
+Seychelles,2003,0.05,tourists
+Seychelles,2004,0.048,tourists
+Seychelles,2005,0.052,tourists
+Seychelles,2006,0.055,tourists
+Seychelles,2007,0.058,tourists
+Seychelles,2008,0.054,tourists
+Seychelles,2009,0.049,tourists
+Seychelles,2010,0.059,tourists
+Seychelles,2011,0.048,tourists
+Seychelles,2012,0.045,tourists
+Seychelles,2013,0.047,tourists
+Seychelles,2014,0.05,tourists
+Seychelles,2015,0.056,tourists
+Seychelles,2016,0.068,tourists
+Seychelles,2017,0.074,tourists
+Seychelles,2018,0.072,tourists
+Seychelles,2019,0.076,tourists
+Seychelles,2020,0.019,tourists
+Seychelles,2021,0.027,tourists
+Seychelles,2022,0.051,tourists
+Sierra Leone,1997,0.006,tourists
+Sierra Leone,1998,0.007,tourists
+Sierra Leone,1999,0.013,tourists
+Sierra Leone,2000,0.013,tourists
+Sierra Leone,2001,0.02,tourists
+Sierra Leone,2002,0.027,tourists
+Sierra Leone,2003,0.013,tourists
+Sierra Leone,2004,0.028,tourists
+Sierra Leone,2005,0.063,tourists
+Sierra Leone,2006,0.067,tourists
+Sierra Leone,2007,0.071,tourists
+Sierra Leone,2008,0.073,tourists
+Sierra Leone,2009,0.072,tourists
+Sierra Leone,2010,0.076,tourists
+Sierra Leone,2011,0.099,tourists
+Sierra Leone,2012,0.104,tourists
+Sierra Leone,2013,0.111,tourists
+Sierra Leone,2014,0.093,tourists
+Sierra Leone,2015,0.061,tourists
+Sierra Leone,2016,0.092,tourists
+Sierra Leone,2017,0.11,tourists
+Sierra Leone,2018,0.112,tourists
+Sierra Leone,2019,0.122,tourists
+Sierra Leone,2020,0.038,tourists
+Sierra Leone,2021,0.025,tourists
+Singapore,1995,2.867,tourists
+Singapore,1996,3.305,tourists
+Singapore,1997,3.671,tourists
+Singapore,1998,3.745,tourists
+Singapore,1999,3.971,tourists
+Singapore,2000,4.444,tourists
+Singapore,2001,4.363,tourists
+Singapore,2002,4.399,tourists
+Singapore,2003,4.221,tourists
+Singapore,2004,5.165,tourists
+Singapore,2005,5.159,tourists
+Singapore,2006,5.533,tourists
+Singapore,2007,6.024,tourists
+Singapore,2008,6.828,tourists
+Singapore,2009,6.961,tourists
+Singapore,2010,7.342,tourists
+Singapore,2011,7.753,tourists
+Singapore,2012,8.048,tourists
+Singapore,2013,8.647,tourists
+Singapore,2014,8.903,tourists
+Singapore,2015,9.125,tourists
+Singapore,2016,9.474,tourists
+Singapore,2017,9.889,tourists
+Singapore,2018,10.378,tourists
+Singapore,2019,10.711,tourists
+Singapore,2020,1.543,tourists
+Singapore,2021,0.833,tourists
+Singapore,2022,5.154,tourists
+Slovakia,2020,1.043943,tourists
+Slovakia,2021,1.562293,tourists
+Slovakia,2022,3.302534,tourists
+Slovakia,2023,4.370683,tourists
+Slovakia,2024,4.864083,tourists
+Slovenia,2000,1.965,tourists
+Slovenia,2001,2.055,tourists
+Slovenia,2002,2.127,tourists
+Slovenia,2003,2.114,tourists
+Slovenia,2004,2.8,tourists
+Slovenia,2005,2.66,tourists
+Slovenia,2006,2.68,tourists
+Slovenia,2007,2.496,tourists
+Slovenia,2008,2.459,tourists
+Slovenia,2009,2.586,tourists
+Slovenia,2010,2.874,tourists
+Slovenia,2011,2.722,tourists
+Slovenia,2012,2.474,tourists
+Slovenia,2013,2.612,tourists
+Slovenia,2014,2.642,tourists
+Slovenia,2015,2.867,tourists
+Slovenia,2016,2.853,tourists
+Slovenia,2017,3.013,tourists
+Slovenia,2018,3.188,tourists
+Slovenia,2019,3.17,tourists
+Slovenia,2020,1.138,tourists
+Slovenia,2021,2.123,tourists
+Slovenia,2022,3.161,tourists
+Slovenia,2023,4.24,tourists
+Slovenia,2024,4.712,tourists
+Zimbabwe,1995,0.256,tourists
+Zimbabwe,1996,0.069,tourists
+Zimbabwe,1997,0.123,tourists
+Zimbabwe,1998,0.213,tourists
+Zimbabwe,1999,0.331,tourists
+Zimbabwe,2003,0.386,tourists
+Zimbabwe,2004,0.498,tourists
+Zimbabwe,2005,0.474,tourists
+Zimbabwe,2006,0.541,tourists
+Zimbabwe,2007,0.547,tourists
+Zimbabwe,2008,0.593,tourists
+Zimbabwe,2009,0.631,tourists
+Zimbabwe,2010,0.65,tourists
+Zimbabwe,2011,0.693,tourists
+Zimbabwe,2012,0.72,tourists
+Zimbabwe,2013,2.946,tourists
+Zimbabwe,2014,3.182,tourists
+Zimbabwe,2015,3.393,tourists
+Zimbabwe,2016,3.192,tourists
+Zimbabwe,2017,2.768,tourists
+Zimbabwe,2018,2.288,tourists
+Zimbabwe,2019,3.275,tourists
+Zimbabwe,2020,0.993,tourists
+Zimbabwe,2021,0.597,tourists
+Zimbabwe,2022,1.61,tourists
+Spain,1995,3.648,tourists
+Spain,1996,4.224,tourists
+Spain,1997,3.98,tourists
+Spain,1998,4.794,tourists
+Spain,1999,3.519,tourists
+Spain,2000,4.1,tourists
+Spain,2001,4.139,tourists
+Spain,2002,3.871,tourists
+Spain,2003,4.094,tourists
+Spain,2004,5.121,tourists
+Spain,2005,10.464,tourists
+Spain,2006,10.678,tourists
+Spain,2007,11.276,tourists
+Spain,2008,11.229,tourists
+Spain,2009,12.017,tourists
+Spain,2010,12.379,tourists
+Spain,2011,13.347,tourists
+Spain,2012,12.422,tourists
+Spain,2013,11.246,tourists
+Spain,2014,11.783,tourists
+Spain,2015,14.407,tourists
+Spain,2016,15.405,tourists
+Spain,2017,17.031,tourists
+Spain,2018,19.032,tourists
+Spain,2019,19.845,tourists
+Spain,2020,4.94,tourists
+Spain,2021,7.013,tourists
+Spain,2022,15.755,tourists
+Spain,2023,18.95,tourists
+Spain,2024,21.286,tourists
+Sudan,1995,0.195,tourists
+Eswatini,2005,1.082,tourists
+Eswatini,2006,1.072,tourists
+Eswatini,2007,1.13,tourists
+Eswatini,2008,1.177,tourists
+Eswatini,2009,1.245,tourists
+Eswatini,2010,1.141,tourists
+Eswatini,2011,1.264,tourists
+Eswatini,2012,1.403,tourists
+Eswatini,2013,1.573,tourists
+Eswatini,2014,1.657,tourists
+Eswatini,2015,1.713,tourists
+Eswatini,2016,1.789,tourists
+Eswatini,2017,1.751,tourists
+Eswatini,2018,1.717,tourists
+Eswatini,2019,1.721,tourists
+Eswatini,2020,0.488,tourists
+Eswatini,2021,0.295,tourists
+Eswatini,2022,0.711,tourists
+Sweden,1995,10.127,tourists
+Sweden,1996,10.39,tourists
+Sweden,1997,10.818,tourists
+Sweden,1998,11.422,tourists
+Sweden,1999,10.5,tourists
+Sweden,2000,10.147,tourists
+Sweden,2001,10.741,tourists
+Sweden,2002,12.888,tourists
+Sweden,2003,12.649,tourists
+Sweden,2004,13.95,tourists
+Sweden,2005,15.677,tourists
+Sweden,2006,12.559,tourists
+Sweden,2007,12.692,tourists
+Sweden,2008,13.291,tourists
+Sweden,2009,11.699,tourists
+Sweden,2010,13.042,tourists
+Sweden,2011,14.651,tourists
+Sweden,2012,15.548,tourists
+Sweden,2013,15.917,tourists
+Sweden,2017,20.361,tourists
+Sweden,2018,18.855,tourists
+Sweden,2019,18,tourists
+Sweden,2020,4.225,tourists
+Sweden,2021,5.767,tourists
+Sweden,2022,15.467,tourists
+Sweden,2024,18.345,tourists
+Switzerland,1995,11.148,tourists
+Switzerland,1996,12.061,tourists
+Switzerland,1997,12.515,tourists
+Switzerland,1998,11.891,tourists
+Switzerland,1999,11.815,tourists
+Switzerland,2000,12.24,tourists
+Switzerland,2001,11.554,tourists
+Switzerland,2002,11.427,tourists
+Switzerland,2003,8.774,tourists
+Switzerland,2008,11.147,tourists
+Switzerland,2009,10.453,tourists
+Switzerland,2010,10.011,tourists
+Switzerland,2011,10.466,tourists
+Switzerland,2012,12.098,tourists
+Switzerland,2013,12.403,tourists
+Switzerland,2014,12.518,tourists
+Switzerland,2015,13.601,tourists
+Switzerland,2016,13.857,tourists
+Switzerland,2017,15.318,tourists
+Switzerland,2018,15.285,tourists
+Switzerland,2019,13.443,tourists
+Switzerland,2020,6.118,tourists
+Switzerland,2021,6.296,tourists
+Switzerland,2022,11.2751,tourists
+Syrian Arab Republic,1995,1.746,tourists
+Syrian Arab Republic,1996,1.871,tourists
+Syrian Arab Republic,1997,2.299,tourists
+Syrian Arab Republic,1998,2.411,tourists
+Syrian Arab Republic,1999,2.994,tourists
+Syrian Arab Republic,2000,3.863,tourists
+Syrian Arab Republic,2001,3.492,tourists
+Syrian Arab Republic,2002,3.299,tourists
+Syrian Arab Republic,2003,3.997,tourists
+Syrian Arab Republic,2004,4.309,tourists
+Syrian Arab Republic,2005,4.564,tourists
+Syrian Arab Republic,2006,4.042,tourists
+Syrian Arab Republic,2007,4.196,tourists
+Syrian Arab Republic,2008,5.253,tourists
+Syrian Arab Republic,2009,5.215,tourists
+Syrian Arab Republic,2010,6.259,tourists
+Tajikistan,1999,0.0040999999999999995,tourists
+Tajikistan,2000,0.0064,tourists
+Tajikistan,2001,0.0027,tourists
+Tajikistan,2012,0.015,tourists
+Tajikistan,2013,0.015,tourists
+Tajikistan,2014,0.019,tourists
+Tajikistan,2015,0.016,tourists
+Tajikistan,2016,0.022,tourists
+Tajikistan,2017,0.031,tourists
+Tajikistan,2018,0.031,tourists
+Thailand,1995,1.82,tourists
+Thailand,1996,1.845,tourists
+Thailand,1997,1.66,tourists
+Thailand,1998,1.412,tourists
+Thailand,1999,1.655,tourists
+Thailand,2000,1.909,tourists
+Thailand,2001,2.011,tourists
+Thailand,2002,2.25,tourists
+Thailand,2003,2.152,tourists
+Thailand,2004,2.709,tourists
+Thailand,2005,3.047,tourists
+Thailand,2006,3.382,tourists
+Thailand,2007,4.018,tourists
+Thailand,2008,3.908,tourists
+Thailand,2009,4.653,tourists
+Thailand,2010,5.451,tourists
+Thailand,2011,5.397,tourists
+Thailand,2012,5.721,tourists
+Thailand,2013,5.97,tourists
+Thailand,2014,6.444,tourists
+Thailand,2015,6.794,tourists
+Thailand,2016,8.204,tourists
+Thailand,2017,8.963,tourists
+Thailand,2018,9.966,tourists
+Thailand,2019,10.446,tourists
+Thailand,2020,1.706,tourists
+Thailand,2021,0.033,tourists
+Togo,2016,0.191,tourists
+Togo,2017,0.216,tourists
+Togo,2018,0.236,tourists
+Togo,2019,0.269,tourists
+Trinidad and Tobago,1995,0.261,tourists
+Trinidad and Tobago,1996,0.248,tourists
+Trinidad and Tobago,2009,0.27,tourists
+Trinidad and Tobago,2010,0.273,tourists
+Trinidad and Tobago,2020,0.081,tourists
+Trinidad and Tobago,2021,0.064,tourists
+Trinidad and Tobago,2022,0.263,tourists
+Trinidad and Tobago,2023,0.383,tourists
+Trinidad and Tobago,2024,0.461,tourists
+United Arab Emirates,2015,17.407,tourists
+United Arab Emirates,2016,18.222,tourists
+United Arab Emirates,2017,18.356,tourists
+United Arab Emirates,2018,18.454,tourists
+United Arab Emirates,2019,18.395,tourists
+United Arab Emirates,2020,6.284,tourists
+United Arab Emirates,2021,7.258100000000001,tourists
+Tunisia,1995,1.778,tourists
+Tunisia,1996,1.428,tourists
+Tunisia,1997,1.381,tourists
+Tunisia,1998,1.526,tourists
+Tunisia,1999,1.48,tourists
+Tunisia,2000,1.632,tourists
+Tunisia,2001,1.669,tourists
+Tunisia,2002,1.939,tourists
+Tunisia,2003,2.274,tourists
+Tunisia,2004,2.312,tourists
+Tunisia,2005,2.241,tourists
+Tunisia,2006,2.302,tourists
+Tunisia,2007,2.743,tourists
+Tunisia,2008,3.118,tourists
+Tunisia,2009,2.623,tourists
+Tunisia,2010,2.25,tourists
+Tunisia,2011,2.303,tourists
+Tunisia,2012,2.897,tourists
+Tunisia,2013,2.873,tourists
+Tunisia,2014,2.637,tourists
+Tunisia,2016,1.83,tourists
+Tunisia,2018,2.515,tourists
+Tunisia,2019,2.781,tourists
+Tunisia,2020,0.739,tourists
+Tunisia,2021,1.748,tourists
+Tunisia,2022,3.314,tourists
+Türkiye,1995,3.981,tourists
+Türkiye,1996,4.261,tourists
+Türkiye,1997,4.633,tourists
+Türkiye,1998,4.601,tourists
+Türkiye,1999,4.758,tourists
+Türkiye,2000,5.284,tourists
+Türkiye,2001,4.856,tourists
+Türkiye,2002,5.131,tourists
+Türkiye,2003,5.928,tourists
+Türkiye,2004,7.299,tourists
+Türkiye,2005,8.246,tourists
+Türkiye,2006,8.275,tourists
+Türkiye,2007,4.956,tourists
+Türkiye,2008,4.893,tourists
+Türkiye,2009,5.561,tourists
+Türkiye,2010,6.557,tourists
+Türkiye,2011,6.282,tourists
+Türkiye,2012,5.803,tourists
+Türkiye,2013,7.526,tourists
+Türkiye,2014,7.982,tourists
+Türkiye,2015,8.751,tourists
+Türkiye,2016,7.892,tourists
+Türkiye,2017,8.887,tourists
+Türkiye,2018,8.383,tourists
+Türkiye,2019,9.651,tourists
+Türkiye,2020,2.243,tourists
+Türkiye,2021,2.738,tourists
+Türkiye,2022,7.267,tourists
+Turkmenistan,1995,0.021,tourists
+Turkmenistan,1996,0.029,tourists
+Turkmenistan,1997,0.031,tourists
+Turkmenistan,1998,0.357,tourists
+Turkmenistan,2000,0.078,tourists
+Turkmenistan,2001,0.111,tourists
+Turkmenistan,2002,0.079,tourists
+Turkmenistan,2003,0.034,tourists
+Turkmenistan,2004,0.032,tourists
+Turkmenistan,2005,0.033,tourists
+Turkmenistan,2006,0.033,tourists
+Turkmenistan,2007,0.038,tourists
+Tuvalu,1998,0.0019,tourists
+Tuvalu,1999,0.0022,tourists
+Tuvalu,2000,0.0029,tourists
+Tuvalu,2001,0.0028,tourists
+Tuvalu,2002,0.0027,tourists
+Tuvalu,2003,0.0026,tourists
+Tuvalu,2004,0.0023,tourists
+Tuvalu,2005,0.0022,tourists
+Tuvalu,2006,0.002,tourists
+Tuvalu,2007,0.0024,tourists
+Tuvalu,2011,0.0021000000000000003,tourists
+Tuvalu,2018,0.004200000000000001,tourists
+Tuvalu,2019,0.0047,tourists
+Tuvalu,2020,0.0015,tourists
+Tuvalu,2021,5e-4,tourists
+Tuvalu,2022,0.0014,tourists
+Uganda,1997,0.148,tourists
+Uganda,1998,0.241,tourists
+Uganda,1999,0.327,tourists
+Uganda,2000,0.153,tourists
+Uganda,2001,0.152,tourists
+Uganda,2002,0.184,tourists
+Uganda,2003,0.189,tourists
+Uganda,2004,0.231,tourists
+Uganda,2005,0.189,tourists
+Uganda,2006,0.254,tourists
+Uganda,2007,0.272,tourists
+Uganda,2008,0.337,tourists
+Uganda,2009,0.311,tourists
+Uganda,2010,0.324,tourists
+Uganda,2011,0.367,tourists
+Uganda,2012,0.469,tourists
+Uganda,2013,0.471,tourists
+Uganda,2014,0.511,tourists
+Uganda,2015,0.523,tourists
+Uganda,2016,0.568,tourists
+Uganda,2017,0.563,tourists
+Uganda,2019,0.488,tourists
+Uganda,2020,0.197,tourists
+Uganda,2021,0.331,tourists
+Ukraine,1995,6.552,tourists
+Ukraine,1996,6.004,tourists
+Ukraine,1997,9.632,tourists
+Ukraine,1998,7.773,tourists
+Ukraine,1999,7.399,tourists
+Ukraine,2000,13.422,tourists
+Ukraine,2001,14.849,tourists
+Ukraine,2002,14.729,tourists
+Ukraine,2003,14.795,tourists
+Ukraine,2004,15.588,tourists
+Ukraine,2005,16.454,tourists
+Ukraine,2006,16.875,tourists
+Ukraine,2007,17.335,tourists
+Ukraine,2008,15.499,tourists
+Ukraine,2009,15.334,tourists
+Ukraine,2010,17.18,tourists
+Ukraine,2011,19.773,tourists
+Ukraine,2012,21.433,tourists
+Ukraine,2013,23.761,tourists
+Ukraine,2014,22.438,tourists
+Ukraine,2015,23.142,tourists
+Ukraine,2016,24.668,tourists
+Ukraine,2017,26.437,tourists
+Ukraine,2018,27.811,tourists
+Ukraine,2019,28.88,tourists
+Ukraine,2020,11.018,tourists
+Ukraine,2021,14.352,tourists
+Ukraine,2022,15.184,tourists
+Ukraine,2023,14.945,tourists
+Ukraine,2024,15.116,tourists
+North Macedonia,2020,0.082885,tourists
+North Macedonia,2021,0.260883,tourists
+Egypt,1995,2.683,tourists
+Egypt,1996,2.812,tourists
+Egypt,1997,2.722,tourists
+Egypt,1998,2.854,tourists
+Egypt,1999,2.886,tourists
+Egypt,2000,2.964,tourists
+Egypt,2001,3.074,tourists
+Egypt,2002,3.33,tourists
+Egypt,2003,3.644,tourists
+Egypt,2004,5.21,tourists
+Egypt,2005,5.307,tourists
+Egypt,2006,4.531,tourists
+United Kingdom,2020,23.827,tourists
+United Kingdom,2021,19.142,tourists
+United Kingdom,2022,70.95,tourists
+United Kingdom,2023,85.529911,tourists
+United Kingdom,2024,90.610367,tourists
+Tanzania,1995,0.157,tourists
+Tanzania,1996,0.148,tourists
+Tanzania,2021,0.121,tourists
+United States,1995,51.285,tourists
+United States,1996,52.999,tourists
+United States,1997,53.229,tourists
+United States,1998,55.696,tourists
+United States,1999,57.222,tourists
+United States,2000,61.327,tourists
+United States,2001,59.442,tourists
+United States,2002,58.066,tourists
+United States,2003,56.25,tourists
+United States,2004,61.809,tourists
+United States,2005,63.503,tourists
+United States,2006,63.663,tourists
+United States,2007,64.049,tourists
+United States,2008,63.653,tourists
+United States,2009,62.13,tourists
+United States,2010,61.061,tourists
+United States,2011,59.209,tourists
+United States,2012,60.697,tourists
+United States,2013,61.344,tourists
+United States,2014,68.185,tourists
+United States,2015,74.191,tourists
+United States,2016,80.223,tourists
+United States,2017,87.657,tourists
+United States,2018,93.1374,tourists
+United States,2019,99.7444,tourists
+United States,2020,33.4994,tourists
+Uruguay,1997,0.562,tourists
+Uruguay,1998,0.654,tourists
+Uruguay,1999,0.778,tourists
+Uruguay,2000,0.667,tourists
+Uruguay,2001,0.531,tourists
+Uruguay,2002,0.53,tourists
+Uruguay,2003,0.495,tourists
+Uruguay,2004,0.569,tourists
+Uruguay,2005,0.658,tourists
+Uruguay,2006,0.666,tourists
+Uruguay,2007,0.635,tourists
+Uruguay,2008,0.734,tourists
+Uruguay,2009,0.826,tourists
+Uruguay,2010,1.027,tourists
+Uruguay,2011,1.534,tourists
+Uruguay,2012,1.816,tourists
+Uruguay,2013,2.281,tourists
+Uruguay,2014,2.396,tourists
+Uruguay,2015,2.217,tourists
+Uruguay,2016,1.715,tourists
+Uruguay,2017,1.789,tourists
+Uruguay,2018,1.947,tourists
+Uruguay,2019,2.199,tourists
+Uruguay,2021,0.093,tourists
+Venezuela,1995,0.534,tourists
+Venezuela,1996,0.511,tourists
+Venezuela,1997,0.46,tourists
+Venezuela,1998,0.752,tourists
+Venezuela,1999,0.754,tourists
+Venezuela,2000,0.954,tourists
+Venezuela,2001,0.933,tourists
+Venezuela,2002,0.881,tourists
+Venezuela,2003,0.832,tourists
+Venezuela,2004,0.816,tourists
+Venezuela,2005,1.067,tourists
+Venezuela,2006,1.095,tourists
+Venezuela,2007,1.41,tourists
+Venezuela,2008,1.745,tourists
+Venezuela,2009,1.651,tourists
+Venezuela,2010,1.477,tourists
+Venezuela,2011,1.719,tourists
+Venezuela,2012,1.734,tourists
+Venezuela,2013,1.931,tourists
+Venezuela,2014,1.589,tourists
+Venezuela,2015,1.539,tourists
+Venezuela,2016,1.53,tourists
+Venezuela,2017,1.079,tourists
+Samoa,1999,0.058,tourists
+Samoa,2000,0.061,tourists
+Samoa,2001,0.056,tourists
+Samoa,2002,0.053,tourists
+Samoa,2003,0.051,tourists
+Samoa,2004,0.054,tourists
+Samoa,2005,0.052,tourists
+Samoa,2006,0.051,tourists
+Samoa,2007,0.052,tourists
+Samoa,2008,0.053,tourists
+Samoa,2009,0.043,tourists
+Samoa,2010,0.056,tourists
+Samoa,2011,0.057,tourists
+Samoa,2012,0.056,tourists
+Samoa,2013,0.051,tourists
+Samoa,2014,0.057,tourists
+Samoa,2015,0.054,tourists
+Samoa,2017,0.055,tourists
+Samoa,2018,0.064,tourists
+Samoa,2019,0.069,tourists
+Samoa,2020,0.0185,tourists
+Samoa,2021,0.004900000000000001,tourists
+Samoa,2022,0.025,tourists
+Albania,2020,0.5353289999999999,excursionists
+Albania,2021,0.781745672030487,excursionists
+Albania,2022,0.879849,excursionists
+Albania,2023,0.782896936010048,excursionists
+Albania,2024,0.965510002892335,excursionists
+Andorra,2020,0.16019999999999998,excursionists
+Andorra,2021,0.214594,excursionists
+Andorra,2022,0.44410000000000005,excursionists
+Andorra,2023,0.217815,excursionists
+Andorra,2024,0.21880000000000002,excursionists
+Azerbaijan,2005,0.943,excursionists
+Azerbaijan,2006,0.946,excursionists
+Azerbaijan,2007,0.84,excursionists
+Azerbaijan,2008,1.114,excursionists
+Azerbaijan,2009,1.217,excursionists
+Azerbaijan,2010,1.356,excursionists
+Azerbaijan,2011,1.242,excursionists
+Azerbaijan,2012,1.045,excursionists
+Azerbaijan,2013,0.978,excursionists
+Azerbaijan,2014,0.925,excursionists
+Azerbaijan,2015,0.84,excursionists
+Azerbaijan,2016,0.69,excursionists
+Azerbaijan,2017,0.6615,excursionists
+Azerbaijan,2018,0.989,excursionists
+Azerbaijan,2019,0.989,excursionists
+Azerbaijan,2022,0.145,excursionists
+Argentina,2004,0.532,excursionists
+Argentina,2005,0.587,excursionists
+Argentina,2006,0.641,excursionists
+Argentina,2007,0.761,excursionists
+Argentina,2008,0.811,excursionists
+Argentina,2009,0.812,excursionists
+Argentina,2010,0.776,excursionists
+Argentina,2011,0.99,excursionists
+Argentina,2012,1.029,excursionists
+Argentina,2013,3.098,excursionists
+Argentina,2014,3.505,excursionists
+Argentina,2015,5.352,excursionists
+Argentina,2016,8.228,excursionists
+Argentina,2017,9.37,excursionists
+Argentina,2018,7.281,excursionists
+Argentina,2019,6.238,excursionists
+Argentina,2020,1.246,excursionists
+Argentina,2021,0.241,excursionists
+Argentina,2022,2.749,excursionists
+Argentina,2023,3.655683,excursionists
+Argentina,2024,5.279197,excursionists
+Austria,2020,1.109,excursionists
+Austria,2021,1.106,excursionists
+Austria,2022,2.749,excursionists
+Austria,2023,2.249,excursionists
+Austria,2024,2.228,excursionists
+Bahrain,2015,1.064,excursionists
+Bahrain,2016,1.451,excursionists
+Bahrain,2017,1.392,excursionists
+Bahrain,2018,1.348,excursionists
+Bahrain,2019,1.4,excursionists
+Bahrain,2020,0.28824183320175,excursionists
+Bahrain,2021,0.674319183272887,excursionists
+Bahrain,2022,2.3446032706609397,excursionists
+Bahrain,2023,3.06317935068275,excursionists
+Bahrain,2024,3.22280781773725,excursionists
+Belgium,2017,4.7,excursionists
+Belgium,2018,5.5,excursionists
+Belgium,2019,6.4,excursionists
+Belgium,2020,3.1,excursionists
+Belgium,2021,2.297,excursionists
+Belgium,2022,4.423,excursionists
+Belgium,2023,5.49512157130742,excursionists
+Belgium,2024,7.1897050001383995,excursionists
+Bhutan,2019,0.031,excursionists
+Bulgaria,2013,0.876,excursionists
+Bulgaria,2014,0.937,excursionists
+Bulgaria,2015,1.199,excursionists
+Bulgaria,2016,0.68,excursionists
+Bulgaria,2017,1.345,excursionists
+Bulgaria,2018,0.931,excursionists
+Bulgaria,2019,1.184,excursionists
+Bulgaria,2020,0.648,excursionists
+Bulgaria,2021,1.088,excursionists
+Bulgaria,2022,1.588,excursionists
+Belarus,2015,0.068,excursionists
+Belarus,2016,0.028,excursionists
+Belarus,2017,0.021,excursionists
+Belarus,2018,0.015,excursionists
+Belarus,2019,0.02,excursionists
+Belarus,2020,0.005,excursionists
+Belarus,2021,0.002,excursionists
+Belarus,2022,0.005,excursionists
+Canada,1995,37.491,excursionists
+Canada,1996,37.398,excursionists
+Canada,1997,35.815,excursionists
+Canada,1998,29.337,excursionists
+Canada,1999,28.082,excursionists
+Canada,2000,27.999,excursionists
+Canada,2001,24.842,excursionists
+Canada,2002,21.535,excursionists
+Canada,2003,21.485,excursionists
+Canada,2004,22.191,excursionists
+Canada,2005,22.932,excursionists
+Canada,2006,24.181,excursionists
+Canada,2007,24.881,excursionists
+Canada,2008,24.703,excursionists
+Canada,2009,21.281,excursionists
+Canada,2010,26.746,excursionists
+Canada,2011,31.465,excursionists
+Canada,2012,32.911,excursionists
+Canada,2013,32.801,excursionists
+Canada,2014,30.211,excursionists
+Canada,2015,23.705,excursionists
+Canada,2016,21.702,excursionists
+Canada,2017,21.901,excursionists
+Canada,2018,22.9,excursionists
+Canada,2019,23.094,excursionists
+Canada,2020,5.634,excursionists
+Canada,2021,2.951,excursionists
+Canada,2022,10.536,excursionists
+Canada,2023,16.931,excursionists
+Canada,2024,18.911,excursionists
+Chile,2000,0.209,excursionists
+Chile,2001,0.16,excursionists
+Chile,2002,0.152,excursionists
+Chile,2003,0.169,excursionists
+Chile,2004,0.222,excursionists
+Chile,2005,0.305,excursionists
+Chile,2006,0.376,excursionists
+Chile,2007,0.403,excursionists
+Chile,2008,0.4176,excursionists
+Chile,2009,0.4497,excursionists
+Chile,2010,0.5187,excursionists
+Chile,2011,0.5824,excursionists
+Chile,2012,0.611,excursionists
+Chile,2013,0.675,excursionists
+Chile,2014,0.673,excursionists
+Chile,2015,0.744,excursionists
+Chile,2016,0.716,excursionists
+Chile,2017,0.747,excursionists
+Chile,2018,0.78,excursionists
+Chile,2019,0.745,excursionists
+Chile,2020,0.198204439531009,excursionists
+Chile,2021,0.0055599428,excursionists
+Chile,2022,0.2116281009,excursionists
+Chile,2023,0.4213754715,excursionists
+Chile,2024,0.498,excursionists
+Croatia,2008,2.036,excursionists
+Croatia,2009,2.326,excursionists
+Croatia,2011,2.646,excursionists
+Croatia,2012,2.479,excursionists
+Croatia,2013,2.517,excursionists
+Croatia,2014,1.875,excursionists
+Croatia,2015,1.777,excursionists
+Croatia,2016,0.967,excursionists
+Croatia,2017,0.674,excursionists
+Croatia,2018,0.922,excursionists
+Croatia,2019,1.245,excursionists
+Croatia,2020,0.185,excursionists
+Croatia,2021,0.268,excursionists
+Croatia,2022,0.653,excursionists
+Croatia,2023,1.078,excursionists
+Croatia,2024,1.257,excursionists
+Czechia,2007,2.46,excursionists
+Czechia,2008,3.048,excursionists
+Czechia,2009,3.432,excursionists
+Czechia,2010,3.218,excursionists
+El Salvador,2010,0.423,excursionists
+El Salvador,2011,0.309,excursionists
+El Salvador,2012,0.299,excursionists
+El Salvador,2013,0.348,excursionists
+El Salvador,2014,0.352,excursionists
+El Salvador,2015,0.367,excursionists
+El Salvador,2016,0.393,excursionists
+El Salvador,2017,0.477,excursionists
+El Salvador,2018,0.528,excursionists
+El Salvador,2019,0.568,excursionists
+El Salvador,2020,0.131,excursionists
+El Salvador,2021,0.292,excursionists
+El Salvador,2022,0.593,excursionists
+El Salvador,2023,0.74084762844,excursionists
+El Salvador,2024,0.600748071117732,excursionists
+Finland,2005,0.766,excursionists
+Finland,2006,0.672,excursionists
+Finland,2007,0.664,excursionists
+Finland,2008,0.712,excursionists
+Finland,2009,0.861,excursionists
+Finland,2010,0.852,excursionists
+Finland,2011,0.964,excursionists
+Finland,2012,0.923,excursionists
+Finland,2013,0.964,excursionists
+Finland,2014,1.052,excursionists
+Finland,2015,1.118,excursionists
+Finland,2016,1.153,excursionists
+Finland,2017,1.15,excursionists
+Finland,2018,1.03,excursionists
+Finland,2019,1.03,excursionists
+Finland,2020,0.36,excursionists
+Finland,2021,0.46,excursionists
+Finland,2022,0.6,excursionists
+Finland,2023,0.91,excursionists
+Finland,2024,1.16,excursionists
+France,2006,4.867,excursionists
+France,2007,5.041,excursionists
+France,2008,5.454,excursionists
+France,2009,5.506,excursionists
+France,2010,4.932,excursionists
+France,2011,4.998,excursionists
+France,2012,4.325,excursionists
+France,2013,4.395,excursionists
+France,2014,4.023,excursionists
+France,2015,3.96,excursionists
+France,2016,3.153,excursionists
+France,2017,15.209,excursionists
+France,2018,17.56,excursionists
+France,2019,18.868,excursionists
+France,2020,9.35,excursionists
+France,2021,8.326,excursionists
+France,2022,11.399,excursionists
+France,2023,16.184,excursionists
+France,2024,13.856,excursionists
+Georgia,2020,0.218,excursionists
+Georgia,2021,0.059,excursionists
+Georgia,2022,0.749,excursionists
+Georgia,2023,0.888,excursionists
+Georgia,2024,0.785,excursionists
+Germany,2020,66.25,excursionists
+Germany,2021,52.054,excursionists
+Germany,2022,85.691,excursionists
+Germany,2023,102.172,excursionists
+Germany,2024,50.129,excursionists
+Ghana,2015,0.0105,excursionists
+Ghana,2016,0.0225,excursionists
+Ghana,2017,0.0292,excursionists
+Ghana,2018,0.040299999999999996,excursionists
+Ghana,2019,0.0376,excursionists
+Ghana,2020,0.0285,excursionists
+Guatemala,2009,0.089,excursionists
+Guatemala,2010,0.108,excursionists
+Guatemala,2011,0.122,excursionists
+Guatemala,2012,0.141,excursionists
+Guatemala,2013,0.159,excursionists
+Guatemala,2014,0.152,excursionists
+Guatemala,2015,0.191,excursionists
+Guatemala,2016,0.142,excursionists
+Guatemala,2017,0.25824,excursionists
+Guatemala,2018,0.309,excursionists
+Guatemala,2019,0.4048,excursionists
+Guatemala,2020,0.10629999999999999,excursionists
+Guatemala,2021,0.0224,excursionists
+Guatemala,2022,0.22569999999999998,excursionists
+Honduras,2010,0.682,excursionists
+Honduras,2011,0.643,excursionists
+Honduras,2012,0.608,excursionists
+Honduras,2013,0.584,excursionists
+Honduras,2014,0.508,excursionists
+Honduras,2015,0.458,excursionists
+Honduras,2016,0.457,excursionists
+Honduras,2017,0.243,excursionists
+Honduras,2018,0.201,excursionists
+Hungary,2005,10.765,excursionists
+Hungary,2006,10.59,excursionists
+Hungary,2007,11.322,excursionists
+Hungary,2008,11.006,excursionists
+Hungary,2009,10.969,excursionists
+Hungary,2010,10.786,excursionists
+Hungary,2011,11.299,excursionists
+Hungary,2012,11.262,excursionists
+Hungary,2013,11.126,excursionists
+Hungary,2014,10.753,excursionists
+Hungary,2015,10.893,excursionists
+Hungary,2016,11.804,excursionists
+Hungary,2017,12.758,excursionists
+Hungary,2018,14.156,excursionists
+Hungary,2019,15.486,excursionists
+Hungary,2020,8.819,excursionists
+Hungary,2021,8.901,excursionists
+Hungary,2022,10.846,excursionists
+Hungary,2023,12.908,excursionists
+Hungary,2024,13.099,excursionists
+India,2019,0.226,excursionists
+India,2020,0.178,excursionists
+India,2021,0.154,excursionists
+India,2022,0.298,excursionists
+India,2023,0.365,excursionists
+India,2024,0.439,excursionists
+Indonesia,2022,0.162,excursionists
+Indonesia,2023,0.207,excursionists
+Indonesia,2024,0.463,excursionists
+Iran,2021,0.224,excursionists
+Italy,1997,22.942,excursionists
+Italy,1998,24.733,excursionists
+Italy,1999,25.03,excursionists
+Italy,2000,24.548,excursionists
+Italy,2001,23.044,excursionists
+Italy,2002,21.682,excursionists
+Italy,2003,21.785,excursionists
+Italy,2004,18.843,excursionists
+Italy,2005,20.26,excursionists
+Italy,2006,22.347,excursionists
+Italy,2007,23.377,excursionists
+Italy,2008,27.957,excursionists
+Italy,2009,27.349,excursionists
+Italy,2010,27.117,excursionists
+Italy,2011,24.786,excursionists
+Italy,2012,25.963,excursionists
+Italy,2013,26.328,excursionists
+Italy,2014,28.307,excursionists
+Italy,2015,29.925,excursionists
+Italy,2016,28.413,excursionists
+Italy,2017,28.237,excursionists
+Italy,2018,27.8476,excursionists
+Italy,2019,27.505,excursionists
+Italy,2020,9.488700000000001,excursionists
+Italy,2021,5.234,excursionists
+Italy,2022,21.725,excursionists
+Italy,2023,20.294,excursionists
+Italy,2024,22.001,excursionists
+Kazakhstan,2006,0.073,excursionists
+Kazakhstan,2007,0.095,excursionists
+Kazakhstan,2008,0.091,excursionists
+Kazakhstan,2009,0.114,excursionists
+Kazakhstan,2010,0.126,excursionists
+Kazakhstan,2011,0.168,excursionists
+Kazakhstan,2012,0.19,excursionists
+Kazakhstan,2013,0.213,excursionists
+Kazakhstan,2014,0.22,excursionists
+Jordan,2008,0.316,excursionists
+Jordan,2009,0.412,excursionists
+Jordan,2010,0.378,excursionists
+Jordan,2011,0.263,excursionists
+Jordan,2012,0.214,excursionists
+Jordan,2013,0.246,excursionists
+Jordan,2014,0.177,excursionists
+Jordan,2016,0.234,excursionists
+Latvia,2009,1.695,excursionists
+Latvia,2010,1.682,excursionists
+Latvia,2011,1.727,excursionists
+Latvia,2012,0.432,excursionists
+Latvia,2013,0.53,excursionists
+Latvia,2014,0.484,excursionists
+Latvia,2015,0.478,excursionists
+Latvia,2016,0.689,excursionists
+Latvia,2017,0.79,excursionists
+Latvia,2018,0.807,excursionists
+Latvia,2019,0.904,excursionists
+Latvia,2020,0.258,excursionists
+Latvia,2021,0.117,excursionists
+Latvia,2022,0.426,excursionists
+Latvia,2023,0.401,excursionists
+Latvia,2024,0.484,excursionists
+Lithuania,2006,2.572,excursionists
+Lithuania,2007,1.967,excursionists
+Lithuania,2008,2.09,excursionists
+Lithuania,2009,2.351,excursionists
+Lithuania,2010,2.9,excursionists
+Lithuania,2011,2.493,excursionists
+Lithuania,2012,2.401,excursionists
+Lithuania,2013,2.464,excursionists
+Lithuania,2014,2.503,excursionists
+Lithuania,2015,2.121,excursionists
+Lithuania,2016,2.191,excursionists
+Lithuania,2017,2.262,excursionists
+Lithuania,2018,2.458,excursionists
+Lithuania,2019,2.534,excursionists
+Lithuania,2020,0.961,excursionists
+Lithuania,2021,0.9128999999999999,excursionists
+Lithuania,2022,2.079,excursionists
+Lithuania,2023,2.196,excursionists
+Lithuania,2024,1.721,excursionists
+Malta,2008,0.031,excursionists
+Malta,2009,0.028,excursionists
+Malta,2010,0.034,excursionists
+Malta,2011,0.039,excursionists
+Malta,2012,0.037,excursionists
+Malta,2013,0.041,excursionists
+Malta,2014,0.039,excursionists
+Malta,2015,0.048,excursionists
+Malta,2016,0.053,excursionists
+Malta,2017,0.06,excursionists
+Malta,2018,0.061,excursionists
+Malta,2019,0.067,excursionists
+Malta,2020,0.021,excursionists
+Malta,2021,0.041,excursionists
+Malta,2022,0.093,excursionists
+Malta,2023,0.11059729318156801,excursionists
+Malta,2024,0.117405686025021,excursionists
+Mexico,1995,94.71,excursionists
+Mexico,1996,94.441,excursionists
+Mexico,1997,98.332,excursionists
+Mexico,1998,98.29,excursionists
+Mexico,1999,107.031,excursionists
+Mexico,2000,116.189,excursionists
+Mexico,2001,111.657,excursionists
+Mexico,2002,112.685,excursionists
+Mexico,2003,111.971,excursionists
+Mexico,2004,116.409,excursionists
+Mexico,2005,115.087,excursionists
+Mexico,2006,108.02,excursionists
+Mexico,2007,94.283,excursionists
+Mexico,2008,92.992,excursionists
+Mexico,2009,84.124,excursionists
+Mexico,2010,77.323,excursionists
+Mexico,2011,73.314,excursionists
+Mexico,2012,71.913,excursionists
+Mexico,2013,74.876,excursionists
+Mexico,2014,72.721,excursionists
+Mexico,2015,75.385,excursionists
+Mexico,2016,77.149,excursionists
+Mexico,2017,75.208,excursionists
+Mexico,2018,66.531,excursionists
+Mexico,2019,62.942,excursionists
+Mexico,2020,28.710484,excursionists
+Mexico,2021,21.292489,excursionists
+Mexico,2022,28.140313,excursionists
+Mexico,2023,36.018198,excursionists
+Mexico,2024,50.072488,excursionists
+Moldova,2009,3e-4,excursionists
+Moldova,2010,3e-4,excursionists
+Moldova,2011,2e-4,excursionists
+Moldova,2012,4e-4,excursionists
+Moldova,2013,3e-4,excursionists
+Moldova,2014,0.0011,excursionists
+Moldova,2015,0.0040999999999999995,excursionists
+Moldova,2016,0.007,excursionists
+Moldova,2017,0.013,excursionists
+Moldova,2018,0.013,excursionists
+Moldova,2019,0.021,excursionists
+Moldova,2020,0.001609,excursionists
+Moldova,2021,0.001044,excursionists
+Moldova,2022,0.007378999999999999,excursionists
+Moldova,2023,0.008291,excursionists
+Moldova,2024,0.005705,excursionists
+Oman,2005,0.478,excursionists
+Oman,2006,0.416,excursionists
+Oman,2007,0.682,excursionists
+Oman,2008,1.038,excursionists
+Oman,2009,0.825,excursionists
+Oman,2010,0.956,excursionists
+Oman,2011,0.895,excursionists
+Oman,2012,1.084,excursionists
+Oman,2013,1.198,excursionists
+Oman,2014,1.369,excursionists
+Oman,2015,1.586,excursionists
+Oman,2016,1.735,excursionists
+Oman,2017,1.895,excursionists
+Oman,2018,2.625,excursionists
+Oman,2019,2.409,excursionists
+Oman,2020,0.559,excursionists
+Oman,2021,0.638,excursionists
+Oman,2022,1.8694000000000002,excursionists
+Oman,2023,3.13770070432341,excursionists
+Oman,2024,2.43661253774426,excursionists
+Norway,2023,4.718,excursionists
+Norway,2024,5.142,excursionists
+Paraguay,2017,0.442,excursionists
+Paraguay,2018,0.435,excursionists
+Paraguay,2019,0.436,excursionists
+Paraguay,2020,0.117,excursionists
+Paraguay,2021,0.11,excursionists
+Paraguay,2022,0.303,excursionists
+Poland,2005,34.641,excursionists
+Poland,2006,37.396,excursionists
+Poland,2007,40.661,excursionists
+Poland,2008,42.643,excursionists
+Poland,2009,32.97,excursionists
+Poland,2010,35.66,excursionists
+Poland,2011,36.97,excursionists
+Poland,2012,38.99,excursionists
+Poland,2013,42.53,excursionists
+Poland,2014,25.1,excursionists
+Poland,2015,33.4,excursionists
+Poland,2016,33.2,excursionists
+Poland,2017,34.7,excursionists
+Poland,2018,35.8,excursionists
+Poland,2019,37.1,excursionists
+Poland,2020,20.706,excursionists
+Poland,2021,17.407,excursionists
+Poland,2022,22.006,excursionists
+Poland,2023,24.814,excursionists
+Poland,2024,28.624,excursionists
+Saudi Arabia,2004,0.423,excursionists
+Saudi Arabia,2005,0.606,excursionists
+Saudi Arabia,2006,0.335,excursionists
+Saudi Arabia,2007,0.691,excursionists
+Saudi Arabia,2008,0.618,excursionists
+Saudi Arabia,2009,0.435,excursionists
+Saudi Arabia,2010,0.798,excursionists
+Saudi Arabia,2011,0.5840786602837681,excursionists
+Saudi Arabia,2012,1.414,excursionists
+Saudi Arabia,2013,3.38149859535702,excursionists
+Saudi Arabia,2014,2.4981090585489403,excursionists
+Saudi Arabia,2015,4.235,excursionists
+Saudi Arabia,2016,6.411,excursionists
+Saudi Arabia,2017,7.602,excursionists
+Saudi Arabia,2018,7.674,excursionists
+Saudi Arabia,2019,8.186,excursionists
+Saudi Arabia,2020,1.81870569,excursionists
+Saudi Arabia,2021,2.26638146,excursionists
+Saudi Arabia,2022,7.38112032,excursionists
+Saudi Arabia,2023,7.588703000000001,excursionists
+Saudi Arabia,2024,8.006858,excursionists
+Slovakia,2020,0.81526568,excursionists
+Slovakia,2021,0.988,excursionists
+Slovakia,2022,2.72225461785055,excursionists
+Slovakia,2023,3.79611169588854,excursionists
+Slovakia,2024,3.71143060783864,excursionists
+Slovenia,2005,4.076,excursionists
+Slovenia,2006,4.134,excursionists
+Slovenia,2007,3.073,excursionists
+Slovenia,2008,3.031,excursionists
+Slovenia,2009,2.989,excursionists
+Slovenia,2010,2.466,excursionists
+Slovenia,2011,2.351,excursionists
+Slovenia,2012,1.991,excursionists
+Slovenia,2013,1.828,excursionists
+Slovenia,2014,2.03,excursionists
+Slovenia,2015,2.042,excursionists
+Slovenia,2016,2.555,excursionists
+Slovenia,2017,2.397,excursionists
+Slovenia,2018,2.221,excursionists
+Slovenia,2019,2.879,excursionists
+Slovenia,2020,0.754,excursionists
+Slovenia,2021,0.907,excursionists
+Slovenia,2022,1.566,excursionists
+Slovenia,2023,2.28,excursionists
+Slovenia,2024,2.202,excursionists
+Spain,2007,1.433,excursionists
+Spain,2008,1.813,excursionists
+Spain,2009,1.737,excursionists
+Spain,2010,1.875,excursionists
+Spain,2011,2.597,excursionists
+Spain,2012,2.494,excursionists
+Spain,2013,2.188,excursionists
+Spain,2014,2.169,excursionists
+Spain,2015,3.218,excursionists
+Spain,2016,2.872,excursionists
+Spain,2017,3.243,excursionists
+Spain,2018,3.255,excursionists
+Spain,2019,2.971,excursionists
+Spain,2020,1.296,excursionists
+Spain,2021,1.525,excursionists
+Spain,2022,2.498,excursionists
+Spain,2023,3.036,excursionists
+Spain,2024,2.749,excursionists
+Sweden,2017,1.76,excursionists
+Sweden,2018,1.084,excursionists
+Sweden,2019,1.061,excursionists
+Sweden,2020,1.856,excursionists
+Sweden,2021,1.848,excursionists
+Sweden,2022,4.521,excursionists
+Sweden,2024,9.047,excursionists
+Switzerland,2003,6.202,excursionists
+Switzerland,2008,6.26,excursionists
+Switzerland,2009,6.069,excursionists
+Switzerland,2010,5.892,excursionists
+Switzerland,2011,8.483,excursionists
+Switzerland,2012,8.194,excursionists
+Switzerland,2013,7.9,excursionists
+Switzerland,2014,7.316,excursionists
+Switzerland,2015,8.486,excursionists
+Switzerland,2016,7.679,excursionists
+Switzerland,2017,7.163,excursionists
+Switzerland,2018,9.287,excursionists
+Switzerland,2019,6.354,excursionists
+Switzerland,2020,1.506,excursionists
+Switzerland,2021,3.868,excursionists
+Switzerland,2022,4.5706999999999995,excursionists
+United Arab Emirates,2015,0.484,excursionists
+United Arab Emirates,2016,0.506,excursionists
+United Arab Emirates,2017,0.51,excursionists
+United Arab Emirates,2018,0.513,excursionists
+United Arab Emirates,2019,0.511,excursionists
+United Arab Emirates,2020,0.175,excursionists
+United Arab Emirates,2021,0.19669999999999999,excursionists
+Ukraine,2007,0.531,excursionists
+Ukraine,2008,0.601,excursionists
+Ukraine,2009,0.627,excursionists
+Ukraine,2010,0.561,excursionists
+Ukraine,2011,0.562,excursionists
+Ukraine,2012,0.322,excursionists
+Ukraine,2013,0.227,excursionists
+Ukraine,2014,0.199,excursionists
+Ukraine,2015,0.194,excursionists
+Ukraine,2016,0.558,excursionists
+Ukraine,2017,0.63,excursionists
+Ukraine,2018,0.166,excursionists
+Ukraine,2019,0.466,excursionists
+Ukraine,2020,0.233,excursionists
+Ukraine,2021,0.374,excursionists
+Ukraine,2022,0.355,excursionists
+Ukraine,2023,0.372,excursionists
+Ukraine,2024,0.161,excursionists
+United Kingdom,2022,0.361,excursionists
+United Kingdom,2023,0.675005,excursionists
+United Kingdom,2024,0.824204600215718,excursionists
+Tanzania,2021,0.249,excursionists
+United States,1995,22.746,excursionists
+United States,1996,23.804,excursionists
+United States,1997,25.252,excursionists
+United States,1998,27.062,excursionists
+United States,1999,27.318,excursionists
+United States,2000,26.646,excursionists
+United States,2001,25.313,excursionists
+United States,2002,22.817,excursionists
+United States,2003,19.63,excursionists
+United States,2004,17.846,excursionists
+United States,2005,15.712,excursionists
+United States,2006,84.849,excursionists
+United States,2007,76.314,excursionists
+United States,2008,72.496,excursionists
+United States,2009,67.903,excursionists
+United States,2010,60.513,excursionists
+United States,2011,54.88,excursionists
+United States,2012,55.632,excursionists
+United States,2013,57.094,excursionists
+United States,2014,53.523,excursionists
+United States,2015,56.911,excursionists
+United States,2016,61.303,excursionists
+United States,2017,60.388,excursionists
+United States,2018,65.308,excursionists
+United States,2019,71.1857,excursionists
+United States,2020,27.0506,excursionists
+Algeria,2020,1.386,visitors
+Algeria,2021,0.344,visitors
+Algeria,2022,2.865,visitors
+Algeria,2023,5.851,visitors
+Algeria,2024,6.766,visitors
+Andorra,2020,0.1976,visitors
+Andorra,2021,0.250494,visitors
+Andorra,2022,0.5167999999999999,visitors
+Andorra,2023,0.272515,visitors
+Andorra,2024,0.30310000000000004,visitors
+Azerbaijan,1996,0.432,visitors
+Azerbaijan,1997,0.654,visitors
+Azerbaijan,1998,1.146,visitors
+Azerbaijan,1999,1.204,visitors
+Azerbaijan,2000,1.326,visitors
+Azerbaijan,2001,1.13,visitors
+Azerbaijan,2002,1.141,visitors
+Azerbaijan,2003,1.475,visitors
+Azerbaijan,2004,1.473,visitors
+Azerbaijan,2005,1.83,visitors
+Azerbaijan,2006,1.836,visitors
+Azerbaijan,2007,1.631,visitors
+Azerbaijan,2008,2.162,visitors
+Azerbaijan,2009,2.363,visitors
+Azerbaijan,2010,3.176,visitors
+Azerbaijan,2011,3.55,visitors
+Azerbaijan,2012,3.874,visitors
+Azerbaijan,2013,4.285,visitors
+Azerbaijan,2014,4.244,visitors
+Azerbaijan,2015,4.096,visitors
+Azerbaijan,2016,4.282,visitors
+Azerbaijan,2017,4.109,visitors
+Azerbaijan,2018,4.908,visitors
+Azerbaijan,2019,5.568,visitors
+Azerbaijan,2020,1.165,visitors
+Azerbaijan,2021,0.975,visitors
+Azerbaijan,2022,1.49,visitors
+Argentina,2004,4.436,visitors
+Argentina,2005,4.481,visitors
+Argentina,2006,4.533,visitors
+Argentina,2007,4.928,visitors
+Argentina,2008,5.425,visitors
+Argentina,2009,5.793,visitors
+Argentina,2010,6.083,visitors
+Argentina,2011,7.676,visitors
+Argentina,2012,8.295,visitors
+Argentina,2013,9.844,visitors
+Argentina,2014,10.022,visitors
+Argentina,2015,13.159,visitors
+Argentina,2016,18.645,visitors
+Argentina,2017,21.583,visitors
+Argentina,2018,18.411,visitors
+Argentina,2019,15.352,visitors
+Argentina,2020,4.087,visitors
+Argentina,2021,1.074,visitors
+Argentina,2022,7.891,visitors
+Argentina,2023,11.092913000000001,visitors
+Argentina,2024,13.593013000000001,visitors
+Australia,1995,2.519,visitors
+Australia,1996,2.732,visitors
+Australia,1997,2.933,visitors
+Australia,1998,3.161,visitors
+Australia,1999,3.21,visitors
+Australia,2000,3.498,visitors
+Australia,2001,3.443,visitors
+Australia,2002,3.461,visitors
+Australia,2003,3.388,visitors
+Australia,2004,4.369,visitors
+Australia,2005,4.756,visitors
+Australia,2006,4.941,visitors
+Australia,2007,5.462,visitors
+Australia,2008,5.808,visitors
+Australia,2009,6.276,visitors
+Australia,2010,7.103,visitors
+Australia,2011,7.788,visitors
+Australia,2012,8.212,visitors
+Australia,2013,9.052,visitors
+Australia,2014,9.48,visitors
+Australia,2015,9.81,visitors
+Australia,2016,10.39,visitors
+Australia,2017,10.932,visitors
+Australia,2018,11.403,visitors
+Australia,2019,11.624,visitors
+Australia,2020,2.433,visitors
+Australia,2021,0.269,visitors
+Australia,2022,4.573,visitors
+Australia,2023,8.718,visitors
+Austria,2020,5.073,visitors
+Austria,2021,8.628,visitors
+Austria,2022,16.79,visitors
+Austria,2023,18.33,visitors
+Austria,2024,18.651,visitors
+Bahrain,2015,4.741,visitors
+Bahrain,2016,3.293,visitors
+Bahrain,2017,3.136,visitors
+Bahrain,2018,2.868,visitors
+Bahrain,2019,2.95,visitors
+Bahrain,2020,0.7525931399228439,visitors
+Bahrain,2021,1.15817196521586,visitors
+Bahrain,2022,3.02848868492792,visitors
+Bahrain,2023,3.8989676596547,visitors
+Bahrain,2024,4.0895851978038795,visitors
+Armenia,2020,0.301,visitors
+Armenia,2021,0.431,visitors
+Armenia,2022,1.139,visitors
+Armenia,2023,1.55,visitors
+Armenia,2024,1.679,visitors
+Belgium,2017,19.328,visitors
+Belgium,2018,21.127,visitors
+Belgium,2019,23.721,visitors
+Belgium,2020,10.208,visitors
+Belgium,2021,10.89,visitors
+Belgium,2022,20.428,visitors
+Belgium,2023,22.7921215713074,visitors
+Belgium,2024,25.1037050001384,visitors
+Bhutan,2019,0.072,visitors
+Bolivia,2020,0.431831,visitors
+Bolivia,2021,0.364649,visitors
+Bolivia,2022,0.796403,visitors
+Bolivia,2023,0.876461,visitors
+Bolivia,2024,1.004189,visitors
+British Virgin Islands,2006,0.171,visitors
+British Virgin Islands,2007,0.166,visitors
+British Virgin Islands,2008,0.166,visitors
+British Virgin Islands,2009,0.14,visitors
+British Virgin Islands,2010,0.151,visitors
+British Virgin Islands,2011,0.145,visitors
+British Virgin Islands,2012,0.139,visitors
+Bulgaria,2013,3.93,visitors
+Bulgaria,2014,4.158,visitors
+Bulgaria,2015,4.633,visitors
+Bulgaria,2016,5.392,visitors
+Bulgaria,2017,6.228,visitors
+Bulgaria,2018,6.699,visitors
+Bulgaria,2019,7.007,visitors
+Bulgaria,2020,3.973,visitors
+Bulgaria,2021,5.182,visitors
+Bulgaria,2022,7.252,visitors
+Belarus,2000,4.747,visitors
+Belarus,2001,4.008,visitors
+Belarus,2002,6.16,visitors
+Belarus,2003,6.518,visitors
+Belarus,2004,6.924,visitors
+Belarus,2005,6.596,visitors
+Belarus,2006,6.811,visitors
+Belarus,2007,7.512,visitors
+Belarus,2008,6.323,visitors
+Belarus,2009,6.44,visitors
+Belarus,2010,7.464,visitors
+Belarus,2011,7.542,visitors
+Belarus,2012,8.427,visitors
+Belarus,2013,8.841,visitors
+Belarus,2014,7.246,visitors
+Belarus,2015,6.972,visitors
+Belarus,2016,8.34,visitors
+Belarus,2017,9.209,visitors
+Belarus,2018,9.326,visitors
+Belarus,2019,9.221,visitors
+Belarus,2020,2.81,visitors
+Belarus,2021,2.616,visitors
+Belarus,2022,3.869,visitors
+Belarus,2023,4.224,visitors
+Belarus,2024,4.692,visitors
+Canada,1995,55.697,visitors
+Canada,1996,56.371,visitors
+Canada,1997,54.925,visitors
+Canada,1998,46.985,visitors
+Canada,1999,46.448,visitors
+Canada,2000,47.182,visitors
+Canada,2001,43.201,visitors
+Canada,2002,39.239,visitors
+Canada,2003,39.225,visitors
+Canada,2004,41.786,visitors
+Canada,2005,44.031,visitors
+Canada,2006,46.912,visitors
+Canada,2007,50.045,visitors
+Canada,2008,51.737,visitors
+Canada,2009,47.484,visitors
+Canada,2010,55.639,visitors
+Canada,2011,61.911,visitors
+Canada,2012,65.179,visitors
+Canada,2013,65.798,visitors
+Canada,2014,63.737,visitors
+Canada,2015,55.971,visitors
+Canada,2016,52.979,visitors
+Canada,2017,54.632,visitors
+Canada,2018,56.34,visitors
+Canada,2019,56.157,visitors
+Canada,2020,14.605,visitors
+Canada,2021,7.905,visitors
+Canada,2022,31.936,visitors
+Canada,2023,47.277,visitors
+Canada,2024,52.002,visitors
+Chad,2008,0.058,visitors
+Chad,2009,0.066,visitors
+Chad,2010,0.039,visitors
+Chad,2011,0.076,visitors
+Chad,2012,0.079,visitors
+Chad,2016,0.056,visitors
+Chad,2017,0.052,visitors
+Chad,2020,0.0055,visitors
+Chad,2021,0.013699999999999999,visitors
+Chile,2000,1.528,visitors
+Chile,2001,1.34,visitors
+Chile,2002,1.444,visitors
+Chile,2003,1.509,visitors
+Chile,2004,1.727,visitors
+Chile,2005,2.031,visitors
+Chile,2006,2.264,visitors
+Chile,2007,2.451,visitors
+Chile,2008,2.317,visitors
+Chile,2009,2.359,visitors
+Chile,2010,2.737,visitors
+Chile,2011,3.22,visitors
+Chile,2012,3.448,visitors
+Chile,2013,3.674,visitors
+Chile,2014,3.842,visitors
+Chile,2015,4.103,visitors
+Chile,2016,4.269,visitors
+Chile,2017,4.367,visitors
+Chile,2018,4.605,visitors
+Chile,2019,4.091,visitors
+Chile,2020,1.16162906223842,visitors
+Chile,2021,0.519437685271231,visitors
+Chile,2022,2.36630629978407,visitors
+Chile,2023,4.17905974790641,visitors
+Chile,2024,4.17873833807045,visitors
+Taiwan,1995,5.189,visitors
+Taiwan,1996,5.714,visitors
+Taiwan,1997,6.162,visitors
+Taiwan,1998,5.912,visitors
+Taiwan,1999,6.559,visitors
+Taiwan,2000,7.329,visitors
+Taiwan,2001,7.153,visitors
+Taiwan,2002,7.319,visitors
+Taiwan,2003,5.923,visitors
+Taiwan,2004,7.781,visitors
+Taiwan,2005,8.208,visitors
+Taiwan,2006,8.671,visitors
+Taiwan,2007,8.964,visitors
+Taiwan,2008,8.465,visitors
+Taiwan,2009,8.143,visitors
+Taiwan,2010,9.415,visitors
+Taiwan,2011,9.584,visitors
+Taiwan,2012,10.24,visitors
+Taiwan,2013,11.053,visitors
+Taiwan,2014,11.845,visitors
+Taiwan,2015,13.183,visitors
+Taiwan,2016,14.589,visitors
+Taiwan,2017,15.655,visitors
+Taiwan,2018,16.645,visitors
+Taiwan,2019,17.101,visitors
+Taiwan,2020,2.336,visitors
+Taiwan,2021,0.36,visitors
+Taiwan,2022,1.483,visitors
+Taiwan,2023,11.796,visitors
+Taiwan,2024,16.85,visitors
+Colombia,2020,1.274836,visitors
+Colombia,2021,3.004151,visitors
+Colombia,2022,4.931051,visitors
+Colombia,2023,5.175712000000001,visitors
+Colombia,2024,5.574986,visitors
+Congo,2012,0.161,visitors
+Congo,2013,0.18,visitors
+Costa Rica,2020,0.287966,visitors
+Costa Rica,2021,0.53976,visitors
+Costa Rica,2022,0.876484,visitors
+Costa Rica,2023,1.191627,visitors
+Costa Rica,2024,1.3841690000000002,visitors
+Croatia,2008,4.393,visitors
+Croatia,2009,4.823,visitors
+Croatia,2011,5.526,visitors
+Croatia,2012,5.159,visitors
+Croatia,2013,5.444,visitors
+Croatia,2014,4.638,visitors
+Croatia,2015,4.355,visitors
+Croatia,2016,2.581,visitors
+Croatia,2017,2.597,visitors
+Croatia,2018,2.98,visitors
+Croatia,2019,3.5,visitors
+Croatia,2020,0.678,visitors
+Croatia,2021,0.907,visitors
+Croatia,2022,2.004,visitors
+Croatia,2023,3.139,visitors
+Croatia,2024,3.381,visitors
+Cyprus,1995,0.36,visitors
+Cyprus,1996,0.365,visitors
+Cyprus,1997,0.422,visitors
+Cyprus,1998,0.484,visitors
+Cyprus,1999,0.54,visitors
+Cyprus,2000,0.588,visitors
+Cyprus,2001,0.684,visitors
+Cyprus,2002,0.744,visitors
+Cyprus,2003,0.737,visitors
+Cyprus,2004,0.859,visitors
+Cyprus,2005,0.914,visitors
+Cyprus,2006,0.932,visitors
+Cyprus,2007,1.081,visitors
+Cyprus,2008,1.21,visitors
+Cyprus,2009,1.172,visitors
+Cyprus,2010,1.246,visitors
+Cyprus,2011,1.209,visitors
+Cyprus,2012,1.194,visitors
+Cyprus,2013,1.115,visitors
+Cyprus,2014,1.209,visitors
+Cyprus,2015,1.119,visitors
+Cyprus,2016,1.268,visitors
+Cyprus,2017,1.407,visitors
+Cyprus,2018,1.446,visitors
+Cyprus,2019,1.578,visitors
+Cyprus,2020,0.48580599999999996,visitors
+Cyprus,2021,0.51366,visitors
+Cyprus,2022,1.259643,visitors
+Cyprus,2023,1.680345,visitors
+Cyprus,2024,1.754937,visitors
+Czechia,2007,11.508,visitors
+Czechia,2008,12.713,visitors
+Czechia,2009,12.336,visitors
+Czechia,2010,11.891,visitors
+Czechia,2020,2.399,visitors
+Czechia,2021,3.264,visitors
+Czechia,2022,6.827,visitors
+Czechia,2023,7.832,visitors
+Czechia,2024,7.523,visitors
+Denmark,2020,4.23,visitors
+Denmark,2021,3.182,visitors
+Denmark,2022,6.043,visitors
+Dominican Republic,2020,0.20990199999999998,visitors
+Dominican Republic,2021,0.555736,visitors
+Dominican Republic,2022,0.77971,visitors
+Dominican Republic,2023,0.939723204043987,visitors
+Dominican Republic,2024,0.928767158156173,visitors
+El Salvador,1995,0.348,visitors
+El Salvador,1996,0.492,visitors
+El Salvador,1997,0.627,visitors
+El Salvador,1998,0.868,visitors
+El Salvador,1999,0.787,visitors
+El Salvador,2000,0.923,visitors
+El Salvador,2001,0.933,visitors
+El Salvador,2002,1.001,visitors
+El Salvador,2003,0.94,visitors
+El Salvador,2004,1.079,visitors
+El Salvador,2005,1.239,visitors
+El Salvador,2006,1.242,visitors
+El Salvador,2007,1.012,visitors
+El Salvador,2009,1.345,visitors
+El Salvador,2010,1.421,visitors
+El Salvador,2011,1.469,visitors
+El Salvador,2012,1.462,visitors
+El Salvador,2013,1.515,visitors
+El Salvador,2014,1.515,visitors
+El Salvador,2015,1.618,visitors
+El Salvador,2016,1.804,visitors
+El Salvador,2017,1.871,visitors
+El Salvador,2018,1.788,visitors
+El Salvador,2019,1.899,visitors
+El Salvador,2020,0.516,visitors
+El Salvador,2021,1.093,visitors
+El Salvador,2022,1.863,visitors
+El Salvador,2023,2.26049798637,visitors
+El Salvador,2024,2.48252037591,visitors
+Ethiopia,2024,0.896,visitors
+Fiji,2020,0.04,visitors
+Fiji,2021,0.014,visitors
+Fiji,2022,0.109,visitors
+Fiji,2023,0.862116,visitors
+Fiji,2024,0.836183,visitors
+Finland,2005,6.668,visitors
+Finland,2006,6.428,visitors
+Finland,2007,6.413,visitors
+Finland,2008,6.566,visitors
+Finland,2009,6.693,visitors
+Finland,2010,7.485,visitors
+Finland,2011,8.238,visitors
+Finland,2012,9.978,visitors
+Finland,2013,9.526,visitors
+Finland,2014,9.783,visitors
+Finland,2015,10.022,visitors
+Finland,2016,10.278,visitors
+Finland,2017,10.48,visitors
+Finland,2018,10.48,visitors
+Finland,2019,10.44,visitors
+Finland,2020,2.69,visitors
+Finland,2021,2.26,visitors
+Finland,2022,6.78,visitors
+Finland,2023,8.19,visitors
+Finland,2024,8.36,visitors
+France,2006,27.107,visitors
+France,2007,33.144,visitors
+France,2008,30.96,visitors
+France,2009,30.646,visitors
+France,2010,29.973,visitors
+France,2011,31.153,visitors
+France,2012,29.642,visitors
+France,2013,30.457,visitors
+France,2014,31.941,visitors
+France,2015,30.608,visitors
+France,2016,29.636,visitors
+France,2017,44.265,visitors
+France,2018,48.069,visitors
+France,2019,49.276,visitors
+France,2020,21.287,visitors
+France,2021,22.007,visitors
+France,2022,39.484,visitors
+France,2023,49.202,visitors
+France,2024,50.378,visitors
+French Guiana,2020,0.073457,visitors
+French Guiana,2021,0.105297,visitors
+French Guiana,2022,0.1541,visitors
+French Guiana,2023,0.154626,visitors
+French Guiana,2024,0.146901,visitors
+Georgia,2020,0.616,visitors
+Georgia,2021,0.532,visitors
+Georgia,2022,1.693,visitors
+Georgia,2023,2.247,visitors
+Georgia,2024,2.249,visitors
+Germany,2020,103.117,visitors
+Germany,2021,100.721,visitors
+Germany,2022,172.314,visitors
+Germany,2023,204.23,visitors
+Germany,2024,164.526,visitors
+Ghana,2015,0.1681,visitors
+Ghana,2016,0.19080000000000003,visitors
+Ghana,2017,0.2216,visitors
+Ghana,2018,0.2327,visitors
+Ghana,2019,0.2597,visitors
+Ghana,2020,0.18830000000000002,visitors
+Guadeloupe,2013,0.113,visitors
+Guatemala,1995,0.333,visitors
+Guatemala,1996,0.333,visitors
+Guatemala,1997,0.331,visitors
+Guatemala,1998,0.391,visitors
+Guatemala,1999,0.485,visitors
+Guatemala,2000,0.488,visitors
+Guatemala,2001,0.58,visitors
+Guatemala,2002,0.629,visitors
+Guatemala,2003,0.658,visitors
+Guatemala,2004,0.854,visitors
+Guatemala,2005,0.982,visitors
+Guatemala,2006,1.055,visitors
+Guatemala,2007,1.168,visitors
+Guatemala,2008,1.277,visitors
+Guatemala,2009,0.651,visitors
+Guatemala,2010,0.694,visitors
+Guatemala,2011,0.718,visitors
+Guatemala,2012,0.721,visitors
+Guatemala,2013,0.846,visitors
+Guatemala,2014,0.992,visitors
+Guatemala,2015,1.13,visitors
+Guatemala,2016,1.195,visitors
+Guatemala,2017,1.3235,visitors
+Guatemala,2018,1.538,visitors
+Guatemala,2019,1.703,visitors
+Guatemala,2020,0.5078,visitors
+Guatemala,2021,0.4368,visitors
+Guatemala,2022,1.4105999999999999,visitors
+Honduras,2010,1.09,visitors
+Honduras,2011,1.092,visitors
+Honduras,2012,1.072,visitors
+Honduras,2013,1.055,visitors
+Honduras,2014,1.065,visitors
+Honduras,2015,1.15,visitors
+Honduras,2016,1.121,visitors
+Honduras,2017,0.727,visitors
+Honduras,2018,0.703,visitors
+Hong Kong,1998,47.594,visitors
+Hong Kong,1999,53.144,visitors
+Hong Kong,2000,58.901,visitors
+Hong Kong,2001,61.096,visitors
+Hong Kong,2002,64.54,visitors
+Hong Kong,2003,60.936,visitors
+Hong Kong,2004,68.903,visitors
+Hong Kong,2005,72.3,visitors
+Hong Kong,2006,75.812,visitors
+Hong Kong,2007,80.682,visitors
+Hong Kong,2008,81.911,visitors
+Hong Kong,2009,81.958,visitors
+Hong Kong,2010,84.442,visitors
+Hong Kong,2011,84.816,visitors
+Hong Kong,2012,85.276,visitors
+Hong Kong,2013,84.38,visitors
+Hong Kong,2014,84.519,visitors
+Hong Kong,2015,89.082,visitors
+Hong Kong,2016,91.758,visitors
+Hong Kong,2017,91.304,visitors
+Hong Kong,2018,92.214,visitors
+Hong Kong,2019,94.715,visitors
+Hong Kong,2020,8.261,visitors
+Hong Kong,2021,0.905,visitors
+Hong Kong,2022,2.181,visitors
+Hong Kong,2023,72.20339999999999,visitors
+Hong Kong,2024,104.7026,visitors
+Hungary,1995,13.083,visitors
+Hungary,1996,12.064,visitors
+Hungary,1997,12.173,visitors
+Hungary,1998,12.317,visitors
+Hungary,1999,10.622,visitors
+Hungary,2000,11.065,visitors
+Hungary,2001,11.167,visitors
+Hungary,2002,12.966,visitors
+Hungary,2003,14.283,visitors
+Hungary,2004,17.558,visitors
+Hungary,2005,17.759,visitors
+Hungary,2006,16.597,visitors
+Hungary,2007,17.056,visitors
+Hungary,2008,17.162,visitors
+Hungary,2009,16.64,visitors
+Hungary,2010,16.082,visitors
+Hungary,2011,16.634,visitors
+Hungary,2012,16.143,visitors
+Hungary,2013,16.038,visitors
+Hungary,2014,16.34,visitors
+Hungary,2015,17.276,visitors
+Hungary,2016,18.895,visitors
+Hungary,2017,20.297,visitors
+Hungary,2018,22.805,visitors
+Hungary,2019,24.86,visitors
+Hungary,2020,12.727,visitors
+Hungary,2021,13.259,visitors
+Hungary,2022,18.013,visitors
+Hungary,2023,21.048,visitors
+Hungary,2024,22.011,visitors
+India,2017,23.943,visitors
+India,2018,26.296,visitors
+India,2019,26.915,visitors
+India,2020,7.295,visitors
+India,2021,8.551,visitors
+India,2022,21.603,visitors
+India,2023,27.878,visitors
+India,2024,30.885,visitors
+Indonesia,2000,2.205,visitors
+Indonesia,2001,2.505,visitors
+Indonesia,2002,3.231,visitors
+Indonesia,2003,3.478,visitors
+Indonesia,2004,3.941,visitors
+Indonesia,2005,4.106,visitors
+Indonesia,2006,4.967,visitors
+Indonesia,2007,5.158,visitors
+Indonesia,2008,5.486,visitors
+Indonesia,2009,5.053,visitors
+Indonesia,2010,6.235,visitors
+Indonesia,2011,6.75,visitors
+Indonesia,2012,7.454,visitors
+Indonesia,2013,8.025,visitors
+Indonesia,2014,8.074,visitors
+Indonesia,2015,8.176,visitors
+Indonesia,2016,8.34,visitors
+Indonesia,2017,8.856,visitors
+Indonesia,2018,9.468,visitors
+Indonesia,2019,11.689,visitors
+Indonesia,2022,3.541,visitors
+Indonesia,2023,7.518,visitors
+Indonesia,2024,8.947,visitors
+Iran,2014,7.698,visitors
+Iran,2015,6.62,visitors
+Iran,2016,9.007,visitors
+Iran,2017,10.543,visitors
+Iran,2018,7.243,visitors
+Iran,2021,2.626,visitors
+Ireland,1995,2.547,visitors
+Ireland,1996,2.733,visitors
+Ireland,1997,3.053,visitors
+Ireland,1998,3.33,visitors
+Ireland,1999,3.576,visitors
+Ireland,2000,3.783,visitors
+Ireland,2001,4.216,visitors
+Ireland,2002,4.634,visitors
+Ireland,2003,4.929,visitors
+Ireland,2004,5.409,visitors
+Ireland,2005,6.113,visitors
+Ireland,2006,6.848,visitors
+Ireland,2007,7.713,visitors
+Ireland,2008,7.877,visitors
+Ireland,2009,7.047,visitors
+Ireland,2010,6.917,visitors
+Ireland,2011,6.514,visitors
+Ireland,2012,6.6,visitors
+Ireland,2013,6.579,visitors
+Ireland,2014,6.676,visitors
+Ireland,2015,7.094,visitors
+Ireland,2016,7.646,visitors
+Ireland,2017,8.171,visitors
+Ireland,2018,8.643,visitors
+Ireland,2019,9.35,visitors
+Ireland,2020,2.326,visitors
+Ireland,2021,2.276,visitors
+Israel,2020,1.544,visitors
+Israel,2021,3.022,visitors
+Israel,2022,8.432,visitors
+Israel,2023,9.048,visitors
+Israel,2024,7.084,visitors
+Italy,1997,40.196,visitors
+Italy,1998,42.431,visitors
+Italy,1999,42.39,visitors
+Italy,2000,44.628,visitors
+Italy,2001,43.611,visitors
+Italy,2002,44.66,visitors
+Italy,2003,46.357,visitors
+Italy,2004,40.4,visitors
+Italy,2005,43.407,visitors
+Italy,2006,46.369,visitors
+Italy,2007,49.166,visitors
+Italy,2008,54.421,visitors
+Italy,2009,54.839,visitors
+Italy,2010,55.304,visitors
+Italy,2011,52.617,visitors
+Italy,2012,53.338,visitors
+Italy,2013,52.633,visitors
+Italy,2014,55.169,visitors
+Italy,2015,57.418,visitors
+Italy,2016,57.48,visitors
+Italy,2017,60.042,visitors
+Italy,2018,61.1946,visitors
+Italy,2019,62.207,visitors
+Italy,2020,21.4482,visitors
+Italy,2021,17.588,visitors
+Italy,2022,46.695,visitors
+Italy,2023,51.284,visitors
+Italy,2024,56.586,visitors
+Japan,1995,15.298,visitors
+Japan,1996,16.695,visitors
+Japan,1997,16.803,visitors
+Japan,1998,15.806,visitors
+Japan,1999,16.358,visitors
+Japan,2000,17.819,visitors
+Japan,2001,16.216,visitors
+Japan,2002,16.523,visitors
+Japan,2003,13.296,visitors
+Japan,2004,16.831,visitors
+Japan,2005,17.404,visitors
+Japan,2006,17.535,visitors
+Japan,2007,17.295,visitors
+Japan,2008,15.987,visitors
+Japan,2009,15.446,visitors
+Japan,2010,16.637,visitors
+Japan,2011,16.994,visitors
+Japan,2012,18.491,visitors
+Japan,2013,17.473,visitors
+Japan,2014,16.903,visitors
+Japan,2015,16.214,visitors
+Japan,2016,17.116,visitors
+Japan,2017,17.889,visitors
+Japan,2018,18.954,visitors
+Japan,2019,20.081,visitors
+Japan,2020,3.174,visitors
+Japan,2021,0.512,visitors
+Japan,2022,2.772,visitors
+Japan,2023,9.624,visitors
+Japan,2024,13.007,visitors
+Kazakhstan,2006,3.688,visitors
+Kazakhstan,2007,4.544,visitors
+Kazakhstan,2008,4.33,visitors
+Kazakhstan,2009,5.423,visitors
+Kazakhstan,2010,6.019,visitors
+Kazakhstan,2011,8.02,visitors
+Kazakhstan,2012,9.066,visitors
+Kazakhstan,2013,10.144,visitors
+Kazakhstan,2014,10.45,visitors
+Kazakhstan,2015,11.303,visitors
+Kazakhstan,2016,9.756,visitors
+Kazakhstan,2017,10.261,visitors
+Kazakhstan,2018,10.646,visitors
+Kazakhstan,2019,10.707,visitors
+Kazakhstan,2020,2.865,visitors
+Kazakhstan,2021,3.501,visitors
+Kazakhstan,2022,7.67,visitors
+Jordan,2008,2.288,visitors
+Jordan,2009,2.466,visitors
+Jordan,2010,3.086,visitors
+Jordan,2011,2.194,visitors
+Jordan,2012,1.78,visitors
+Jordan,2013,1.744,visitors
+Jordan,2014,1.407,visitors
+Jordan,2015,1.633,visitors
+Jordan,2016,1.745,visitors
+Jordan,2020,0.406,visitors
+Jordan,2021,0.846,visitors
+Jordan,2022,1.399,visitors
+Jordan,2023,1.665,visitors
+Jordan,2024,1.676,visitors
+Kenya,2020,0.562648,visitors
+Kenya,2021,0.771227,visitors
+Kenya,2022,1.128792,visitors
+Kenya,2023,1.348726,visitors
+Kenya,2024,1.4162260000000002,visitors
+South Korea,1995,3.819,visitors
+South Korea,1996,4.649,visitors
+South Korea,1997,4.542,visitors
+South Korea,1998,3.067,visitors
+South Korea,1999,4.342,visitors
+South Korea,2000,5.508,visitors
+South Korea,2001,6.084,visitors
+South Korea,2002,7.123,visitors
+South Korea,2003,7.086,visitors
+South Korea,2004,8.826,visitors
+South Korea,2005,10.08,visitors
+South Korea,2006,11.61,visitors
+South Korea,2007,13.325,visitors
+South Korea,2008,11.996,visitors
+South Korea,2009,9.494,visitors
+South Korea,2010,12.488,visitors
+South Korea,2011,12.694,visitors
+South Korea,2012,13.737,visitors
+South Korea,2013,14.846,visitors
+South Korea,2014,16.081,visitors
+South Korea,2015,19.31,visitors
+South Korea,2016,22.383,visitors
+South Korea,2017,26.496,visitors
+South Korea,2018,28.696,visitors
+South Korea,2019,28.714,visitors
+South Korea,2020,4.276,visitors
+South Korea,2021,1.223,visitors
+South Korea,2022,6.554,visitors
+South Korea,2023,22.716,visitors
+South Korea,2024,28.686,visitors
+Kyrgyzstan,2008,2.273,visitors
+Kyrgyzstan,2009,2.354,visitors
+Kyrgyzstan,2010,1.342,visitors
+Kyrgyzstan,2011,3.061,visitors
+Kyrgyzstan,2012,3.621,visitors
+Kyrgyzstan,2013,3.993,visitors
+Kyrgyzstan,2014,3.79,visitors
+Kyrgyzstan,2015,4.008,visitors
+Kyrgyzstan,2016,4.185,visitors
+Kyrgyzstan,2017,4.446,visitors
+Kyrgyzstan,2018,6.839,visitors
+Kyrgyzstan,2019,5.314,visitors
+Kyrgyzstan,2020,1.52,visitors
+Kyrgyzstan,2021,1.808,visitors
+Kyrgyzstan,2022,3.734,visitors
+Laos,2010,1.686,visitors
+Laos,2011,1.788,visitors
+Laos,2012,2.052,visitors
+Laos,2013,2.857,visitors
+Laos,2014,3.32,visitors
+Laos,2015,3.067,visitors
+Laos,2016,3.059,visitors
+Laos,2017,3.049,visitors
+Laos,2018,3.207,visitors
+Laos,2019,2.69,visitors
+Laos,2020,0.707,visitors
+Latvia,1995,1.812,visitors
+Latvia,1996,1.798,visitors
+Latvia,1997,1.877,visitors
+Latvia,1998,1.961,visitors
+Latvia,1999,2.256,visitors
+Latvia,2000,2.596,visitors
+Latvia,2001,2.697,visitors
+Latvia,2002,2.306,visitors
+Latvia,2003,2.286,visitors
+Latvia,2004,2.457,visitors
+Latvia,2005,2.959,visitors
+Latvia,2006,3.151,visitors
+Latvia,2007,3.398,visitors
+Latvia,2008,3.782,visitors
+Latvia,2009,3.268,visitors
+Latvia,2010,3.332,visitors
+Latvia,2011,3.257,visitors
+Latvia,2012,1.83,visitors
+Latvia,2013,1.776,visitors
+Latvia,2014,1.846,visitors
+Latvia,2015,1.72,visitors
+Latvia,2016,1.939,visitors
+Latvia,2017,2.055,visitors
+Latvia,2018,2.175,visitors
+Latvia,2019,2.384,visitors
+Latvia,2020,0.69,visitors
+Latvia,2021,0.629,visitors
+Latvia,2022,1.729,visitors
+Latvia,2023,2.106,visitors
+Latvia,2024,2.283,visitors
+Lithuania,2006,4.362,visitors
+Lithuania,2007,3.627,visitors
+Lithuania,2008,3.847,visitors
+Lithuania,2009,3.639,visitors
+Lithuania,2010,4.311,visitors
+Lithuania,2011,4.02,visitors
+Lithuania,2012,4.108,visitors
+Lithuania,2013,4.228,visitors
+Lithuania,2014,4.292,visitors
+Lithuania,2015,3.981,visitors
+Lithuania,2016,4.143,visitors
+Lithuania,2017,4.294,visitors
+Lithuania,2018,4.702,visitors
+Lithuania,2019,4.881,visitors
+Lithuania,2020,1.643,visitors
+Lithuania,2021,1.7430999999999999,visitors
+Lithuania,2022,3.998,visitors
+Lithuania,2023,4.349,visitors
+Lithuania,2024,3.997,visitors
+Malawi,2019,0.244,visitors
+Malaysia,1995,20.642,visitors
+Malaysia,1996,23.333,visitors
+Malaysia,1997,26.165,visitors
+Malaysia,1998,25.631,visitors
+Malaysia,1999,26.067,visitors
+Malaysia,2000,30.532,visitors
+Malaysia,2001,36.248,visitors
+Malaysia,2002,29.866,visitors
+Malaysia,2003,32.201,visitors
+Malaysia,2004,30.761,visitors
+Malta,2008,0.292,visitors
+Malta,2009,0.292,visitors
+Malta,2010,0.328,visitors
+Malta,2011,0.348,visitors
+Malta,2012,0.368,visitors
+Malta,2013,0.404,visitors
+Malta,2014,0.43,visitors
+Malta,2015,0.456,visitors
+Malta,2016,0.55,visitors
+Malta,2017,0.633,visitors
+Malta,2018,0.728,visitors
+Malta,2019,0.774,visitors
+Malta,2020,0.218,visitors
+Malta,2021,0.344,visitors
+Malta,2022,0.6947000000000001,visitors
+Malta,2023,0.933597293181568,visitors
+Malta,2024,0.9614056860250211,visitors
+Mauritius,2020,0.065,visitors
+Mauritius,2021,0.042,visitors
+Mauritius,2022,0.2293,visitors
+Mauritius,2023,0.32,visitors
+Mauritius,2024,0.35,visitors
+Mexico,1995,103.161,visitors
+Mexico,1996,103.442,visitors
+Mexico,1997,107.242,visitors
+Mexico,1998,107.927,visitors
+Mexico,1999,117.383,visitors
+Mexico,2000,127.268,visitors
+Mexico,2001,123.732,visitors
+Mexico,2002,124.633,visitors
+Mexico,2003,123.015,visitors
+Mexico,2004,128.903,visitors
+Mexico,2005,128.392,visitors
+Mexico,2006,122.022,visitors
+Mexico,2007,109.54,visitors
+Mexico,2008,107.519,visitors
+Mexico,2009,98.228,visitors
+Mexico,2010,91.658,visitors
+Mexico,2011,88.113,visitors
+Mexico,2012,87.332,visitors
+Mexico,2013,90.787,visitors
+Mexico,2014,90.982,visitors
+Mexico,2015,94.988,visitors
+Mexico,2016,97.372,visitors
+Mexico,2017,94.274,visitors
+Mexico,2018,86.28,visitors
+Mexico,2019,82.752,visitors
+Mexico,2020,36.055831,visitors
+Mexico,2021,32.977546000000004,visitors
+Mexico,2022,41.890504,visitors
+Mexico,2023,52.017789,visitors
+Mexico,2024,68.88991800000001,visitors
+Moldova,2009,0.0933,visitors
+Moldova,2010,0.1172,visitors
+Moldova,2011,0.1361,visitors
+Moldova,2012,0.1468,visitors
+Moldova,2013,0.1576,visitors
+Moldova,2014,0.18059999999999998,visitors
+Moldova,2015,0.18980000000000002,visitors
+Moldova,2016,0.177,visitors
+Moldova,2017,0.229,visitors
+Moldova,2018,0.264,visitors
+Moldova,2019,0.311,visitors
+Moldova,2020,0.074708,visitors
+Moldova,2021,0.217678,visitors
+Moldova,2022,0.324584,visitors
+Moldova,2023,0.36244,visitors
+Moldova,2024,0.396933,visitors
+Oman,2005,2.496,visitors
+Oman,2006,2.664,visitors
+Oman,2007,2.945,visitors
+Oman,2008,3.1,visitors
+Oman,2009,2.47,visitors
+Oman,2010,2.829,visitors
+Oman,2011,3.341,visitors
+Oman,2012,3.972,visitors
+Oman,2013,4.301,visitors
+Oman,2014,4.727,visitors
+Oman,2015,5.424,visitors
+Oman,2016,5.902,visitors
+Oman,2017,6.368,visitors
+Oman,2018,5.975,visitors
+Oman,2019,6.633,visitors
+Oman,2020,1.657,visitors
+Oman,2021,1.949,visitors
+Oman,2022,5.187600000000001,visitors
+Oman,2023,8.099017,visitors
+Oman,2024,8.037601,visitors
+New Caledonia,2020,0.048487999999999996,visitors
+New Caledonia,2021,0.009191000000000001,visitors
+New Caledonia,2022,0.073946,visitors
+New Caledonia,2023,0.114422,visitors
+New Caledonia,2024,0.09697,visitors
+New Zealand,2020,0.5110439999999999,visitors
+New Zealand,2021,0.233606,visitors
+New Zealand,2022,1.628886,visitors
+New Zealand,2023,2.862744,visitors
+New Zealand,2024,3.160099,visitors
+Norway,2020,1.69,visitors
+Norway,2021,1.86,visitors
+Norway,2022,7.04,visitors
+Norway,2023,12.348,visitors
+Norway,2024,13.552,visitors
+Paraguay,2017,1.913,visitors
+Paraguay,2018,1.882,visitors
+Paraguay,2019,1.885,visitors
+Paraguay,2020,0.495,visitors
+Paraguay,2021,0.476,visitors
+Paraguay,2022,1.291,visitors
+Poland,1995,36.387,visitors
+Poland,1996,44.713,visitors
+Poland,1997,48.61,visitors
+Poland,1998,49.328,visitors
+Poland,1999,55.097,visitors
+Poland,2000,56.677,visitors
+Poland,2001,53.122,visitors
+Poland,2002,45.043,visitors
+Poland,2003,38.73,visitors
+Poland,2004,37.226,visitors
+Poland,2005,40.841,visitors
+Poland,2006,44.696,visitors
+Poland,2007,47.561,visitors
+Poland,2008,50.243,visitors
+Poland,2009,39.27,visitors
+Poland,2010,42.76,visitors
+Poland,2011,43.27,visitors
+Poland,2012,48.29,visitors
+Poland,2013,52.58,visitors
+Poland,2014,35.4,visitors
+Poland,2015,44.3,visitors
+Poland,2016,44.5,visitors
+Poland,2017,46.7,visitors
+Poland,2018,48.6,visitors
+Poland,2019,50.6,visitors
+Poland,2020,26.893,visitors
+Poland,2021,24.22,visitors
+Poland,2022,33.748,visitors
+Poland,2023,38.451,visitors
+Poland,2024,43.312,visitors
+Portugal,2004,17.141,visitors
+Portugal,2005,18.11,visitors
+Portugal,2006,18.378,visitors
+Portugal,2007,20.989,visitors
+Portugal,2020,0.68,visitors
+Portugal,2021,1.012,visitors
+Portugal,2022,2.657,visitors
+Portugal,2023,3.228,visitors
+Portugal,2024,3.43,visitors
+Puerto Rico,2020,0.688,visitors
+Puerto Rico,2021,0.659,visitors
+Puerto Rico,2022,0.9191,visitors
+Puerto Rico,2023,0.9595,visitors
+Puerto Rico,2024,0.9801,visitors
+Russian Federation,1995,21.329,visitors
+Russian Federation,1996,12.26,visitors
+Russian Federation,1997,11.182,visitors
+Russian Federation,1998,10.635,visitors
+Russian Federation,1999,12.631,visitors
+Russian Federation,2000,18.371,visitors
+Russian Federation,2001,18.03,visitors
+Russian Federation,2002,20.428,visitors
+Russian Federation,2003,20.572,visitors
+Russian Federation,2004,24.507,visitors
+Russian Federation,2005,28.416,visitors
+Russian Federation,2006,29.107,visitors
+Russian Federation,2007,34.285,visitors
+Russian Federation,2008,36.538,visitors
+Russian Federation,2009,34.276,visitors
+Russian Federation,2010,39.323,visitors
+Russian Federation,2011,43.726,visitors
+Russian Federation,2012,47.813,visitors
+Russian Federation,2013,54.069,visitors
+Russian Federation,2014,45.889,visitors
+Russian Federation,2015,34.55,visitors
+Russian Federation,2016,31.659,visitors
+Russian Federation,2017,39.629,visitors
+Russian Federation,2018,41.964,visitors
+Russian Federation,2019,45.33,visitors
+Russian Federation,2020,12.361,visitors
+Saudi Arabia,2004,4.234,visitors
+Saudi Arabia,2005,5.009,visitors
+Saudi Arabia,2006,2.336,visitors
+Saudi Arabia,2007,4.817,visitors
+Saudi Arabia,2008,4.705,visitors
+Saudi Arabia,2009,6.467,visitors
+Saudi Arabia,2010,18.625,visitors
+Saudi Arabia,2011,15.8653990099621,visitors
+Saudi Arabia,2012,20.08425879921,visitors
+Saudi Arabia,2013,22.5354579441,visitors
+Saudi Arabia,2014,22.322602,visitors
+Saudi Arabia,2015,25.054,visitors
+Saudi Arabia,2016,27.618,visitors
+Saudi Arabia,2017,28.748,visitors
+Saudi Arabia,2018,27.425,visitors
+Saudi Arabia,2019,27.196,visitors
+Saudi Arabia,2020,6.6574282899999995,visitors
+Saudi Arabia,2021,10.68172244,visitors
+Saudi Arabia,2022,24.26353701,visitors
+Saudi Arabia,2023,28.124457999999997,visitors
+Saudi Arabia,2024,31.970055,visitors
+Singapore,2020,1.543,visitors
+Singapore,2021,0.833,visitors
+Singapore,2022,5.154,visitors
+Slovakia,2005,2.987,visitors
+Slovakia,2006,3.149,visitors
+Slovakia,2007,3.603,visitors
+Slovakia,2008,3.683,visitors
+Slovakia,2009,3.23,visitors
+Slovakia,2010,2.692,visitors
+Slovakia,2011,3.285,visitors
+Slovakia,2012,2.689,visitors
+Slovakia,2013,2.129,visitors
+Slovakia,2014,2.406,visitors
+Slovakia,2015,2.777,visitors
+Slovakia,2016,3.095,visitors
+Slovakia,2017,3.87,visitors
+Slovakia,2018,4.662,visitors
+Slovakia,2019,5.214,visitors
+Slovakia,2020,1.85920868,visitors
+Slovakia,2021,2.550293,visitors
+Slovakia,2022,6.024788617850549,visitors
+Slovakia,2023,8.166794695888541,visitors
+Slovakia,2024,8.57551360783864,visitors
+Slovenia,2005,6.736,visitors
+Slovenia,2006,6.814,visitors
+Slovenia,2007,5.569,visitors
+Slovenia,2008,5.49,visitors
+Slovenia,2009,5.575,visitors
+Slovenia,2010,5.34,visitors
+Slovenia,2011,5.073,visitors
+Slovenia,2012,4.465,visitors
+Slovenia,2013,4.44,visitors
+Slovenia,2014,4.672,visitors
+Slovenia,2015,4.909,visitors
+Slovenia,2016,5.408,visitors
+Slovenia,2017,5.41,visitors
+Slovenia,2018,5.409,visitors
+Slovenia,2019,6.049,visitors
+Slovenia,2020,1.892,visitors
+Slovenia,2021,3.03,visitors
+Slovenia,2022,4.727,visitors
+Slovenia,2023,6.52,visitors
+Slovenia,2024,6.914,visitors
+Spain,2007,12.709,visitors
+Spain,2008,13.042,visitors
+Spain,2009,13.754,visitors
+Spain,2010,14.254,visitors
+Spain,2011,15.944,visitors
+Spain,2012,14.916,visitors
+Spain,2013,13.434,visitors
+Spain,2014,13.952,visitors
+Spain,2015,17.625,visitors
+Spain,2016,18.277,visitors
+Spain,2017,20.274,visitors
+Spain,2018,22.287,visitors
+Spain,2019,22.816,visitors
+Spain,2020,6.236,visitors
+Spain,2021,8.538,visitors
+Spain,2022,18.253,visitors
+Spain,2023,21.986,visitors
+Spain,2024,24.035,visitors
+Sweden,2017,22.121,visitors
+Sweden,2018,19.939,visitors
+Sweden,2019,19.061,visitors
+Sweden,2020,6.081,visitors
+Sweden,2021,7.615,visitors
+Sweden,2022,19.988,visitors
+Sweden,2024,27.392,visitors
+Switzerland,2003,17.548,visitors
+Switzerland,2008,17.407,visitors
+Switzerland,2009,16.522,visitors
+Switzerland,2010,15.902,visitors
+Switzerland,2011,18.949,visitors
+Switzerland,2012,20.293,visitors
+Switzerland,2013,20.303,visitors
+Switzerland,2014,19.833,visitors
+Switzerland,2015,22.086,visitors
+Switzerland,2016,21.536,visitors
+Switzerland,2017,22.481,visitors
+Switzerland,2018,24.572,visitors
+Switzerland,2019,19.797,visitors
+Switzerland,2020,7.624,visitors
+Switzerland,2021,10.164,visitors
+Switzerland,2022,15.845799999999999,visitors
+Trinidad and Tobago,2020,0.081,visitors
+Trinidad and Tobago,2021,0.064,visitors
+Trinidad and Tobago,2022,0.263,visitors
+Trinidad and Tobago,2023,0.383,visitors
+Trinidad and Tobago,2024,0.461,visitors
+United Arab Emirates,2015,17.89,visitors
+United Arab Emirates,2016,18.728,visitors
+United Arab Emirates,2017,18.866,visitors
+United Arab Emirates,2018,18.967,visitors
+United Arab Emirates,2019,18.906,visitors
+United Arab Emirates,2020,6.458,visitors
+United Arab Emirates,2021,7.4538,visitors
+Ukraine,2007,17.866,visitors
+Ukraine,2008,16.1,visitors
+Ukraine,2009,15.961,visitors
+Ukraine,2010,17.741,visitors
+Ukraine,2011,20.335,visitors
+Ukraine,2012,21.755,visitors
+Ukraine,2013,23.988,visitors
+Ukraine,2014,22.637,visitors
+Ukraine,2015,23.336,visitors
+Ukraine,2016,25.226,visitors
+Ukraine,2017,27.067,visitors
+Ukraine,2018,27.977,visitors
+Ukraine,2019,29.346,visitors
+Ukraine,2020,11.251,visitors
+Ukraine,2021,14.726,visitors
+Ukraine,2022,15.539,visitors
+Ukraine,2023,15.317,visitors
+Ukraine,2024,15.277,visitors
+North Macedonia,2020,0.082885,visitors
+North Macedonia,2021,0.260883,visitors
+Egypt,2009,4.716,visitors
+Egypt,2010,4.618,visitors
+Egypt,2011,4.863,visitors
+Egypt,2012,5.678,visitors
+Egypt,2013,5.782,visitors
+Egypt,2014,6.18,visitors
+United Kingdom,1995,41.345,visitors
+United Kingdom,1996,42.05,visitors
+United Kingdom,1997,45.957,visitors
+United Kingdom,1998,50.872,visitors
+United Kingdom,1999,53.881,visitors
+United Kingdom,2000,56.837,visitors
+United Kingdom,2001,58.281,visitors
+United Kingdom,2002,59.377,visitors
+United Kingdom,2003,61.424,visitors
+United Kingdom,2004,64.194,visitors
+United Kingdom,2005,66.494,visitors
+United Kingdom,2006,69.536,visitors
+United Kingdom,2007,69.45,visitors
+United Kingdom,2008,69.011,visitors
+United Kingdom,2009,63.513,visitors
+United Kingdom,2010,64.647,visitors
+United Kingdom,2011,67.493,visitors
+United Kingdom,2012,66.858,visitors
+United Kingdom,2013,68.959,visitors
+United Kingdom,2014,72.204,visitors
+United Kingdom,2015,77.619,visitors
+United Kingdom,2016,81.757,visitors
+United Kingdom,2017,87.242,visitors
+United Kingdom,2018,90.571,visitors
+United Kingdom,2019,93.086,visitors
+United Kingdom,2020,23.827,visitors
+United Kingdom,2021,19.142,visitors
+United Kingdom,2022,71.311,visitors
+United Kingdom,2023,86.204916,visitors
+United Kingdom,2024,91.4345716002157,visitors
+Tanzania,2021,0.371,visitors
+United States,1995,74.031,visitors
+United States,1996,76.803,visitors
+United States,1997,78.481,visitors
+United States,1998,82.758,visitors
+United States,1999,84.54,visitors
+United States,2000,87.973,visitors
+United States,2001,84.755,visitors
+United States,2002,80.883,visitors
+United States,2003,75.88,visitors
+United States,2004,79.655,visitors
+United States,2005,79.215,visitors
+United States,2006,148.511,visitors
+United States,2007,140.364,visitors
+United States,2008,136.148,visitors
+United States,2009,129.954,visitors
+United States,2010,121.574,visitors
+United States,2011,114.089,visitors
+United States,2012,116.329,visitors
+United States,2013,118.968,visitors
+United States,2014,121.699,visitors
+United States,2015,130.364,visitors
+United States,2016,141.526,visitors
+United States,2017,148.045,visitors
+United States,2018,158.4454,visitors
+United States,2019,170.9301,visitors
+United States,2020,60.55,visitors
+Uruguay,2020,0.599,visitors
+Uruguay,2021,0.093,visitors
+Uruguay,2022,2.384,visitors
+Uruguay,2023,4.845,visitors
+Uruguay,2024,3.042,visitors
+Uzbekistan,1997,0.246,visitors
+Uzbekistan,1998,0.247,visitors
+Uzbekistan,1999,0.202,visitors
+Uzbekistan,2000,0.217,visitors
+Uzbekistan,2001,0.183,visitors
+Uzbekistan,2002,0.264,visitors
+Uzbekistan,2003,0.4,visitors
+Uzbekistan,2004,0.455,visitors
+Uzbekistan,2005,0.572,visitors
+Uzbekistan,2006,0.893,visitors
+Uzbekistan,2007,1.248,visitors
+Uzbekistan,2008,1.15,visitors
+Uzbekistan,2009,1.317,visitors
+Uzbekistan,2010,1.61,visitors
+Uzbekistan,2013,3.117,visitors
+Uzbekistan,2014,2.786,visitors
+Uzbekistan,2015,3.491,visitors
+Uzbekistan,2016,3.848,visitors
+Uzbekistan,2017,5.182,visitors
+Uzbekistan,2018,8.594,visitors
+Uzbekistan,2019,8.437,visitors

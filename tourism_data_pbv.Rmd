@@ -30,13 +30,13 @@ employment_raw  <- read_xlsx(here("data/raw/5._UN_Tourism_8_9_2_employed_persons
 
 #Editing columns I picked relevant columns
 inbound <- inbound_raw %>%
-  select(indicator_label, reporter_area_label, year, value, flag, flag_label, unit)
+  select(indicator_label, reporter_area_label, year, value)
 
 outbound <- outbound_raw %>%
-  select(indicator_label, reporter_area_label, year, value, flag, flag_label, unit)
+  select(indicator_label, reporter_area_label, year, value)
 
 domestic <- domestic_raw %>%
-  select(indicator_label, reporter_area_label, year, value, flag, flag_label, unit)
+  select(indicator_label, reporter_area_label, year, value)
 
 tdgdp <- tdgdp_raw %>%
   select(GeoAreaName, TimePeriod, Value)
@@ -90,7 +90,8 @@ inbound <- inbound %>%
   rename(country = reporter_area_label) %>%
   mutate(
     country = case_when(
-      country == "United Kingdom of Great Britain and Northern Ireland" ~ "United Kingdom",
+      country == "United Kingdom of Great Britain and Northern Ireland" 
+               ~ "United Kingdom",
       country == "United States of America"           ~ "United States",
       country == "Netherlands (Kingdom of the)"       ~ "Netherlands",
       country == "Iran (Islamic Republic of)"         ~ "Iran",
@@ -103,19 +104,22 @@ inbound <- inbound %>%
       country == "Democratic Republic of the Congo"   ~ "DR Congo",
       country == "Bolivia (Plurinational State of)"   ~ "Bolivia",
       country == "Viet Nam"                           ~ "Vietnam",
-       country == "China, Hong Kong Special Administrative Region" ~ "Hong Kong",
+      country == "China, Hong Kong Special Administrative Region" 
+      ~ "Hong Kong",
       country == "Taiwan Province of China"           ~ "Taiwan",
       country == "Côte d’Ivoire"                      ~ "Cote d Ivoire",
       country == "Micronesia (Federated States of)"   ~ "Micronesia",
       TRUE ~ country  
     )                   
   ) 
+inbound <- inbound  %>% select(-indicator_label, -value)
 
 outbound <- outbound %>%
   rename(country = reporter_area_label) %>%
   mutate(
     country = case_when(
-      country == "United Kingdom of Great Britain and Northern Ireland" ~ "United Kingdom",
+      country == "United Kingdom of Great Britain and Northern Ireland" 
+      ~ "United Kingdom",
       country == "United States of America"           ~ "United States",
       country == "Netherlands (Kingdom of the)"       ~ "Netherlands",
       country == "Iran (Islamic Republic of)"         ~ "Iran",
@@ -128,22 +132,25 @@ outbound <- outbound %>%
       country == "Democratic Republic of the Congo"   ~ "DR Congo",
       country == "Bolivia (Plurinational State of)"   ~ "Bolivia",
       country == "Viet Nam"                           ~ "Vietnam",
-       country == "China, Hong Kong Special Administrative Region"                                              ~ "Hong Kong",
+      country == "China, Hong Kong Special Administrative Region" 
+                  ~ "Hong Kong",
       country == "Taiwan Province of China"           ~ "Taiwan",
       country == "Côte d’Ivoire"                      ~ "Cote d Ivoire",
       country == "Micronesia (Federated States of)"                      ~ "Micronesia",
       TRUE ~ country  
     )                   
   ) 
+outbound <- outbound %>% select(-indicator_label, -value)
 
-unique(domestic$country)
-unique(domestic$country)
+#unique(domestic$country)
+#unique(domestic$country)
 
 domestic <- domestic %>%
   rename(country = reporter_area_label) %>%
   mutate(
     country = case_when(
-      country == "United Kingdom of Great Britain and Northern Ireland" ~ "United Kingdom",
+      country == "United Kingdom of Great Britain and Northern Ireland" 
+               ~ "United Kingdom",
       country == "United States of America"           ~ "United States",
       country == "Netherlands (Kingdom of the)"       ~ "Netherlands",
       country == "Iran (Islamic Republic of)"         ~ "Iran",
@@ -156,13 +163,14 @@ domestic <- domestic %>%
       country == "Democratic Republic of the Congo"   ~ "DR Congo",
       country == "Bolivia (Plurinational State of)"   ~ "Bolivia",
       country == "Viet Nam"                           ~ "Vietnam",
-       country == "China, Hong Kong Special Administrative Region"                                              ~ "Hong Kong",
+      country == "China, Hong Kong Special Administrative Region"                                          ~ "Hong Kong",
       country == "Taiwan Province of China"           ~ "Taiwan",
       country == "Côte d’Ivoire"                      ~ "Cote d Ivoire",
       country == "Micronesia (Federated States of)"                      ~ "Micronesia",
       TRUE ~ country  
     )                   
   ) 
+domestic <- domestic %>% select(-indicator_label, -value)
 
 ###check the names of each country in inbound, outbound and domestic some names are different
 
@@ -176,41 +184,100 @@ checking_countries <- bind_rows(
   mutate(n_tables = inbound + outbound + domestic) %>%
   arrange(country)
 
+inbound <- inbound %>%
+  relocate(purpose, .after = trips_millions)
 
-#after cleaning the table i exported as a csv file
+outbound <- outbound %>%
+  relocate(visitor_type, .after = trips_millions)
+
+domestic <- domestic %>%
+ relocate(visitor_type, .after = trips_millions)
+
+
+
+#After cleaning I exported each table as a CSV file
+write_csv(inbound, here("data/clean/1._UN_Tourism_inbound_arrivals_by_purpose_12_2025.csv"))
+write_csv(outbound, here("data/clean/2._UN_Tourism_outbound_departures_12_2025.csv"))
+write_csv(domestic, here("data/clean/3._UN_Tourism_domestic_trips_12_2025.csv"))
 
 ```
 
 
 ```{r}
 ## Section 3
-tourism_tdgdp <- read_xlsx("data/raw/4._UN_Tourism_8_9_1_TDGDP_04_2025.xlsx")
-names(tourism_tdgdp)
-view(tourism_tdgdp)
-tourism_tdgdp <- tourism_tdgdp %>%
-  select(GeoAreaName, TimePeriod, Value, Source)
 
+tdgdp <- tdgdp %>%
+  rename(country = GeoAreaName, year = TimePeriod, tdgdp_perc = Value) %>%
+  mutate(
+    country = case_when(
+      country == "United Kingdom of Great Britain and Northern Ireland" 
+               ~ "United Kingdom",
+      country == "United States of America"           ~ "United States",
+      country == "Netherlands (Kingdom of the)"       ~ "Netherlands",
+      country == "Iran (Islamic Republic of)"         ~ "Iran",
+      country == "Venezuela (Bolivarian Republic of)" ~ "Venezuela",
+      country == "Republic of Korea"                  ~ "South Korea",
+      country == "Republic of Moldova"                ~ "Moldova",
+      country == "United Republic of Tanzania"        ~ "Tanzania",
+      country == "State of Palestine"                 ~ "Palestine",
+      country == "Lao People's Democratic Republic"   ~ "Laos",
+      country == "Democratic Republic of the Congo"   ~ "DR Congo",
+      country == "Bolivia (Plurinational State of)"   ~ "Bolivia",
+      country == "Viet Nam"                           ~ "Vietnam",
+      country == "China, Hong Kong Special Administrative Region" ~ "Hong Kong",
+      country == "Taiwan Province of China"           ~ "Taiwan",
+      country == "Côte d’Ivoire"                      ~ "Cote d Ivoire",
+      country == "Micronesia (Federated States of)"   ~ "Micronesia",
+      TRUE ~ country  
+    )                   
+  ) 
 
-tourism_employment <- read_xlsx("data/raw/5._UN_Tourism_8_9_2_employed_persons_04_2025.xlsx")
-names(tourism_employment)
-view(tourism_employment)
-tourism_employment <- tourism_employment %>%
-  select(GeoAreaName, TimePeriod, Value, Source)
+employment <- employment %>%
+  rename(country = GeoAreaName, year = TimePeriod, employed_persons = Value) %>%
+  mutate(
+    country = case_when(
+      country == "United Kingdom of Great Britain and Northern Ireland" 
+               ~ "United Kingdom",
+      country == "United States of America"           ~ "United States",
+      country == "Netherlands (Kingdom of the)"       ~ "Netherlands",
+      country == "Iran (Islamic Republic of)"         ~ "Iran",
+      country == "Venezuela (Bolivarian Republic of)" ~ "Venezuela",
+      country == "Republic of Korea"                  ~ "South Korea",
+      country == "Republic of Moldova"                ~ "Moldova",
+      country == "United Republic of Tanzania"        ~ "Tanzania",
+      country == "State of Palestine"                 ~ "Palestine",
+      country == "Lao People's Democratic Republic"   ~ "Laos",
+      country == "Democratic Republic of the Congo"   ~ "DR Congo",
+      country == "Bolivia (Plurinational State of)"   ~ "Bolivia",
+      country == "Viet Nam"                           ~ "Vietnam",
+      country == "China, Hong Kong Special Administrative Region" ~ "Hong Kong",
+      country == "Taiwan Province of China"           ~ "Taiwan",
+      country == "Côte d’Ivoire"                      ~ "Cote d Ivoire",
+      country == "Micronesia (Federated States of)"   ~ "Micronesia",
+      TRUE ~ country  
+    )                   
+  ) 
+
+#view(tdgdp)
+#view(employment)
+
+#After cleaning I exported each table as a CSV file
+write_csv(tdgdp, here("data/clean/4._UN_Tourism_8_9_1_TDGDP_04_2025.csv"))
+write_csv(employment, here("data/clean/5._UN_Tourism_8_9_2_employed_persons_04_2025.csv"))
 
 ```
 
 ```{r}
-## Section
+## Section Filtering
+# Keep tourists only, so the three types of tourism are comparable
+
+inbound_tourists <- inbound %>%
+  filter(purpose == "total") %>%
+  select(country, year, inbound = trips_millions)
 ```
 
 ```{r}
 ## Section
-```
-
-
-
-```{r cars}
-summary(cars)
 ```
 
 ## Including Plots
