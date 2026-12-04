@@ -1,27 +1,47 @@
 ---
-title: "tourism_data_pbv"
-author: "peter_bravo"
-date: "2026-10-28"
-description: "Overview of International Data in Tourism using UN Tourism Data
-Based on UN Tourism data our aim is to analyze international data in Tourism"
-output: html_document
+title: "Overview of International Data in Tourism"
+author: "Peter Bravo V."
+date: "2026-12-04"
+output:
+  html_document: default
+  pdf_document: default
+description: Overview of International Data in Tourism using UN Tourism Data.
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 ```
 
+## Introduction
+Here we are exploring international tourism data from UN Tourism,
+which acts as an international hub for tourism statistics. The focus is
+on five data sets: Inbound Tourism, Outbound Tourism, Domestic Tourism, Tourism Direct GDP and Employment in Tourism.
+
+## Tourism data
+
+The tourism data cover 201 countries and territories and are organized in five groups:
+
+- **Inbound**: trips by non-resident tourists, by purpose (business, personal or total)
+- **Outbound**: trips by residents to other countries, by visitor type
+- **Domestic**: trips by residents within their own country, by visitor type
+- **TDGDP**: tourism direct GDP as a percentage of total GDP (SDG indicator 8.9.1)
+- **Employment**: number of employed persons in the tourism industries (SDG indicator 8.9.2)
+
+Countries report these data to UN Tourism (2025a, 2025b) through annual
+statistical questionnaires, following the International Recommendations
+for Tourism Statistics 2008 (United Nations & World Tourism Organization, 2010).
+Important detail about trips and people: the data count trips, not people, so one
+person can make several trips. Tourists stay overnight, excursionists return
+the same day, and visitors are the total of both.
+
 ```{r}
-## Section 1 Introduction to Tourism Data
+
 
 library(tidyverse)
 library(here)
 library(readxl)
 
-#Here we will be exploring international tourism data from UN Tourism, we can see a table with definitions of main variables 
 
-
-## We will be working with inbound, outbound, domestic, gdp and employment data.
 inbound_raw     <- read_xlsx(here("data/raw/1._UN_Tourism_inbound_arrivals_by_purpose_12_2025.xlsx"))
 outbound_raw    <- read_xlsx(here("data/raw/2._UN_Tourism_outbound_departures_12_2025.xlsx"))
 domestic_raw    <- read_xlsx(here("data/raw/3._UN_Tourism_domestic_trips_12_2025.xlsx"))
@@ -195,20 +215,39 @@ domestic <- domestic %>%
 
 
 
-#After cleaning I exported each table as a CSV file
+#After cleaning I exported each table (related to types of tourism) as a CSV file
 write_csv(inbound, here("data/clean/1._UN_Tourism_inbound_arrivals_by_purpose_12_2025.csv"))
 write_csv(outbound, here("data/clean/2._UN_Tourism_outbound_departures_12_2025.csv"))
 write_csv(domestic, here("data/clean/3._UN_Tourism_domestic_trips_12_2025.csv"))
 
 ```
 
+## Data preparation and quality checks
+
+Each raw file contained more than ten columns, so I kept only the indicator,
+the country, the year and the value. I replaced the long indicator labels with
+short categories (purpose and visitor type) and converted trips from thousands
+to millions. Tourism direct GDP and employment values were stored as text, so
+I converted them to numbers.
+
+Country names were the main challenge. The same country was sometimes written
+in different ways (for example, the United Kingdom and Côte d'Ivoire), so I
+shortened and unified the names across the five files. I also had to separate
+the Democratic Republic of the Congo ("DR Congo") from the Republic of the Congo
+("Congo"), two different countries that could otherwise have been merged.
+
+The quality checks showed that data coverage is limited: only 80 of 201 countries
+and territories report inbound, outbound and domestic tourism. Some values are
+unusual and should be verified, such as a negative tourism direct GDP for Fiji
+in 2021 and values above 40% for Guyana after 2020.
 
 ```{r}
-## Section 3
+
 
 tdgdp <- tdgdp %>%
   rename(country = GeoAreaName, year = TimePeriod, tdgdp_perc = Value) %>%
   mutate(
+    tdgdp_perc = as.numeric(tdgdp_perc),
     country = case_when(
       country == "United Kingdom of Great Britain and Northern Ireland" 
                ~ "United Kingdom",
@@ -226,8 +265,9 @@ tdgdp <- tdgdp %>%
       country == "Viet Nam"                           ~ "Vietnam",
       country == "China, Hong Kong Special Administrative Region" ~ "Hong Kong",
       country == "Taiwan Province of China"           ~ "Taiwan",
-      country == "Côte d’Ivoire"                      ~ "Cote d Ivoire",
+      country == "Côte d'Ivoire"                      ~ "Cote d Ivoire",
       country == "Micronesia (Federated States of)"   ~ "Micronesia",
+      country == "China, Macao Special Administrative Region" ~ "Macao",
       TRUE ~ country  
     )                   
   ) 
@@ -235,6 +275,7 @@ tdgdp <- tdgdp %>%
 employment <- employment %>%
   rename(country = GeoAreaName, year = TimePeriod, employed_persons = Value) %>%
   mutate(
+    employed_persons = as.numeric(employed_persons),
     country = case_when(
       country == "United Kingdom of Great Britain and Northern Ireland" 
                ~ "United Kingdom",
@@ -254,6 +295,7 @@ employment <- employment %>%
       country == "Taiwan Province of China"           ~ "Taiwan",
       country == "Côte d’Ivoire"                      ~ "Cote d Ivoire",
       country == "Micronesia (Federated States of)"   ~ "Micronesia",
+      country == "China, Macao Special Administrative Region" ~ "Macao",
       TRUE ~ country  
     )                   
   ) 
@@ -261,7 +303,7 @@ employment <- employment %>%
 #view(tdgdp)
 #view(employment)
 
-#After cleaning I exported each table as a CSV file
+#After cleaning I exported tables (related to tdgdp and employment) as a CSV file
 write_csv(tdgdp, here("data/clean/4._UN_Tourism_8_9_1_TDGDP_04_2025.csv"))
 write_csv(employment, here("data/clean/5._UN_Tourism_8_9_2_employed_persons_04_2025.csv"))
 
@@ -269,23 +311,196 @@ write_csv(employment, here("data/clean/5._UN_Tourism_8_9_2_employed_persons_04_2
 
 ```{r}
 ## Section Filtering
-# Keep tourists only, so the three types of tourism are comparable
+## Keep tourists only, so the three types of tourism can be comparable 
+
 
 inbound_tourists <- inbound %>%
   filter(purpose == "total") %>%
   select(country, year, inbound = trips_millions)
+
+domestic_tourists <- domestic %>%
+  filter(visitor_type == "tourists") %>%
+  select(country, year, domestic = trips_millions)
+
+# checking names head(inbound_tourists)
+# checking names head(domestic_tourists)
+
+tourism_gdp <- tdgdp %>%
+  left_join(inbound_tourists, by = c("country", "year")) %>%
+  left_join(domestic_tourists, by = c("country", "year"))
+
+tourism_gdp_long <- tourism_gdp %>%
+  pivot_longer(
+    cols      = c(inbound, domestic),
+    names_to  = "tourism_type",
+    values_to = "trips_millions"
+  )
+
+tourism_gdp_2019 <- tourism_gdp_long %>%
+  filter(year == 2019, !is.na(trips_millions), !is.na(tdgdp_perc))
+
+# checking tourism_gdp_2019 %>% count(tourism_type)
+
 ```
+
+## Results
+
+To make the three types of tourism comparable, I kept only tourists (overnight
+visitors) and focused on 2019, the last year before the COVID-19 pandemic and
+the year with the most complete data. Outbound tourism was not compared with
+tourism direct GDP, because the spending of residents abroad contributes to
+the GDP of other countries, not to their own.
+
+```{r trips-bar}
+
+trips_2019 <- bind_rows(
+  inbound  %>% filter(purpose == "total")         %>% mutate(tourism_type = "Inbound"),
+  outbound %>% filter(visitor_type == "tourists") %>% mutate(tourism_type = "Outbound"),
+  domestic %>% filter(visitor_type == "tourists") %>% mutate(tourism_type = "Domestic")
+) %>%
+  filter(year == 2019) %>%
+  group_by(tourism_type) %>%
+  summarise(
+    total_trips = sum(trips_millions, na.rm = TRUE),
+    n_countries = n()
+  )
+
+
+trips_2019 %>%
+  ggplot(aes(x = reorder(tourism_type, -total_trips), y = total_trips, fill = tourism_type)) +
+  geom_col(width = 0.6) +
+  geom_text(
+    aes(label = paste0(scales::comma(total_trips), " million\n(", n_countries, " countries)")),
+    vjust = -0.3, size = 5.5
+  ) +
+  scale_y_continuous(labels = scales::label_comma(), expand = expansion(mult = c(0, 0.3))) +
+  scale_fill_manual(values = c("forestgreen", "orange", "steelblue")) +
+  labs(
+    title = "Tourist Trips by Type of Tourism, 2019", 
+    x = NULL, y = "Trips (millions)") +
+  theme_minimal(base_size = 18) +
+  theme(
+    legend.position = "none",
+    panel.grid = element_blank(),
+    plot.title = element_text(hjust = 0.5, size = 16)
+  )
+
+```
+
+*Figure 1: Total tourist trips (millions) by type of tourism, 2019. Labels show
+the number of countries that reported each type.*
+
+Domestic tourism was by far the largest type of tourism in 2019, with about 5,266 million trips, even though only 61 countries reported it. Inbound tourism reached about 1,169 million trips across 141 countries, and outbound tourism about 877 million trips across 86 countries.
+
 
 ```{r}
-## Section
+
+# Here I am tracking countries that reported every year from 2015 to 2022, so the totals can be comparable
+trips_index <- bind_rows(
+  inbound  %>% filter(purpose == "total")         %>% mutate(tourism_type = "Inbound"),
+  outbound %>% filter(visitor_type == "tourists") %>% mutate(tourism_type = "Outbound"),
+  domestic %>% filter(visitor_type == "tourists") %>% mutate(tourism_type = "Domestic")
+) %>%
+  filter(year >= 2015, year <= 2022, !is.na(trips_millions)) %>%
+  group_by(tourism_type, country) %>%
+  filter(n_distinct(year) == 8) %>%
+  group_by(tourism_type, year) %>%
+  summarise(total_trips = sum(trips_millions), .groups = "drop") %>%
+  group_by(tourism_type) %>%
+  mutate(index = 100 * total_trips / total_trips[year == 2019]) %>%
+  ungroup()
+
+trips_index %>%
+  ggplot(aes(x = year, y = index, color = tourism_type, shape = tourism_type)) +
+  geom_hline(yintercept = 100, linetype = "dashed", color = "grey60") +
+  geom_line(linewidth = 1.2) +
+  geom_point(size = 3) +
+  scale_x_continuous(breaks = 2015:2022) +
+  scale_color_manual(values = c("Domestic" = "forestgreen",
+                                "Inbound"  = "orange",
+                                "Outbound" = "steelblue")) +
+  labs(
+    title = "Trips by Type of Tourism, 2015-2022",
+    x     = NULL,
+    y     = "Trips (2019 = 100)",
+    color = "Type of tourism",
+    shape = "Type of tourism"
+  ) +
+  theme_minimal(base_size = 14) +
+  theme(
+    legend.position  = "top",
+    panel.grid.minor = element_blank(),
+    plot.title       = element_text(hjust = 0.5, size = 16)
+  )
 ```
 
-## Including Plots
+*Figure 2: Tourist trips by type of tourism, 2015-2022 (index, 2019 = 100).
+Only countries that reported data in all eight years are included: 85 for
+inbound, 64 for outbound and 47 for domestic tourism.*
 
-You can also embed plots, for example:
+Figure 2 shows how tourist trips changed from 2015 to 2022. Each value is
+expressed as an index where 2019 = 100, so the three types of tourism can be
+compared on the same scale. In 2020, during the COVID-19 pandemic, inbound and
+outbound trips fell to about one third of their 2019 level, while domestic
+trips fell to about 44%. Domestic tourism also recovered faster: by 2022 it
+reached 82% of its 2019 level, compared with 71% for inbound tourism.
 
-```{r pressure, echo=FALSE}
-plot(pressure)
+```{r tdgdp-table}
+options(knitr.kable.NA = "-")
+
+tdgdp %>%
+  filter(year == 2019) %>%
+  slice_max(tdgdp_perc, n = 10) %>%
+  left_join(inbound_tourists, by = c("country", "year")) %>%
+  select(country, tdgdp_perc, inbound) %>%
+  knitr::kable(
+    col.names = c("Country", "Tourism direct GDP (%)", "Inbound tourist trips (millions)"),
+    digits    = 1,
+    caption = "Table 1: Top 10 countries and territories by tourism direct GDP (% of total GDP) in 2019. '-' indicates that inbound tourism data are not available."
+  )
 ```
 
-Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
+Table 1 shows the ten countries and territories where tourism makes the
+largest direct contribution to GDP in 2019. Several of them are territories
+rather than independent countries, such as Macao (a Special Administrative Region of China), Guam and the United States
+Virgin Islands. Some countries do not have complete information: for example,
+Croatia reported tourism direct GDP but no data on inbound tourism.
+
+## Take-home messages
+
+
+- To begin with, tourism has grown almost without interruption for decades: international
+  tourist arrivals increased from 222 million in 1975 to a projected 1.5 billion
+  in 2025 (UN Tourism, 2025c). This growth was strongly interrupted only by the
+  COVID-19 pandemic, and tourism is expected to keep growing in the future.
+  For this reason, an important challenge for analysis is to project this growth
+  together with the externalities it can generate.
+- Analyzing international tourism data has some limitations: for example, only
+  80 of 201 countries and territories report inbound, outbound and domestic
+  tourism. 
+- Domestic tourism has the fewest reporting countries, but it had the most trips
+  in 2019 and was the most resilient type of tourism during the COVID-19 pandemic.
+- Tourism direct GDP is highest in small islands and territories, such as Macao,
+  Guam and Palau, where tourism is a large part of the economy. In these places,
+  the economic externalities, environmental pressure and socio-cultural impacts
+  of tourism could be more intense, which makes them an interesting topic for
+  future research.
+- It could be interesting to analyze the relationship between internal tourism
+  (the sum of inbound and domestic tourism), employment in tourism and tourism
+  direct GDP. Even though other variables, such as the size of countries and
+  their economies, also matter, it is still important to have these data to
+  compare how important tourism is to the economy of each country.
+
+
+## References
+
+
+- UN Tourism. (2025a). *Tourism statistics database*. [Data set] Retrieved
+  November, 2, 2026, from https://www.untourism.int/tourism-statistics/tourism-statistics-database
+- UN Tourism. (2025b). *Key tourism statistics: Macroeconomic indicators*. [Data set]
+  Retrieved November, 2, 2026, from https://www.untourism.int/tourism-statistics/tourism-data-macroeconomic-indicators
+- UN Tourism. (2025c). *50 years of tourism: 1975–2025*. Retrieved December 4,
+  2026, from https://www.untourism.int/50-years-of-tourism-1975-2025
+- United Nations & World Tourism Organization. (2010). *International
+  Recommendations for Tourism Statistics 2008* (Studies in Methods, Series M
+  No. 83/Rev.1). United Nations.

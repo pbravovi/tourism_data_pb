@@ -237,7 +237,7 @@ Ecuador,2016,1.87
 Ecuador,2017,2.07
 Ecuador,2018,2.31
 Ecuador,2019,2.28
-El Salvador,2014,2.95787
+El Salvador,2014,2.9578700000000002
 El Salvador,2015,3.04613
 El Salvador,2016,3.23593
 El Salvador,2017,3.49848
@@ -472,15 +472,15 @@ Italy,2010,5.14858
 Italy,2015,5.41026
 Italy,2017,5.49858
 Italy,2019,5.7128
-Côte d'Ivoire,2012,2.4
-Côte d'Ivoire,2013,3.6
-Côte d'Ivoire,2014,4.8
-Côte d'Ivoire,2015,5.16
-Côte d'Ivoire,2016,5.52
-Côte d'Ivoire,2017,5.89
-Côte d'Ivoire,2018,6.25
-Côte d'Ivoire,2019,7.3
-Côte d'Ivoire,2020,1.5
+Cote d Ivoire,2012,2.4
+Cote d Ivoire,2013,3.6
+Cote d Ivoire,2014,4.8
+Cote d Ivoire,2015,5.16
+Cote d Ivoire,2016,5.52
+Cote d Ivoire,2017,5.89
+Cote d Ivoire,2018,6.25
+Cote d Ivoire,2019,7.3
+Cote d Ivoire,2020,1.5
 Jamaica,2008,7.05903
 Jamaica,2009,7.2
 Jamaica,2010,6.9
@@ -611,19 +611,19 @@ Luxembourg,2019,1.24847
 Luxembourg,2020,0.75275
 Luxembourg,2021,0.73459
 Luxembourg,2022,0.79521
-"China, Macao Special Administrative Region",2010,54.97003
-"China, Macao Special Administrative Region",2011,58.82189
-"China, Macao Special Administrative Region",2012,58.78054
-"China, Macao Special Administrative Region",2013,59.65649
-"China, Macao Special Administrative Region",2014,56.2537
-"China, Macao Special Administrative Region",2015,47.8616
-"China, Macao Special Administrative Region",2016,46.97152
-"China, Macao Special Administrative Region",2017,49.98982
-"China, Macao Special Administrative Region",2018,52.27629
-"China, Macao Special Administrative Region",2019,52.58599
-"China, Macao Special Administrative Region",2020,21.49786
-"China, Macao Special Administrative Region",2021,28.00115
-"China, Macao Special Administrative Region",2022,16.64292
+Macao,2010,54.97003
+Macao,2011,58.82189
+Macao,2012,58.78054
+Macao,2013,59.65649
+Macao,2014,56.2537
+Macao,2015,47.8616
+Macao,2016,46.97152
+Macao,2017,49.98982
+Macao,2018,52.27629
+Macao,2019,52.58599
+Macao,2020,21.49786
+Macao,2021,28.00115
+Macao,2022,16.64292
 Malawi,2013,4.5
 Malawi,2014,3.5
 Malawi,2015,3.4
@@ -849,7 +849,7 @@ Micronesia,2012,1.6569
 Micronesia,2013,1.66103
 Micronesia,2014,1.6353
 Micronesia,2015,1.69541
-Micronesia,2016,1.71714
+Micronesia,2016,1.7171400000000001
 Micronesia,2017,1.78008
 Micronesia,2018,1.78827
 Marshall Islands,2008,2.6
@@ -1057,7 +1057,7 @@ Slovenia,2009,4.88225
 Slovenia,2012,4.85432
 Slovenia,2014,4.88984
 Slovenia,2015,4.94071
-Slovenia,2017,5.28891
+Slovenia,2017,5.2889099999999996
 Slovenia,2019,5.39654
 Slovenia,2020,3.27481
 South Africa,2008,3.03854
