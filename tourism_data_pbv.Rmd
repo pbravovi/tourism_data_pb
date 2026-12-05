@@ -3,8 +3,8 @@ title: "Overview of International Data in Tourism"
 author: "Peter Bravo V."
 date: "2026-12-04"
 output:
-  html_document: default
   pdf_document: default
+  html_document: default
 description: Overview of International Data in Tourism using UN Tourism Data.
 ---
 
@@ -93,17 +93,17 @@ domestic <- domestic %>%
 
 
 
-# Editing the values, here I am editing the values of travels from thousands to millions
+# Custom function: converts trips from thousands to millions
+to_millions <- function(df) {
+  if (!"value" %in% names(df)) {
+    stop("The data frame needs a column called 'value'.")
+  }
+  df %>% mutate(trips_millions = value / 1000)
+}
 
-inbound <- inbound %>%
-  mutate(trips_millions = value / 1000)
-
-outbound <- outbound %>%
-  mutate(trips_millions = value / 1000)
-
-domestic <- domestic %>%
-  mutate(trips_millions = value / 1000)
-
+inbound  <- to_millions(inbound)
+outbound <- to_millions(outbound)
+domestic <- to_millions(domestic)
 
 # Editing names
 inbound <- inbound %>%
@@ -214,11 +214,17 @@ domestic <- domestic %>%
  relocate(visitor_type, .after = trips_millions)
 
 
+# List with the three clean tables, named with their file names
+tourism_tables <- list(
+  "1._UN_Tourism_inbound_arrivals_by_purpose_12_2025.csv" = inbound,
+  "2._UN_Tourism_outbound_departures_12_2025.csv"         = outbound,
+  "3._UN_Tourism_domestic_trips_12_2025.csv"              = domestic
+)
 
-#After cleaning I exported each table (related to types of tourism) as a CSV file
-write_csv(inbound, here("data/clean/1._UN_Tourism_inbound_arrivals_by_purpose_12_2025.csv"))
-write_csv(outbound, here("data/clean/2._UN_Tourism_outbound_departures_12_2025.csv"))
-write_csv(domestic, here("data/clean/3._UN_Tourism_domestic_trips_12_2025.csv"))
+# Loop: save each table as a CSV file in data/clean
+for (file_name in names(tourism_tables)) {
+  write_csv(tourism_tables[[file_name]], here("data/clean", file_name))
+}
 
 ```
 
@@ -367,7 +373,7 @@ trips_2019 <- bind_rows(
 
 
 trips_2019 %>%
-  ggplot(aes(x = reorder(tourism_type, -total_trips), y = total_trips, fill = tourism_type)) +
+  ggplot(aes(x = factor(tourism_type, levels = c("Domestic", "Inbound", "Outbound")), y = total_trips, fill = tourism_type)) +
   geom_col(width = 0.6) +
   geom_text(
     aes(label = paste0(scales::comma(total_trips), " million\n(", n_countries, " countries)")),
